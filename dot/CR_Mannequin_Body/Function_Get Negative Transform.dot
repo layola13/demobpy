@@ -1,0 +1,4 @@
+﻿digraph "Get Negative Transform" {
+  label="CR_Mannequin_Body::Get Negative Transform";
+  empty_graph [label="Get Negative Transform"];
+}

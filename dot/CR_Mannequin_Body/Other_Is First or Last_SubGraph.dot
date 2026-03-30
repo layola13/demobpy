@@ -1,0 +1,4 @@
+﻿digraph "Is First or Last_SubGraph" {
+  label="CR_Mannequin_Body::Is First or Last_SubGraph";
+  empty_graph [label="Is First or Last_SubGraph"];
+}

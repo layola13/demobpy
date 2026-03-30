@@ -1,0 +1,4 @@
+﻿digraph "Stick Input" {
+  label="UI_Thumbstick::Stick Input";
+  node_148ABC1944DCA23AD7517D90EAF703A9 [label="Stick Input"];
+}

@@ -1,0 +1,4 @@
+﻿digraph "UpVector_SubGraph" {
+  label="CR_Mannequin_Body::UpVector_SubGraph";
+  empty_graph [label="UpVector_SubGraph"];
+}

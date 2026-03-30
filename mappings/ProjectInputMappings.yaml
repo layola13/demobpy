@@ -1,0 +1,22 @@
+﻿project_input:
+  source_config_file: "Config/DefaultInput.ini"
+  input_settings_class: "/Script/Engine.InputSettings"
+  action_mappings:
+    []
+  input_mapping_contexts:
+    -
+      name: "IMC_Default"
+      asset_path: "/Game/Input/IMC_Default.IMC_Default"
+      asset_class: "/Script/EnhancedInput.InputMappingContext"
+      export_file: "txt/other/input_mapping_contexts/_Game_Input_IMC_Default.IMC_Default.txt"
+      load_succeeded: true
+      mappings:
+        []
+    -
+      name: "IMC_MouseLook"
+      asset_path: "/Game/Input/IMC_MouseLook.IMC_MouseLook"
+      asset_class: "/Script/EnhancedInput.InputMappingContext"
+      export_file: "txt/other/input_mapping_contexts/_Game_Input_IMC_MouseLook.IMC_MouseLook.txt"
+      load_succeeded: true
+      mappings:
+        []

@@ -1,0 +1,2019 @@
+﻿blueprint:
+  name: "CR_Mannequin_Body"
+  asset_path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  class: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+  blueprint_type: "BPTYPE_Normal"
+  parent_class: "/Script/ControlRig.ControlRig"
+  generated_class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+  skeleton_generated_class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.SKEL_CR_Mannequin_Body_C"
+class_hierarchy:
+  -
+    class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    name: "CR_Mannequin_Body_C"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+    native_class: false
+  -
+    class: "/Script/ControlRig.ControlRig"
+    name: "ControlRig"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/RigVM.RigVMHost"
+    name: "RigVMHost"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/CoreUObject.Object"
+    name: "Object"
+    owner_blueprint: "None"
+    native_class: true
+blueprint_reflected_properties:
+  -
+    name: "ModularRigSettings"
+    cpp_type: "FModularRigSettings"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x10001000000001"
+    array_dim: 1
+    value: "(bAutoResolve=True)"
+  -
+    name: "HierarchySettings"
+    cpp_type: "FRigHierarchySettings"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x10001000000001"
+    array_dim: 1
+    value: "(ElementNameDisplayMode=Auto,ProceduralElementLimit=2000)"
+  -
+    name: "RigModuleSettings"
+    cpp_type: "FRigModuleSettings"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x10010000000001"
+    array_dim: 1
+    value: "(Identifier=(Name=\"\",Type=\"Module\"),Icon=None,Category=\"\",Keywords=\"\",Description=\"\",ExposedConnectors=)"
+  -
+    name: "CustomThumbnail"
+    cpp_type: "FString"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18010000000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "ModuleReferenceData"
+    cpp_type: "TArray"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x10010000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ConnectionMap"
+    cpp_type: "TMap"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x10000020000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "ArrayConnectionMap"
+    cpp_type: "TMap"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x10000000000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "PublicFunctions"
+    cpp_type: "TArray"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x20090020000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GizmoLibrary"
+    cpp_type: "TSoftObjectPtr<UControlRigShapeLibrary>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x1C000820000000"
+    array_dim: 1
+    value: "None"
+  -
+    name: "ShapeLibraries"
+    cpp_type: "TArray"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x14000800000201"
+    array_dim: 1
+    value: "(\"/ControlRig/Controls/DefaultGizmoLibraryNormalized.DefaultGizmoLibraryNormalized\")"
+  -
+    name: "Statistics"
+    cpp_type: "FRigVMStatistics"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Transient, raw=0x10001820202000"
+    array_dim: 1
+    value: "(BytesForCDO=0,BytesPerInstance=0,LiteralMemory=(RegisterCount=0,DataBytes=0,TotalBytes=0),WorkMemory=(RegisterCount=0,DataBytes=0,TotalBytes=0),DebugMemory=(RegisterCount=0,DataBytes=0,TotalBytes=0),BytesForCaching=0,ByteCode=(InstructionCount=0,DataBytes=0))"
+  -
+    name: "DrawContainer"
+    cpp_type: "FRigVMDrawContainer"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x10000000000001"
+    array_dim: 1
+    value: "(Instructions=)"
+  -
+    name: "Influences"
+    cpp_type: "FRigInfluenceMapPerEvent"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x10000000000001"
+    array_dim: 1
+    value: "(Maps=((EventName=\"Update\")),EventToIndex=((\"Update\", 0)))"
+  -
+    name: "HierarchyContainer"
+    cpp_type: "FRigHierarchyContainer"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x10000820000000"
+    array_dim: 1
+    value: "(BoneHierarchy=(Bones=),SpaceHierarchy=(Spaces=),ControlHierarchy=(Controls=),CurveContainer=(Curves=))"
+  -
+    name: "Hierarchy"
+    cpp_type: "TObjectPtr<URigHierarchy>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x11C001000000214"
+    array_dim: 1
+    value: "Hierarchy"
+  -
+    name: "ModularRigModel"
+    cpp_type: "FModularRigModel"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x10000000000014"
+    array_dim: 1
+    value: "(Modules=,Connections=(ConnectionList=),PreviousModulePaths=())"
+  -
+    name: "ControlRigType"
+    cpp_type: "EControlRigType"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "IndependentRig"
+  -
+    name: "ItemTypeDisplayName"
+    cpp_type: "FName"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "Control Rig"
+  -
+    name: "bSupportsInversion"
+    cpp_type: "bool"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48011040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bSupportsControls"
+    cpp_type: "bool"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48011040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "PreviewSkeletalMesh"
+    cpp_type: "TSoftObjectPtr<USkeletalMesh>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x4C010800000001"
+    array_dim: 1
+    value: "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple"
+  -
+    name: "SourceHierarchyImport"
+    cpp_type: "TSoftObjectPtr<UObject>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x4C010000200001"
+    array_dim: 1
+    value: "None"
+  -
+    name: "SourceCurveImport"
+    cpp_type: "TSoftObjectPtr<UObject>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x4C010000200001"
+    array_dim: 1
+    value: "None"
+  -
+    name: "bExposesAnimatableControls"
+    cpp_type: "bool"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48011040000200"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bAllowMultipleInstances"
+    cpp_type: "bool"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18011040000201"
+    array_dim: 1
+    value: "False"
+  -
+    name: "Validator"
+    cpp_type: "TObjectPtr<UControlRigValidator>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x14C001000000200"
+    array_dim: 1
+    value: "ControlRigValidator"
+  -
+    name: "ModulesRecompilationBracket"
+    cpp_type: "int32"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Transient, raw=0x48001040202200"
+    array_dim: 1
+    value: "0"
+  -
+    name: "DebugBoneRadius"
+    cpp_type: "float"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x48001040000200"
+    array_dim: 1
+    value: "0.200000"
+  -
+    name: "FunctionLibraryEdGraph"
+    cpp_type: "TObjectPtr<URigVMEdGraph>"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x11C001800000200"
+    array_dim: 1
+    value: "RigVMFunctionLibraryEdGraph"
+  -
+    name: "RigGraphDisplaySettings"
+    cpp_type: "FRigVMEdGraphDisplaySettings"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, raw=0x10000000000001"
+    array_dim: 1
+    value: "(bShowNodeInstructionIndex=False,bShowNodeRunCounts=False,NodeRunLowerBound=0,NodeRunLimit=256,AverageFrames=64,bAutoDetermineRange=True,MinDurationColor=(R=0.000000,G=1.000000,B=0.000000,A=1.000000),MaxDurationColor=(R=1.000000,G=0.000000,B=0.000000,A=1.000000),TagDisplayMode=All)"
+  -
+    name: "VMRuntimeSettings"
+    cpp_type: "FRigVMRuntimeSettings"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, raw=0x10000000000001"
+    array_dim: 1
+    value: "(MaximumArraySize=2048,bEnableProfiling=False)"
+  -
+    name: "VMCompileSettings"
+    cpp_type: "FRigVMCompileSettings"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, BlueprintVisible, raw=0x10000000000005"
+    array_dim: 1
+    value: "(SurpressInfoMessages=True,SurpressWarnings=False,SurpressErrors=False,EnablePinWatches=True,SetupNodeInstructionIndex=True,ASTErrorsAsNotifications=False,bWarnAboutDeprecatedNodes=False,bWarnAboutDuplicateEvents=False)"
+  -
+    name: "PythonLogSettings"
+    cpp_type: "FRigVMPythonSettings"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, raw=0x10001000000001"
+    array_dim: 1
+    value: "()"
+  -
+    name: "UserDefinedStructGuidToPathName"
+    cpp_type: "TMap"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x10000000000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "UserDefinedEnumToPathName"
+    cpp_type: "TMap"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x10000000000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "UserDefinedTypesInUse"
+    cpp_type: "TSet"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Transient, raw=0x114000000002200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Model"
+    cpp_type: "TObjectPtr<URigVMGraph>"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x12C081820000200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "FunctionLibrary"
+    cpp_type: "TObjectPtr<URigVMFunctionLibrary>"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x12C081820000200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "RigVMClient"
+    cpp_type: "FRigVMClient"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x20080000000000"
+    array_dim: 1
+    value: "(Models=(\"RigVMModel\"),FunctionLibrary=\"RigVMFunctionLibrary\")"
+  -
+    name: "ReferencedObjectPathsStored"
+    cpp_type: "bool"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x28081840000200"
+    array_dim: 1
+    value: "True"
+  -
+    name: "ReferencedObjectPaths"
+    cpp_type: "TArray"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x20080800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "PublicGraphFunctions"
+    cpp_type: "TArray"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x20090000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "FunctionReferenceNodeData"
+    cpp_type: "TArray"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x20090000000200"
+    array_dim: 1
+    value: "((ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Arm\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Arm\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Arm_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Arm\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Clavicle\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Clavicle\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Clavicle_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Clavicle\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Fingers\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Fingers_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Leg\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Leg\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Leg_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Leg\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Foot\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Foot_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Fingers_2\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Fingers_2_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Arm\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Arm_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Clavicle\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Clavicle\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Clavicle_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Clavicle\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Leg\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Leg_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Foot\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Foot_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Set IKFK Visibility\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Set IKFK Visibility_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Set IKFK Visibility_1_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Set IKFK Visibility_1_2\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Spine\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Spine\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Neck_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Neck\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Clavicle\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Clavicle\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Clavicle_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Clavicle\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Arm\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Arm\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Arm_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Arm\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Fingers\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Fingers_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Leg\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Leg\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Leg_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Leg\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Foot\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Foot_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Fingers_2\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Backward Fingers_1_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Reverse Foot\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Reverse Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Reverse Foot_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Reverse Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Reverse Foot\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Reverse Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Reverse Foot_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Reverse Foot\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Spine\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Spine\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Spine\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Spine\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Setup Neck_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Neck\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Neck_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Neck\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Set IKFK Visibility_1_2_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Set IKFK Visibility_1_2_1_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Fingers_4\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Fingers\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Fingers_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMModel.Forward Fingers_5\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Fingers\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Arm.ContainedGraph.Get Negative Transform\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Get Negative Transform\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Arm.ContainedGraph.Get Negative Transform_0\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Get Negative Transform\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Clavicle.ContainedGraph.Get Negative Transform_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Get Negative Transform\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Leg.ContainedGraph.Get Negative Transform_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Get Negative Transform\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Leg.ContainedGraph.Compute Pole Vector Parent\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Compute Pole Vector Parent\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm.ContainedGraph.Get Negative Transform\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Get Negative Transform\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm.ContainedGraph.FK Point At\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.FK Point At\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm.ContainedGraph.Set IKFK Visibility\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm.ContainedGraph.Match IK onto FK\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Match 2 Bones IK onto FK\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm.ContainedGraph.IK 2 Bones\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.IK 2 Bones\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm.ContainedGraph.Set IKFK Keys\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Keys\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Arm.ContainedGraph.Project to New Parents\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Project to New Parents\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Fingers.ContainedGraph.Interpolate Interacting Controls\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Interpolate Interacting Controls\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Fingers.ContainedGraph.Find Finger Controls\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Find Finger Controls\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Fingers.ContainedGraph.Interpolate Interacting Controls_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Interpolate Interacting Controls\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg.ContainedGraph.FK Point At\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.FK Point At\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg.ContainedGraph.Match IK onto FK\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Match 2 Bones IK onto FK\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg.ContainedGraph.IK 2 Bones\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.IK 2 Bones\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg.ContainedGraph.Set IKFK Visibility\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg.ContainedGraph.Set IKFK Keys\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Keys\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg.ContainedGraph.Project to New Parents\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Project to New Parents\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Leg.ContainedGraph.Compute Pole Vector Parent\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Compute Pole Vector Parent\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Spine.ContainedGraph.Project to New Parent_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Project to New Parents\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Spine.ContainedGraph.Spine Match IK onto FK\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Spine Match IK onto FK\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Neck.ContainedGraph.Project to New Parents\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Project to New Parents\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Backward Leg.ContainedGraph.Compute Pole Vector Parent\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Compute Pole Vector Parent\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Reverse Foot.ContainedGraph.Get Negative Transform_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Get Negative Transform\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Setup Spine.ContainedGraph.BSpline Passing thru 4 Points_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.BSpline Passing thru 4 Points\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Spine.ContainedGraph.Set IKFK Visibility\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Spine.ContainedGraph.Set IKFK Keys_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Keys\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Spine.ContainedGraph.FK Point At_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.FK Point At\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Spine.ContainedGraph.Project to New Parent\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Project to New Parents\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Spine.ContainedGraph.Spine Match IK onto FK\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Spine Match IK onto FK\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Neck.ContainedGraph.Project to New Parents\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Project to New Parents\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Neck.ContainedGraph.Project to New Parents_2\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Project to New Parents\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Neck.ContainedGraph.Set IKFK Visibility\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Visibility\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Forward Neck.ContainedGraph.Set IKFK Keys\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Set IKFK Keys\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.Spine Match IK onto FK.ContainedGraph.BSpline Passing thru 4 Points_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:RigVMFunctionLibrary.BSpline Passing thru 4 Points\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C\")))"
+  -
+    name: "AssetVariant"
+    cpp_type: "FRigVMVariant"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x20090800000001"
+    array_dim: 1
+    value: "(Guid=571FE093393132B0924BD4CA721FA83C,Tags=)"
+  -
+    name: "SupportedEventNames"
+    cpp_type: "TArray"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x40010000000200"
+    array_dim: 1
+    value: "(\"Forwards Solve\",\"Backwards Solve\",\"Construction\")"
+  -
+    name: "EditorHost"
+    cpp_type: "TObjectPtr<URigVMHost>"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Transient, raw=0x12C081000002200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "BlueprintType"
+    cpp_type: "TEnumAsByte<EBlueprintType>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "BPTYPE_Normal"
+  -
+    name: "bRecompileOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Config, raw=0x18001000004000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bHasBeenRegenerated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bIsRegeneratingOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bBeingCompiled"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bIsNewlyCreated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bForceFullEditor"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bQueuedForCompilation"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bRunConstructionScriptOnDrag"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bRunConstructionScriptInSequencer"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateConstClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateAbstractClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDisplayCompilePIEWarning"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bDeprecate"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDuplicatingReadOnly"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001800000000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "ShouldCookPropertyGuidsValue"
+    cpp_type: "EShouldCookBlueprintPropertyGuids"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Inherit"
+  -
+    name: "CompileMode"
+    cpp_type: "EBlueprintCompileMode"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Default"
+  -
+    name: "Status"
+    cpp_type: "TEnumAsByte<EBlueprintStatus>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840002200"
+    array_dim: 1
+    value: "BS_UpToDate"
+  -
+    name: "BlueprintDisplayName"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintDescription"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintNamespace"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18010800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintCategory"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "HideCategories"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x10000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintSystemVersion"
+    cpp_type: "int32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "2"
+  -
+    name: "IntermediateGeneratedGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "EventGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "PRIVATE_CachedMacroInfo"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "ComponentClassOverrides"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GeneratedVariables"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "CategorySorting"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: "(\"Default\",\"Setup\",\"Forward\",\"Backward\",\"Utils\",\"Rig Graph\",\"\",\"Interpolate Interacting Controls\",\"Find Finger Controls\")"
+  -
+    name: "ImportedNamespaces"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x10010800000200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Bookmarks"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "BookmarkNodes"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "Breakpoints"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "WatchedPins"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "DeprecatedPinWatches"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ComponentTemplateNameIndex"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OldToNewComponentTemplateNames"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Extensions"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ThumbnailInfo"
+    cpp_type: "TObjectPtr<UThumbnailInfo>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, InstancedReference, raw=0x11E0018000A0209"
+    array_dim: 1
+    value: "/Script/UnrealEd.SceneThumbnailInfo'/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:SceneThumbnailInfo_0'"
+  -
+    name: "CrcLastCompiledCDO"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "2550858441"
+  -
+    name: "CrcLastCompiledSignature"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "1532640462"
+  -
+    name: "bCachedDependenciesUpToDate"
+    cpp_type: "bool"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "CachedDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedDependents"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedUDSDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OriginalClass"
+    cpp_type: "TObjectPtr<UClass>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x11C001800202200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "bLegacyNeedToPurgeSkelRefs"
+    cpp_type: "bool"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "BlueprintGuid"
+    cpp_type: "FGuid"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x48001040000200"
+    array_dim: 1
+    value: "B00D0BDC44EF6B6442E8C8858E046F27"
+implemented_interfaces:
+  []
+member_variables:
+  -
+    name: "L Arm IK Mode"
+    guid: "8D034488-4301-5351-FD8C-B1942E382BF6"
+    friendly_name: "L Arm IK Mode"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "L Arm IK Mode"
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "R Arm IK Mode"
+    guid: "2D56437A-4CDB-DE25-3B44-EC869054F4D0"
+    friendly_name: "R Arm IK Mode"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "R Arm IK Mode"
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "L Leg IK Mode "
+    guid: "AE7E097F-49A7-A6E9-3082-388ED27CC1CB"
+    friendly_name: "L Leg IK Mode "
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "True"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "L Leg IK Mode "
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "R Leg IK Mode"
+    guid: "F4592D83-4C6F-4067-95F7-17B178656D8C"
+    friendly_name: "R Leg IK Mode"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "True"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "R Leg IK Mode"
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "Spine IK Mode"
+    guid: "F47DE61E-4225-EAF4-8836-FA9B9C1BF1FD"
+    friendly_name: "Spine IK Mode"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "Spine IK Mode"
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "Neck IK Mode"
+    guid: "5AE3A291-43E5-9A9B-FAEC-0B8C58D622F1"
+    friendly_name: "Neck IK Mode"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "Neck IK Mode"
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "Spine Offsets"
+    guid: "7DC905EA-4D1D-B41C-A3E9-33B278E2F391"
+    friendly_name: "Spine Offsets"
+    category: "Default"
+    pin_type: "category=struct, subcategory_object=/Script/CoreUObject.Transform, container=Array"
+    declared_default: ""
+    generated_default: ""
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "TArray"
+    generated_property_name: "Spine Offsets"
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "Spine Length"
+    guid: "7948E37C-4324-8E1D-9968-178ACDF71A63"
+    friendly_name: "Spine Length"
+    category: "Default"
+    pin_type: "category=real, subcategory=double, container=None"
+    declared_default: ""
+    generated_default: "0.000000"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "double"
+    generated_property_name: "Spine Length"
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "Neck Length"
+    guid: "AB76B3E0-4DF0-CA15-1407-CF9C2E90932B"
+    friendly_name: "Neck Length"
+    category: "Default"
+    pin_type: "category=real, subcategory=double, container=None"
+    declared_default: ""
+    generated_default: "0.000000"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "double"
+    generated_property_name: "Neck Length"
+    metadata:
+      -
+        key: "MultiLine"
+        value: "true"
+  -
+    name: "L Arm IK Align"
+    guid: "33631083-4740-7E95-8AD2-13BBD0BFC988"
+    friendly_name: "L Arm IK Align"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "L Arm IK Align"
+    metadata:
+      []
+  -
+    name: "R Arm IK Align"
+    guid: "E33FEA56-44AE-1149-A55E-31BB9DFEBB9A"
+    friendly_name: "R Arm IK Align"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "R Arm IK Align"
+    metadata:
+      []
+generated_class_properties:
+  -
+    name: "L Arm IK Mode"
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "False"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "R Arm IK Mode"
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "False"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "L Leg IK Mode "
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "True"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "R Leg IK Mode"
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "True"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "Spine IK Mode"
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "False"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "Neck IK Mode"
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "False"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "Spine Offsets"
+    cpp_type: "TArray"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    default_value: ""
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "Spine Length"
+    cpp_type: "double"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "0.000000"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "Neck Length"
+    cpp_type: "double"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "0.000000"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "L Arm IK Align"
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "False"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+  -
+    name: "R Arm IK Align"
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "False"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+inherited_blueprint_generated_properties:
+  []
+simple_construction_script:
+  []
+component_templates:
+  []
+inheritable_component_overrides:
+  []
+timelines:
+  []
+functions:
+  []
+generated_functions_by_class_hierarchy:
+  []
+graphs:
+  -
+    name: "Get Negative Transform"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Get Negative Transform"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 7
+    raw_file: "CR_Mannequin_Body/Function_Get Negative Transform.txt"
+    structured_file: "CR_Mannequin_Body/Function_Get Negative Transform.txt"
+    dot_file: "CR_Mannequin_Body/Function_Get Negative Transform.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Get Negative Transform.mmid"
+  -
+    name: "Setup Arm"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Arm"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 65
+    raw_file: "CR_Mannequin_Body/Function_Setup Arm.txt"
+    structured_file: "CR_Mannequin_Body/Function_Setup Arm.txt"
+    dot_file: "CR_Mannequin_Body/Function_Setup Arm.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Setup Arm.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Arm.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Setup Clavicle"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Clavicle"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 7
+    raw_file: "CR_Mannequin_Body/Function_Setup Clavicle.txt"
+    structured_file: "CR_Mannequin_Body/Function_Setup Clavicle.txt"
+    dot_file: "CR_Mannequin_Body/Function_Setup Clavicle.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Setup Clavicle.mmid"
+  -
+    name: "Setup Fingers"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Fingers"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 14
+    raw_file: "CR_Mannequin_Body/Function_Setup Fingers.txt"
+    structured_file: "CR_Mannequin_Body/Function_Setup Fingers.txt"
+    dot_file: "CR_Mannequin_Body/Function_Setup Fingers.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Setup Fingers.mmid"
+  -
+    name: "Setup Leg"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Leg"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 57
+    raw_file: "CR_Mannequin_Body/Function_Setup Leg.txt"
+    structured_file: "CR_Mannequin_Body/Function_Setup Leg.txt"
+    dot_file: "CR_Mannequin_Body/Function_Setup Leg.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Setup Leg.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Leg.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Setup Foot"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Foot"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 30
+    raw_file: "CR_Mannequin_Body/Function_Setup Foot.txt"
+    structured_file: "CR_Mannequin_Body/Function_Setup Foot.txt"
+    dot_file: "CR_Mannequin_Body/Function_Setup Foot.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Setup Foot.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Foot.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Forward Arm"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Arm"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 102
+    raw_file: "CR_Mannequin_Body/Function_Forward Arm.txt"
+    structured_file: "CR_Mannequin_Body/Function_Forward Arm.txt"
+    dot_file: "CR_Mannequin_Body/Function_Forward Arm.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Forward Arm.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Arm.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "SequenceExecution_1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Arm.SequenceExecution_1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.mmid"
+  -
+    name: "Forward Fingers"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Fingers"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 27
+    raw_file: "CR_Mannequin_Body/Function_Forward Fingers.txt"
+    structured_file: "CR_Mannequin_Body/Function_Forward Fingers.txt"
+    dot_file: "CR_Mannequin_Body/Function_Forward Fingers.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Forward Fingers.mmid"
+  -
+    name: "SequenceAggregate_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Fingers.SequenceAggregate_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceAggregate_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceAggregate_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceAggregate_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceAggregate_SubGraph.mmid"
+  -
+    name: "Forward Clavicle"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Clavicle"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Function_Forward Clavicle.txt"
+    structured_file: "CR_Mannequin_Body/Function_Forward Clavicle.txt"
+    dot_file: "CR_Mannequin_Body/Function_Forward Clavicle.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Forward Clavicle.mmid"
+  -
+    name: "Forward Leg"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Leg"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 49
+    raw_file: "CR_Mannequin_Body/Function_Forward Leg.txt"
+    structured_file: "CR_Mannequin_Body/Function_Forward Leg.txt"
+    dot_file: "CR_Mannequin_Body/Function_Forward Leg.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Forward Leg.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Leg.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Forward Foot"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Foot"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 75
+    raw_file: "CR_Mannequin_Body/Function_Forward Foot.txt"
+    structured_file: "CR_Mannequin_Body/Function_Forward Foot.txt"
+    dot_file: "CR_Mannequin_Body/Function_Forward Foot.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Forward Foot.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Foot.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Set IKFK Visibility"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Set IKFK Visibility"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 12
+    raw_file: "CR_Mannequin_Body/Function_Set IKFK Visibility.txt"
+    structured_file: "CR_Mannequin_Body/Function_Set IKFK Visibility.txt"
+    dot_file: "CR_Mannequin_Body/Function_Set IKFK Visibility.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Set IKFK Visibility.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Set IKFK Visibility.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Backward Spine"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Spine"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 17
+    raw_file: "CR_Mannequin_Body/Function_Backward Spine.txt"
+    structured_file: "CR_Mannequin_Body/Function_Backward Spine.txt"
+    dot_file: "CR_Mannequin_Body/Function_Backward Spine.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Backward Spine.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Spine.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Backward Neck"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Neck"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 29
+    raw_file: "CR_Mannequin_Body/Function_Backward Neck.txt"
+    structured_file: "CR_Mannequin_Body/Function_Backward Neck.txt"
+    dot_file: "CR_Mannequin_Body/Function_Backward Neck.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Backward Neck.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Neck.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Backward Clavicle"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Clavicle"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Function_Backward Clavicle.txt"
+    structured_file: "CR_Mannequin_Body/Function_Backward Clavicle.txt"
+    dot_file: "CR_Mannequin_Body/Function_Backward Clavicle.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Backward Clavicle.mmid"
+  -
+    name: "Backward Arm"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Arm"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 33
+    raw_file: "CR_Mannequin_Body/Function_Backward Arm.txt"
+    structured_file: "CR_Mannequin_Body/Function_Backward Arm.txt"
+    dot_file: "CR_Mannequin_Body/Function_Backward Arm.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Backward Arm.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Arm.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Backward Fingers"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Fingers"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Function_Backward Fingers.txt"
+    structured_file: "CR_Mannequin_Body/Function_Backward Fingers.txt"
+    dot_file: "CR_Mannequin_Body/Function_Backward Fingers.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Backward Fingers.mmid"
+  -
+    name: "Backward Leg"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Leg"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 23
+    raw_file: "CR_Mannequin_Body/Function_Backward Leg.txt"
+    structured_file: "CR_Mannequin_Body/Function_Backward Leg.txt"
+    dot_file: "CR_Mannequin_Body/Function_Backward Leg.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Backward Leg.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Leg.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Backward Foot"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Foot"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 18
+    raw_file: "CR_Mannequin_Body/Function_Backward Foot.txt"
+    structured_file: "CR_Mannequin_Body/Function_Backward Foot.txt"
+    dot_file: "CR_Mannequin_Body/Function_Backward Foot.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Backward Foot.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Backward Foot.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "FK Point At"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:FK Point At"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 33
+    raw_file: "CR_Mannequin_Body/Function_FK Point At.txt"
+    structured_file: "CR_Mannequin_Body/Function_FK Point At.txt"
+    dot_file: "CR_Mannequin_Body/Function_FK Point At.dot"
+    mmid_file: "CR_Mannequin_Body/Function_FK Point At.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:FK Point At.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Match 2 Bones IK onto FK"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Match 2 Bones IK onto FK"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 14
+    raw_file: "CR_Mannequin_Body/Function_Match 2 Bones IK onto FK.txt"
+    structured_file: "CR_Mannequin_Body/Function_Match 2 Bones IK onto FK.txt"
+    dot_file: "CR_Mannequin_Body/Function_Match 2 Bones IK onto FK.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Match 2 Bones IK onto FK.mmid"
+  -
+    name: "IK 2 Bones"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:IK 2 Bones"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 53
+    raw_file: "CR_Mannequin_Body/Function_IK 2 Bones.txt"
+    structured_file: "CR_Mannequin_Body/Function_IK 2 Bones.txt"
+    dot_file: "CR_Mannequin_Body/Function_IK 2 Bones.dot"
+    mmid_file: "CR_Mannequin_Body/Function_IK 2 Bones.mmid"
+  -
+    name: "Softness_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:IK 2 Bones.Softness_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 29
+    raw_file: "CR_Mannequin_Body/Other_Softness_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Softness_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Softness_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Softness_SubGraph.mmid"
+  -
+    name: "Exponential Softness_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:IK 2 Bones.Softness_SubGraph.Exponential Softness_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 10
+    raw_file: "CR_Mannequin_Body/Other_Exponential Softness_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Exponential Softness_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Exponential Softness_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Exponential Softness_SubGraph.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:IK 2 Bones.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "MathBoolAnd_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:IK 2 Bones.MathBoolAnd_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Other_MathBoolAnd_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_MathBoolAnd_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_MathBoolAnd_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_MathBoolAnd_SubGraph.mmid"
+  -
+    name: "Project to New Parents"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Project to New Parents"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Function_Project to New Parents.txt"
+    structured_file: "CR_Mannequin_Body/Function_Project to New Parents.txt"
+    dot_file: "CR_Mannequin_Body/Function_Project to New Parents.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Project to New Parents.mmid"
+  -
+    name: "Set IKFK Keys"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Set IKFK Keys"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 14
+    raw_file: "CR_Mannequin_Body/Function_Set IKFK Keys.txt"
+    structured_file: "CR_Mannequin_Body/Function_Set IKFK Keys.txt"
+    dot_file: "CR_Mannequin_Body/Function_Set IKFK Keys.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Set IKFK Keys.mmid"
+  -
+    name: "SequenceExecution_1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Set IKFK Keys.SequenceExecution_1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Set IKFK Keys.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Setup Reverse Foot"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Reverse Foot"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 29
+    raw_file: "CR_Mannequin_Body/Function_Setup Reverse Foot.txt"
+    structured_file: "CR_Mannequin_Body/Function_Setup Reverse Foot.txt"
+    dot_file: "CR_Mannequin_Body/Function_Setup Reverse Foot.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Setup Reverse Foot.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Reverse Foot.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Forward Reverse Foot"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Reverse Foot"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 84
+    raw_file: "CR_Mannequin_Body/Function_Forward Reverse Foot.txt"
+    structured_file: "CR_Mannequin_Body/Function_Forward Reverse Foot.txt"
+    dot_file: "CR_Mannequin_Body/Function_Forward Reverse Foot.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Forward Reverse Foot.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Reverse Foot.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "SequenceExecution_1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Reverse Foot.SequenceExecution_1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.mmid"
+  -
+    name: "BSpline Passing thru 4 Points"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 49
+    raw_file: "CR_Mannequin_Body/Function_BSpline Passing thru 4 Points.txt"
+    structured_file: "CR_Mannequin_Body/Function_BSpline Passing thru 4 Points.txt"
+    dot_file: "CR_Mannequin_Body/Function_BSpline Passing thru 4 Points.dot"
+    mmid_file: "CR_Mannequin_Body/Function_BSpline Passing thru 4 Points.mmid"
+  -
+    name: "Solve_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.Solve_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 27
+    raw_file: "CR_Mannequin_Body/Other_Solve_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Solve_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Solve_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Solve_SubGraph.mmid"
+  -
+    name: "b1t1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.b1t1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Other_b1t1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_b1t1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_b1t1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_b1t1_SubGraph.mmid"
+  -
+    name: "b2t1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.b2t1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Other_b2t1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_b2t1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_b2t1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_b2t1_SubGraph.mmid"
+  -
+    name: "b1t2_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.b1t2_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Other_b1t2_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_b1t2_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_b1t2_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_b1t2_SubGraph.mmid"
+  -
+    name: "b2t2_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.b2t2_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Other_b2t2_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_b2t2_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_b2t2_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_b2t2_SubGraph.mmid"
+  -
+    name: "b0t1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.b0t1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Other_b0t1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_b0t1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_b0t1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_b0t1_SubGraph.mmid"
+  -
+    name: "b3t1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.b3t1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 3
+    raw_file: "CR_Mannequin_Body/Other_b3t1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_b3t1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_b3t1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_b3t1_SubGraph.mmid"
+  -
+    name: "b0t2_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.b0t2_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Other_b0t2_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_b0t2_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_b0t2_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_b0t2_SubGraph.mmid"
+  -
+    name: "b3t2_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:BSpline Passing thru 4 Points.b3t2_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 3
+    raw_file: "CR_Mannequin_Body/Other_b3t2_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_b3t2_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_b3t2_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_b3t2_SubGraph.mmid"
+  -
+    name: "Setup Spine"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Spine"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 43
+    raw_file: "CR_Mannequin_Body/Function_Setup Spine.txt"
+    structured_file: "CR_Mannequin_Body/Function_Setup Spine.txt"
+    dot_file: "CR_Mannequin_Body/Function_Setup Spine.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Setup Spine.mmid"
+  -
+    name: "Spline From Element Setup_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Spine.Spline From Element Setup_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 8
+    raw_file: "CR_Mannequin_Body/Other_Spline From Element Setup_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Spline From Element Setup_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Spline From Element Setup_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Spline From Element Setup_SubGraph.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Spine.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Forward Spine"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Spine"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 64
+    raw_file: "CR_Mannequin_Body/Function_Forward Spine.txt"
+    structured_file: "CR_Mannequin_Body/Function_Forward Spine.txt"
+    dot_file: "CR_Mannequin_Body/Function_Forward Spine.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Forward Spine.mmid"
+  -
+    name: "Spine IK Solve_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Spine.Spine IK Solve_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 41
+    raw_file: "CR_Mannequin_Body/Other_Spine IK Solve_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Spine IK Solve_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Spine IK Solve_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Spine IK Solve_SubGraph.mmid"
+  -
+    name: "Spline From Element_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Spine.Spine IK Solve_SubGraph.Spline From Element_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 8
+    raw_file: "CR_Mannequin_Body/Other_Spline From Element_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Spline From Element_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Spline From Element_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Spline From Element_SubGraph.mmid"
+  -
+    name: "UpVector_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Spine.Spine IK Solve_SubGraph.UpVector_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Other_UpVector_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_UpVector_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_UpVector_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_UpVector_SubGraph.mmid"
+  -
+    name: "Is First or Last_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Spine.Spine IK Solve_SubGraph.Is First or Last_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Other_Is First or Last_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Is First or Last_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Is First or Last_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Is First or Last_SubGraph.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Spine.Spine IK Solve_SubGraph.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 10
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Spine.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "SequenceExecution_1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Spine.SequenceExecution_1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.mmid"
+  -
+    name: "Setup Neck"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Neck"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 36
+    raw_file: "CR_Mannequin_Body/Function_Setup Neck.txt"
+    structured_file: "CR_Mannequin_Body/Function_Setup Neck.txt"
+    dot_file: "CR_Mannequin_Body/Function_Setup Neck.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Setup Neck.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Setup Neck.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Forward Neck"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 67
+    raw_file: "CR_Mannequin_Body/Function_Forward Neck.txt"
+    structured_file: "CR_Mannequin_Body/Function_Forward Neck.txt"
+    dot_file: "CR_Mannequin_Body/Function_Forward Neck.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Forward Neck.mmid"
+  -
+    name: "Neck IK Neck_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck.Neck IK Neck_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 18
+    raw_file: "CR_Mannequin_Body/Other_Neck IK Neck_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Neck IK Neck_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Neck IK Neck_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Neck IK Neck_SubGraph.mmid"
+  -
+    name: "Get Points on Spline_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck.Neck IK Neck_SubGraph.Get Points on Spline_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 26
+    raw_file: "CR_Mannequin_Body/Other_Get Points on Spline_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Get Points on Spline_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Get Points on Spline_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Get Points on Spline_SubGraph.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck.Neck IK Neck_SubGraph.Get Points on Spline_SubGraph.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 10
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Is Last_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck.Neck IK Neck_SubGraph.Is Last_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Other_Is Last_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_Is Last_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_Is Last_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_Is Last_SubGraph.mmid"
+  -
+    name: "At and Next_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck.Neck IK Neck_SubGraph.At and Next_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_At and Next_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_At and Next_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_At and Next_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_At and Next_SubGraph.mmid"
+  -
+    name: "First Last Rotation_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck.Neck IK Neck_SubGraph.First Last Rotation_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 8
+    raw_file: "CR_Mannequin_Body/Other_First Last Rotation_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_First Last Rotation_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_First Last Rotation_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_First Last Rotation_SubGraph.mmid"
+  -
+    name: "SequenceExecution_1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck.Neck IK Neck_SubGraph.SequenceExecution_1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 10
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Forward Neck.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Spine Match IK onto FK"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Spine Match IK onto FK"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 22
+    raw_file: "CR_Mannequin_Body/Function_Spine Match IK onto FK.txt"
+    structured_file: "CR_Mannequin_Body/Function_Spine Match IK onto FK.txt"
+    dot_file: "CR_Mannequin_Body/Function_Spine Match IK onto FK.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Spine Match IK onto FK.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Spine Match IK onto FK.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"
+  -
+    name: "Interpolate Interacting Controls"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Interpolate Interacting Controls"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 53
+    raw_file: "CR_Mannequin_Body/Function_Interpolate Interacting Controls.txt"
+    structured_file: "CR_Mannequin_Body/Function_Interpolate Interacting Controls.txt"
+    dot_file: "CR_Mannequin_Body/Function_Interpolate Interacting Controls.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Interpolate Interacting Controls.mmid"
+  -
+    name: "SequenceAggregate_3_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Interpolate Interacting Controls.SequenceAggregate_3_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Other_SequenceAggregate_3_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceAggregate_3_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceAggregate_3_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceAggregate_3_SubGraph.mmid"
+  -
+    name: "SequenceAggregate_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Interpolate Interacting Controls.SequenceAggregate_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Other_SequenceAggregate_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceAggregate_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceAggregate_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceAggregate_SubGraph.mmid"
+  -
+    name: "Compute Pole Vector Parent"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Compute Pole Vector Parent"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 7
+    raw_file: "CR_Mannequin_Body/Function_Compute Pole Vector Parent.txt"
+    structured_file: "CR_Mannequin_Body/Function_Compute Pole Vector Parent.txt"
+    dot_file: "CR_Mannequin_Body/Function_Compute Pole Vector Parent.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Compute Pole Vector Parent.mmid"
+  -
+    name: "Find Finger Controls"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Find Finger Controls"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 19
+    raw_file: "CR_Mannequin_Body/Function_Find Finger Controls.txt"
+    structured_file: "CR_Mannequin_Body/Function_Find Finger Controls.txt"
+    dot_file: "CR_Mannequin_Body/Function_Find Finger Controls.dot"
+    mmid_file: "CR_Mannequin_Body/Function_Find Finger Controls.mmid"
+  -
+    name: "MathBoolAnd_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Find Finger Controls.MathBoolAnd_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 4
+    raw_file: "CR_Mannequin_Body/Other_MathBoolAnd_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_MathBoolAnd_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_MathBoolAnd_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_MathBoolAnd_SubGraph.mmid"
+  -
+    name: "Rig Graph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Rig Graph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Ubergraph"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 237
+    raw_file: "CR_Mannequin_Body/Ubergraph_Rig Graph.txt"
+    structured_file: "CR_Mannequin_Body/Ubergraph_Rig Graph.txt"
+    dot_file: "CR_Mannequin_Body/Ubergraph_Rig Graph.dot"
+    mmid_file: "CR_Mannequin_Body/Ubergraph_Rig Graph.mmid"
+  -
+    name: "SequenceExecution_1_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Rig Graph.SequenceExecution_1_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_1_SubGraph.mmid"
+  -
+    name: "SequenceExecution_3_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Rig Graph.SequenceExecution_3_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 5
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_3_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_3_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_3_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_3_SubGraph.mmid"
+  -
+    name: "SequenceExecution_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body:Rig Graph.SequenceExecution_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Other"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 6
+    raw_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    structured_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.txt"
+    dot_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.dot"
+    mmid_file: "CR_Mannequin_Body/Other_SequenceExecution_SubGraph.mmid"

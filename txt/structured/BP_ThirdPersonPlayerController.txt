@@ -1,0 +1,592 @@
+﻿blueprint:
+  name: "BP_ThirdPersonPlayerController"
+  asset_path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+  class: "/Script/Engine.Blueprint"
+  blueprint_type: "BPTYPE_Normal"
+  parent_class: "/Script/Engine.PlayerController"
+  generated_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+  skeleton_generated_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.SKEL_BP_ThirdPersonPlayerController_C"
+class_hierarchy:
+  -
+    class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+    name: "BP_ThirdPersonPlayerController_C"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+    native_class: false
+  -
+    class: "/Script/Engine.PlayerController"
+    name: "PlayerController"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/Engine.Controller"
+    name: "Controller"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/Engine.Actor"
+    name: "Actor"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/CoreUObject.Object"
+    name: "Object"
+    owner_blueprint: "None"
+    native_class: true
+blueprint_reflected_properties:
+  -
+    name: "BlueprintType"
+    cpp_type: "TEnumAsByte<EBlueprintType>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "BPTYPE_Normal"
+  -
+    name: "bRecompileOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Config, raw=0x18001000004000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bHasBeenRegenerated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bIsRegeneratingOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bBeingCompiled"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bIsNewlyCreated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bForceFullEditor"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bQueuedForCompilation"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bRunConstructionScriptOnDrag"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bRunConstructionScriptInSequencer"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateConstClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateAbstractClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDisplayCompilePIEWarning"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bDeprecate"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDuplicatingReadOnly"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001800000000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "ShouldCookPropertyGuidsValue"
+    cpp_type: "EShouldCookBlueprintPropertyGuids"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Inherit"
+  -
+    name: "CompileMode"
+    cpp_type: "EBlueprintCompileMode"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Default"
+  -
+    name: "Status"
+    cpp_type: "TEnumAsByte<EBlueprintStatus>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840002200"
+    array_dim: 1
+    value: "BS_UpToDate"
+  -
+    name: "BlueprintDisplayName"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintDescription"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintNamespace"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18010800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintCategory"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "HideCategories"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x10000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintSystemVersion"
+    cpp_type: "int32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "2"
+  -
+    name: "IntermediateGeneratedGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "EventGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: "(\"/Script/Engine.EdGraph'/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController:ReceiveBeginPlay'\")"
+  -
+    name: "PRIVATE_CachedMacroInfo"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "ComponentClassOverrides"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GeneratedVariables"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "CategorySorting"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: "(\"\",\"Event Graph\",\"Default\",\"Input\")"
+  -
+    name: "ImportedNamespaces"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x10010800000200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Bookmarks"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "BookmarkNodes"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "Breakpoints"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "WatchedPins"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "DeprecatedPinWatches"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ComponentTemplateNameIndex"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OldToNewComponentTemplateNames"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Extensions"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ThumbnailInfo"
+    cpp_type: "TObjectPtr<UThumbnailInfo>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, InstancedReference, raw=0x11E0018000A0209"
+    array_dim: 1
+    value: "/Script/UnrealEd.SceneThumbnailInfo'/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController:SceneThumbnailInfo_0'"
+  -
+    name: "CrcLastCompiledCDO"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "1149605146"
+  -
+    name: "CrcLastCompiledSignature"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "2850651128"
+  -
+    name: "bCachedDependenciesUpToDate"
+    cpp_type: "bool"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "True"
+  -
+    name: "CachedDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedDependents"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedUDSDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OriginalClass"
+    cpp_type: "TObjectPtr<UClass>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x11C001800202200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "bLegacyNeedToPurgeSkelRefs"
+    cpp_type: "bool"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "BlueprintGuid"
+    cpp_type: "FGuid"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x48001040000200"
+    array_dim: 1
+    value: "885BC1A8498A541EB7BF28843153470D"
+implemented_interfaces:
+  []
+member_variables:
+  -
+    name: "Touch Controls Widget Class"
+    guid: "C6F6EEFD-4AB2-2735-43BD-08839DB9AFFB"
+    friendly_name: "Touch Controls Widget Class"
+    category: "Input|Touch Controls"
+    pin_type: "category=class, subcategory_object=/Script/UMG.UserWidget, container=None"
+    declared_default: ""
+    generated_default: "/Script/UMG.WidgetBlueprintGeneratedClass'/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C'"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "UClass*"
+    generated_property_name: "Touch Controls Widget Class"
+    metadata:
+      []
+  -
+    name: "Force Touch Controls"
+    guid: "0021CFBF-4D8B-5697-3588-5E902511AC02"
+    friendly_name: "Force Touch Controls"
+    category: "Input|Touch Controls"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, Config, raw=0x14005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "Force Touch Controls"
+    metadata:
+      []
+generated_class_properties:
+  -
+    name: "UberGraphFrame"
+    cpp_type: "FPointerToUberGraphFrame"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+    declared_member_variable: false
+    property_flags: "Transient, raw=0x202200"
+    default_value: "()"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+  -
+    name: "Touch Controls Widget Class"
+    cpp_type: "UClass*"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001000010205"
+    default_value: "/Script/UMG.WidgetBlueprintGeneratedClass'/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C'"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+  -
+    name: "Force Touch Controls"
+    cpp_type: "bool"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, Config, raw=0x8001040014205"
+    default_value: "False"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+inherited_blueprint_generated_properties:
+  []
+simple_construction_script:
+  path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C:SimpleConstructionScript_0"
+  owner_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+  parent_class: "/Script/Engine.PlayerController"
+  all_node_count: 0
+  root_nodes:
+    []
+component_templates:
+  []
+inheritable_component_overrides:
+  []
+timelines:
+  []
+functions:
+  -
+    name: "UserConstructionScript"
+    graph: "UserConstructionScript"
+    kind: "Function"
+    generated_function: "/Script/Engine.Actor:UserConstructionScript"
+    function_flags: "Public, BlueprintEvent, Event, raw=0x8020802"
+    extra_flags: "None, raw=0x0"
+    tool_tip: ""
+    category: ""
+    keywords: ""
+    compact_node_title: ""
+    deprecation_message: ""
+    deprecated: false
+    call_in_editor: false
+    thread_safe: false
+    unsafe_during_actor_construction: false
+    enforce_const_correctness: true
+    parameters:
+      []
+    return_values:
+      []
+    local_variables:
+      []
+    metadata_map:
+      []
+  -
+    name: "Should Use Touch Controls"
+    graph: "Should Use Touch Controls"
+    kind: "Function"
+    generated_function: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C:Should Use Touch Controls"
+    function_flags: "Public, BlueprintCallable, BlueprintPure, BlueprintEvent, raw=0x1C420000"
+    extra_flags: "Public, BlueprintCallable, BlueprintPure, BlueprintEvent, raw=0x1C020000"
+    tool_tip: ""
+    category: "Default"
+    keywords: ""
+    compact_node_title: ""
+    deprecation_message: ""
+    deprecated: false
+    call_in_editor: false
+    thread_safe: false
+    unsafe_during_actor_construction: false
+    enforce_const_correctness: true
+    parameters:
+      []
+    return_values:
+      -
+        name: "Use Mobile Controls"
+        direction: "Input"
+        type: "category=bool, container=None"
+        default_value: "true"
+        default_object: "None"
+        default_text_value: ""
+      -
+        name: "Use Mobile Controls"
+        direction: "Input"
+        type: "category=bool, container=None"
+        default_value: "false"
+        default_object: "None"
+        default_text_value: ""
+    local_variables:
+      []
+    metadata_map:
+      []
+generated_functions_by_class_hierarchy:
+  -
+    name: "Should Use Touch Controls"
+    owner_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+    declared_in_this_blueprint: true
+    function_flags: "Public, BlueprintCallable, BlueprintPure, BlueprintEvent, raw=0x1C420000"
+    num_parms: 1
+    parm_size: 1
+    parameters:
+      -
+        name: "Use Mobile Controls"
+        cpp_type: "bool"
+        property_flags: "None, raw=0x8001040000380"
+    return_values:
+      []
+  -
+    name: "ReceiveBeginPlay"
+    owner_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+    declared_in_this_blueprint: true
+    function_flags: "Protected, BlueprintEvent, Event, raw=0x8080800"
+    num_parms: 0
+    parm_size: 0
+    parameters:
+      []
+    return_values:
+      []
+  -
+    name: "ExecuteUbergraph_BP_ThirdPersonPlayerController"
+    owner_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+    declared_in_this_blueprint: true
+    function_flags: "None, raw=0x808001"
+    num_parms: 1
+    parm_size: 4
+    parameters:
+      -
+        name: "EntryPoint"
+        cpp_type: "int32"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x8001040000294"
+    return_values:
+      []
+graphs:
+  -
+    name: "UserConstructionScript"
+    path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController:UserConstructionScript"
+    class: "/Script/Engine.EdGraph"
+    kind: "Function"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 1
+    raw_file: "BP_ThirdPersonPlayerController/Function_UserConstructionScript.txt"
+    structured_file: "BP_ThirdPersonPlayerController/Function_UserConstructionScript.txt"
+    dot_file: "BP_ThirdPersonPlayerController/Function_UserConstructionScript.dot"
+    mmid_file: "BP_ThirdPersonPlayerController/Function_UserConstructionScript.mmid"
+  -
+    name: "Should Use Touch Controls"
+    path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController:Should Use Touch Controls"
+    class: "/Script/Engine.EdGraph"
+    kind: "Function"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 9
+    raw_file: "BP_ThirdPersonPlayerController/Function_Should Use Touch Controls.txt"
+    structured_file: "BP_ThirdPersonPlayerController/Function_Should Use Touch Controls.txt"
+    dot_file: "BP_ThirdPersonPlayerController/Function_Should Use Touch Controls.dot"
+    mmid_file: "BP_ThirdPersonPlayerController/Function_Should Use Touch Controls.mmid"
+  -
+    name: "EventGraph"
+    path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController:EventGraph"
+    class: "/Script/Engine.EdGraph"
+    kind: "Ubergraph"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 20
+    raw_file: "BP_ThirdPersonPlayerController/Ubergraph_EventGraph.txt"
+    structured_file: "BP_ThirdPersonPlayerController/Ubergraph_EventGraph.txt"
+    dot_file: "BP_ThirdPersonPlayerController/Ubergraph_EventGraph.dot"
+    mmid_file: "BP_ThirdPersonPlayerController/Ubergraph_EventGraph.mmid"

@@ -1,0 +1,179 @@
+﻿# CR_Mannequin_Body Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "CR_Mannequin_Body"
+  parent_class: "ControlRig"
+  generated_class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+  asset_path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body"
+components:
+  []
+variables:
+  -
+    bp_name: "L Arm IK Mode"
+    cpp_name: "L_Arm_IK_Mode"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool L_Arm_IK_Mode;"
+  -
+    bp_name: "R Arm IK Mode"
+    cpp_name: "R_Arm_IK_Mode"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool R_Arm_IK_Mode;"
+  -
+    bp_name: "L Leg IK Mode "
+    cpp_name: "L_Leg_IK_Mode_"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "True"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool L_Leg_IK_Mode_;"
+  -
+    bp_name: "R Leg IK Mode"
+    cpp_name: "R_Leg_IK_Mode"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "True"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool R_Leg_IK_Mode;"
+  -
+    bp_name: "Spine IK Mode"
+    cpp_name: "Spine_IK_Mode"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool Spine_IK_Mode;"
+  -
+    bp_name: "Neck IK Mode"
+    cpp_name: "Neck_IK_Mode"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool Neck_IK_Mode;"
+  -
+    bp_name: "Spine Offsets"
+    cpp_name: "Spine_Offsets"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Transform, container=Array"
+    cpp_type: "TArray"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: ""
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") TArray Spine_Offsets;"
+  -
+    bp_name: "Spine Length"
+    cpp_name: "Spine_Length"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "0.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") double Spine_Length;"
+  -
+    bp_name: "Neck Length"
+    cpp_name: "Neck_Length"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "0.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") double Neck_Length;"
+  -
+    bp_name: "L Arm IK Align"
+    cpp_name: "L_Arm_IK_Align"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool L_Arm_IK_Align;"
+  -
+    bp_name: "R Arm IK Align"
+    cpp_name: "R_Arm_IK_Align"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool R_Arm_IK_Align;"
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.Default__CR_Mannequin_Body_C"
+  generated_class_properties:
+    -
+      name: "L Arm IK Mode"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "R Arm IK Mode"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "L Leg IK Mode "
+      cpp_type: "bool"
+      default_value: "True"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "R Leg IK Mode"
+      cpp_type: "bool"
+      default_value: "True"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "Spine IK Mode"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "Neck IK Mode"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "Spine Length"
+      cpp_type: "double"
+      default_value: "0.000000"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "Neck Length"
+      cpp_type: "double"
+      default_value: "0.000000"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "L Arm IK Align"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+    -
+      name: "R Arm IK Align"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Body.CR_Mannequin_Body_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  []

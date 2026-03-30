@@ -1,0 +1,4 @@
+﻿digraph "MathBoolAnd_SubGraph" {
+  label="CR_Mannequin_Body::MathBoolAnd_SubGraph";
+  empty_graph [label="MathBoolAnd_SubGraph"];
+}

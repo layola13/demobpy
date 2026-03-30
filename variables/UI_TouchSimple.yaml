@@ -1,0 +1,65 @@
+﻿# UI_TouchSimple Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "UI_TouchSimple"
+  parent_class: "UserWidget"
+  generated_class: "/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C"
+  asset_path: "/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple"
+components:
+  []
+variables:
+  -
+    bp_name: "In String"
+    cpp_name: "In_String"
+    bp_type: "category=string, container=None"
+    cpp_type: "FString"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "Hello"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FString In_String;"
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/Input/Touch/UI_TouchSimple.Default__UI_TouchSimple_C"
+  generated_class_properties:
+    -
+      name: "Thumbstick_Move"
+      cpp_type: "UUI_Thumbstick_C*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C"
+    -
+      name: "Thumbstick_Aim"
+      cpp_type: "UUI_Thumbstick_C*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C"
+    -
+      name: "Btn_Jump"
+      cpp_type: "UButton*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C"
+    -
+      name: "In String"
+      cpp_type: "FString"
+      default_value: "Hello"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  -
+    function: "Construct"
+    cpp_equivalent: "Construct()"

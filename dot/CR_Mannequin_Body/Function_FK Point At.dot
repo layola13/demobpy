@@ -1,0 +1,4 @@
+﻿digraph "FK Point At" {
+  label="CR_Mannequin_Body::FK Point At";
+  empty_graph [label="FK Point At"];
+}

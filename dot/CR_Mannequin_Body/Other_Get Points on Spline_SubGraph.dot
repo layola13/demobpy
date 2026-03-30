@@ -1,0 +1,4 @@
+﻿digraph "Get Points on Spline_SubGraph" {
+  label="CR_Mannequin_Body::Get Points on Spline_SubGraph";
+  empty_graph [label="Get Points on Spline_SubGraph"];
+}

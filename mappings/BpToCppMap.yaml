@@ -1,0 +1,166 @@
+﻿# Blueprint node -> C++ mapping (auto-generated)
+# This file is consumed by AI-assisted BP -> C++ conversion.
+character_movement:
+  -
+    bp: "Get CharacterMovement"
+    cpp: "GetCharacterMovement()"
+    include: "GameFramework/CharacterMovementComponent.h"
+    cpp_hint: "Read movement component first, then query gait and speed fields from it"
+    match_type: "function_name"
+    match_value: "GetCharacterMovement"
+  -
+    bp: "Is Crouching"
+    cpp: "MoveComp->IsCrouching()"
+    include: "GameFramework/CharacterMovementComponent.h"
+    cpp_hint: "Use UCharacterMovementComponent crouch state to mirror Blueprint behavior"
+    match_type: "function_name"
+    match_value: "IsCrouching"
+  -
+    bp: "Set Movement Mode"
+    cpp: "MoveComp->SetMovementMode(MOVE_Walking)"
+    include: "GameFramework/CharacterMovementComponent.h"
+    cpp_hint: "Preserve Blueprint-selected MOVE_* enum per branch"
+    match_type: "function_name"
+    match_value: "SetMovementMode"
+  -
+    bp: "Calculate Direction"
+    cpp: "UKismetAnimationLibrary::CalculateDirection(Velocity, Rotation)"
+    include: "KismetAnimationLibrary.h"
+    cpp_hint: "Keep direction calculation in the same coordinate space as the Blueprint"
+    match_type: "function_name"
+    match_value: "CalculateDirection"
+  -
+    bp: "Map Range Clamped"
+    cpp: "FMath::GetMappedRangeValueClamped(InRange, OutRange, Value)"
+    include: "Math/UnrealMathUtility.h"
+    cpp_hint: "Use the clamped variant to preserve range boundaries"
+    match_type: "function_name"
+    match_value: "MapRangeClamped"
+animation:
+  -
+    bp: "Play Montage"
+    cpp: "AnimInstance->Montage_Play(Montage, PlayRate)"
+    include: "Animation/AnimInstance.h"
+    cpp_hint: "After Montage_Play, bind completion with Montage_SetEndDelegate for deterministic callbacks"
+    match_type: "node_title_contains"
+    match_value: "Play Montage"
+  -
+    bp: "Play Montage"
+    cpp: "AnimInstance->Montage_Play(Montage, PlayRate)"
+    include: "Animation/AnimInstance.h"
+    cpp_hint: "After Montage_Play, bind completion with Montage_SetEndDelegate for deterministic callbacks"
+    match_type: "function_name"
+    match_value: "Montage_Play"
+  -
+    bp: "On Completed / On Interrupted"
+    cpp: "AnimInstance->Montage_SetEndDelegate(Delegate, Montage)"
+    include: "Animation/AnimInstance.h"
+    cpp_hint: "Prefer Montage_SetEndDelegate over global OnMontageEnded for target montage callbacks"
+    match_type: "node_title_contains"
+    match_value: "On Completed"
+motion_warping:
+  -
+    bp: "Add/Update Warp Target"
+    cpp: "MotionWarping->AddOrUpdateWarpTargetFromLocationAndRotation(Name, Location, Rotation)"
+    include: "MotionWarpingComponent.h"
+    cpp_hint: "Warp target name must match montage notify target identifiers"
+    match_type: "function_name"
+    match_value: "AddOrUpdateWarpTargetFromLocationAndRotation"
+  -
+    bp: "Remove Warp Target"
+    cpp: "MotionWarping->RemoveWarpTarget(Name)"
+    include: "MotionWarpingComponent.h"
+    cpp_hint: "Remove warp target when traversal ends to avoid stale targets"
+    match_type: "function_name"
+    match_value: "RemoveWarpTarget"
+input:
+  -
+    bp: "Setup Enhanced Input"
+    cpp: "Subsystem->AddMappingContext(IMC, Priority, Options)"
+    include: "EnhancedInputSubsystems.h"
+    cpp_hint: "Set FModifyContextOptions::bIgnoreAllPressedKeysUntilRelease=true when matching Blueprint setup"
+    match_type: "function_name"
+    match_value: "AddMappingContext"
+  -
+    bp: "Bind Action"
+    cpp: "EIC->BindAction(IA, ETriggerEvent::Triggered, this, &Class::Handler)"
+    include: "EnhancedInputComponent.h"
+    cpp_hint: "Match Blueprint trigger event type exactly (Triggered/Started/Completed)"
+    match_type: "function_name"
+    match_value: "BindAction"
+collision:
+  -
+    bp: "Ignore Component When Moving"
+    cpp: "Capsule->IgnoreComponentWhenMoving(Component, bIgnore)"
+    include: "Components/CapsuleComponent.h"
+    cpp_hint: "Set true at traversal start and restore false at traversal end"
+    match_type: "function_name"
+    match_value: "IgnoreComponentWhenMoving"
+  -
+    bp: "Line Trace By Channel"
+    cpp: "GetWorld()->LineTraceSingleByChannel(Hit, Start, End, Channel, Params)"
+    include: "Engine/World.h"
+    cpp_hint: "Keep trace channel and query params aligned with Blueprint"
+    match_type: "function_name"
+    match_value: "LineTraceSingleByChannel"
+audio:
+  -
+    bp: "Play Sound At Location"
+    cpp: "UGameplayStatics::PlaySoundAtLocation(WorldContext, Sound, Location)"
+    include: "Kismet/GameplayStatics.h"
+    cpp_hint: "Resolve event tag to SoundBase first, then call PlaySoundAtLocation"
+    match_type: "function_name"
+    match_value: "PlaySoundAtLocation"
+flow_control:
+  -
+    bp: "Branch"
+    cpp: "if (Condition) { ... } else { ... }"
+    cpp_hint: "Translate Branch directly to if/else"
+    match_type: "node_class"
+    match_value: "K2Node_IfThenElse"
+  -
+    bp: "Sequence"
+    cpp: "Execute Then0/Then1 in order"
+    cpp_hint: "Keep Sequence output order without extra control constructs"
+    match_type: "node_class"
+    match_value: "K2Node_ExecutionSequence"
+  -
+    bp: "Select (enum)"
+    cpp: "switch (EnumValue) { ... }"
+    cpp_hint: "Translate Select(enum) to switch and preserve default path"
+    match_type: "node_class"
+    match_value: "K2Node_Select"
+  -
+    bp: "For Each Loop"
+    cpp: "for (auto& Item : Array) { ... }"
+    cpp_hint: "Use range-for and preserve Blueprint break behavior"
+    match_type: "node_class"
+    match_value: "K2Node_ForEachElementInArray"
+  -
+    bp: "Delay"
+    cpp: "GetWorld()->GetTimerManager().SetTimer(Handle, Delegate, Duration, false)"
+    include: "TimerManager.h"
+    cpp_hint: "Do not convert Delay to Sleep; use timer callbacks"
+    match_type: "function_name"
+    match_value: "Delay"
+  -
+    bp: "FlipFlop"
+    cpp: "bToggle = !bToggle; if (bToggle) { ... } else { ... }"
+    cpp_hint: "Persist a boolean toggle state to emulate FlipFlop"
+    match_type: "node_class"
+    match_value: "K2Node_FlipFlop"
+type_casting:
+  -
+    bp: "Cast To X"
+    cpp: "Cast<X>(Object)"
+    include: "UObject/Cast.h"
+    cpp_hint: "Always implement cast failure handling path"
+    match_type: "node_class"
+    match_value: "K2Node_DynamicCast"
+  -
+    bp: "Is Valid"
+    cpp: "IsValid(Obj)"
+    include: "UObject/Object.h"
+    cpp_hint: "Use IsValid for UObject references and != nullptr for raw pointers"
+    match_type: "function_name"
+    match_value: "IsValid"

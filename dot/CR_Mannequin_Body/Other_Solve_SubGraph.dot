@@ -1,0 +1,4 @@
+﻿digraph "Solve_SubGraph" {
+  label="CR_Mannequin_Body::Solve_SubGraph";
+  empty_graph [label="Solve_SubGraph"];
+}

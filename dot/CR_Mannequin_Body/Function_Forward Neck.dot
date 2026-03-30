@@ -1,0 +1,4 @@
+﻿digraph "Forward Neck" {
+  label="CR_Mannequin_Body::Forward Neck";
+  empty_graph [label="Forward Neck"];
+}

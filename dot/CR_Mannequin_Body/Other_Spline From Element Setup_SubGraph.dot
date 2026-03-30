@@ -1,0 +1,4 @@
+﻿digraph "Spline From Element Setup_SubGraph" {
+  label="CR_Mannequin_Body::Spline From Element Setup_SubGraph";
+  empty_graph [label="Spline From Element Setup_SubGraph"];
+}

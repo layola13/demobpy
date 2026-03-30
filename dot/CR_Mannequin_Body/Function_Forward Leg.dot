@@ -1,0 +1,4 @@
+﻿digraph "Forward Leg" {
+  label="CR_Mannequin_Body::Forward Leg";
+  empty_graph [label="Forward Leg"];
+}

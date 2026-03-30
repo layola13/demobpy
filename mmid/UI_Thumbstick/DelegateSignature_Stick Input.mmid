@@ -1,0 +1,2 @@
+﻿flowchart TD
+  node_148ABC1944DCA23AD7517D90EAF703A9["Stick Input<br/>class=K2Node_FunctionEntry<br/>semantic=FunctionEntry<br/>id=node_148ABC1944DCA23AD7517D90EAF703A9<br/>pin.Output.then: category=exec, container=None [links=0]<br/>prop.ExtraFlags=201457664<br/>prop.FunctionReference=(MemberParent=None,MemberScope=&quot;&quot;,MemberName=&quot;Stick Input&quot;,MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)<br/>prop.bIsEditable=True<br/>prop.NodeGuid=148ABC1944DCA23AD7517D90EAF703A9"]

@@ -1,0 +1,4 @@
+﻿digraph "IK 2 Bones" {
+  label="CR_Mannequin_Body::IK 2 Bones";
+  empty_graph [label="IK 2 Bones"];
+}

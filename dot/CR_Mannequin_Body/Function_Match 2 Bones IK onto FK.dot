@@ -1,0 +1,4 @@
+﻿digraph "Match 2 Bones IK onto FK" {
+  label="CR_Mannequin_Body::Match 2 Bones IK onto FK";
+  empty_graph [label="Match 2 Bones IK onto FK"];
+}

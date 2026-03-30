@@ -1,0 +1,48 @@
+﻿### Graph: Primary Thumbstick (Function) ###
+Begin Object Class=/Script/BlueprintGraph.K2Node_FunctionEntry Name="K2Node_FunctionEntry_0" ExportPath="/Script/BlueprintGraph.K2Node_FunctionEntry'/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface:Primary Thumbstick.K2Node_FunctionEntry_0'"
+   MetaData=(Category=NSLOCTEXT("", "8559F14B440E503D694EBF9896120A31", "Touch"))
+   ExtraFlags=201457664
+   FunctionReference=(MemberName="Primary Thumbstick")
+   bIsEditable=True
+   NodeGuid=2D720C2A4CEEB758ABAA7A8AF1E4D0A5
+   CustomProperties Pin (PinId=1C6E3DA54E78D42F92A204A7EA0F2DC7,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=32FB425F4FAD4E8C875D4E93A1773309,PinName="Axis",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties UserDefinedPin (PinName="Axis",PinType=(PinCategory="struct",PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'"),DesiredPinDirection=EGPD_Output)
+End Object
+
+
+### Graph: Secondary Thumbstick (Function) ###
+Begin Object Class=/Script/BlueprintGraph.K2Node_FunctionEntry Name="K2Node_FunctionEntry_0" ExportPath="/Script/BlueprintGraph.K2Node_FunctionEntry'/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface:Secondary Thumbstick.K2Node_FunctionEntry_0'"
+   MetaData=(Category=NSLOCTEXT("UObjectCategory", "Touch", "Touch"))
+   ExtraFlags=201457664
+   FunctionReference=(MemberName="Secondary Thumbstick")
+   bIsEditable=True
+   NodeGuid=04F8636446D2F0542DA0DAB8B712C3AB
+   CustomProperties Pin (PinId=82F5BA234CD6959D9A896597596BCE44,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=C28E83C642D30A8CD55E9098B8EAC9AA,PinName="Axis",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'",PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties UserDefinedPin (PinName="Axis",PinType=(PinCategory="struct",PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector2D'"),DesiredPinDirection=EGPD_Output)
+End Object
+
+
+### Graph: Touch Jump Start (Function) ###
+Begin Object Class=/Script/BlueprintGraph.K2Node_FunctionEntry Name="K2Node_FunctionEntry_0" ExportPath="/Script/BlueprintGraph.K2Node_FunctionEntry'/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface:Touch Jump Start.K2Node_FunctionEntry_0'"
+   MetaData=(Category=NSLOCTEXT("UObjectCategory", "Touch", "Touch"))
+   ExtraFlags=201457664
+   FunctionReference=(MemberName="Touch Jump Start")
+   bIsEditable=True
+   NodeGuid=B3812C134E22EC71AD5DBF815E82C2C6
+   CustomProperties Pin (PinId=8DF5E79E4F77FD0E6F4863BB9A4F969C,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+
+
+### Graph: Touch Jump End (Function) ###
+Begin Object Class=/Script/BlueprintGraph.K2Node_FunctionEntry Name="K2Node_FunctionEntry_0" ExportPath="/Script/BlueprintGraph.K2Node_FunctionEntry'/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface:Touch Jump End.K2Node_FunctionEntry_0'"
+   MetaData=(Category=NSLOCTEXT("UObjectCategory", "Touch", "Touch"))
+   ExtraFlags=201457664
+   FunctionReference=(MemberName="Touch Jump End")
+   bIsEditable=True
+   NodeGuid=AA2447304A690210168AD4AFD76EB5D9
+   CustomProperties Pin (PinId=1A3A8B3F4182709A33270A84331029CC,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+
+

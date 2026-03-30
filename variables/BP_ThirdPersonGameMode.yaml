@@ -1,0 +1,44 @@
+﻿# BP_ThirdPersonGameMode Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BP_ThirdPersonGameMode"
+  parent_class: "GameModeBase"
+  generated_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode_C"
+  asset_path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode"
+components:
+  -
+    name: "DefaultSceneRoot"
+    cpp_type: "USceneComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USceneComponent> DefaultSceneRoot = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USceneComponent>(TEXT(\"DefaultSceneRoot\"));"
+    attachment: "RootComponent"
+variables:
+  []
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.Default__BP_ThirdPersonGameMode_C"
+  generated_class_properties:
+    -
+      name: "DefaultSceneRoot"
+      cpp_type: "USceneComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  []

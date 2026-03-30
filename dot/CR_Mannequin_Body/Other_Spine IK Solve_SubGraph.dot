@@ -1,0 +1,4 @@
+﻿digraph "Spine IK Solve_SubGraph" {
+  label="CR_Mannequin_Body::Spine IK Solve_SubGraph";
+  empty_graph [label="Spine IK Solve_SubGraph"];
+}

@@ -1,0 +1,4 @@
+﻿digraph "Backward Arm" {
+  label="CR_Mannequin_Body::Backward Arm";
+  empty_graph [label="Backward Arm"];
+}

@@ -1,0 +1,4 @@
+﻿digraph "FootTrace_SubGraph" {
+  label="CR_Mannequin_FootIK::FootTrace_SubGraph";
+  empty_graph [label="FootTrace_SubGraph"];
+}

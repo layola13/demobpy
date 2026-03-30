@@ -1,0 +1,891 @@
+﻿blueprint:
+  name: "UI_Thumbstick"
+  asset_path: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  class: "/Script/UMGEditor.WidgetBlueprint"
+  blueprint_type: "BPTYPE_Normal"
+  parent_class: "/Script/UMG.UserWidget"
+  generated_class: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+  skeleton_generated_class: "/Game/Input/Touch/UI_Thumbstick.SKEL_UI_Thumbstick_C"
+class_hierarchy:
+  -
+    class: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    name: "UI_Thumbstick_C"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+    native_class: false
+  -
+    class: "/Script/UMG.UserWidget"
+    name: "UserWidget"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/UMG.Widget"
+    name: "Widget"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/UMG.Visual"
+    name: "Visual"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/CoreUObject.Object"
+    name: "Object"
+    owner_blueprint: "None"
+    native_class: true
+blueprint_reflected_properties:
+  -
+    name: "Bindings"
+    cpp_type: "TArray"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "Animations"
+    cpp_type: "TArray"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "WidgetVariableNameToGuidMap"
+    cpp_type: "TMap"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "((\"Overlay_16\", 35A5A45848A860A95ECFFDB775117497),(\"Background\", 50C60BD449829D1EBA3A79B3651D4322),(\"Container\", 61C14FF54901B41CEE946AA6C7077E30),(\"Stick\", 69827CDA465EF53BC91FF0B3738B9C75))"
+  -
+    name: "PaletteCategory"
+    cpp_type: "FString"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18010800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "bCanCallInitializedWithoutPlayerContext"
+    cpp_type: "bool"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "Edit, raw=0x18001840000201"
+    array_dim: 1
+    value: "False"
+  -
+    name: "TickFrequency"
+    cpp_type: "EWidgetTickFrequency"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48011040000200"
+    array_dim: 1
+    value: "Auto"
+  -
+    name: "TickPrediction"
+    cpp_type: "EWidgetCompileTimeTickPrediction"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48011040000200"
+    array_dim: 1
+    value: "WillTick"
+  -
+    name: "TickPredictionReason"
+    cpp_type: "FString"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48010000000200"
+    array_dim: 1
+    value: "Script"
+  -
+    name: "PropertyBindings"
+    cpp_type: "int32"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "0"
+  -
+    name: "ThumbnailSizeMode"
+    cpp_type: "EThumbnailPreviewSizeMode"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "Edit, DisableEditOnInstance, raw=0x18001040010201"
+    array_dim: 1
+    value: "MatchDesignerMode"
+  -
+    name: "ThumbnailCustomSize"
+    cpp_type: "FVector2D"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "Edit, DisableEditOnInstance, raw=0x18001040010201"
+    array_dim: 1
+    value: "(X=0.000000,Y=0.000000)"
+  -
+    name: "ThumbnailImage"
+    cpp_type: "TObjectPtr<UTexture2D>"
+    owner: "/Script/UMGEditor.WidgetBlueprint"
+    property_flags: "Edit, DisableEditOnInstance, raw=0x11C001000010201"
+    array_dim: 1
+    value: "None"
+  -
+    name: "WidgetTree"
+    cpp_type: "TObjectPtr<UWidgetTree>"
+    owner: "/Script/UnrealEd.BaseWidgetBlueprint"
+    property_flags: "None, raw=0x11C001800000200"
+    array_dim: 1
+    value: "WidgetTree"
+  -
+    name: "BlueprintType"
+    cpp_type: "TEnumAsByte<EBlueprintType>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "BPTYPE_Normal"
+  -
+    name: "bRecompileOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Config, raw=0x18001000004000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bHasBeenRegenerated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bIsRegeneratingOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bBeingCompiled"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bIsNewlyCreated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bForceFullEditor"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bQueuedForCompilation"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bRunConstructionScriptOnDrag"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bRunConstructionScriptInSequencer"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateConstClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateAbstractClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDisplayCompilePIEWarning"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bDeprecate"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDuplicatingReadOnly"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001800000000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "ShouldCookPropertyGuidsValue"
+    cpp_type: "EShouldCookBlueprintPropertyGuids"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Yes"
+  -
+    name: "CompileMode"
+    cpp_type: "EBlueprintCompileMode"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Default"
+  -
+    name: "Status"
+    cpp_type: "TEnumAsByte<EBlueprintStatus>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840002200"
+    array_dim: 1
+    value: "BS_UpToDate"
+  -
+    name: "BlueprintDisplayName"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintDescription"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintNamespace"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18010800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintCategory"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "HideCategories"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x10000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintSystemVersion"
+    cpp_type: "int32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "2"
+  -
+    name: "IntermediateGeneratedGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "EventGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: "(\"/Script/Engine.EdGraph'/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick:Tick'\",\"/Script/Engine.EdGraph'/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick:PreConstruct'\")"
+  -
+    name: "PRIVATE_CachedMacroInfo"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "ComponentClassOverrides"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GeneratedVariables"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: "((VarName=\"Stick\",VarGuid=69827CDA465EF53BC91FF0B3738B9C75,VarType=(PinCategory=\"object\",PinSubCategoryObject=\"/Script/CoreUObject.Class'/Script/UMG.Image'\"),FriendlyName=\"Stick\",PropertyFlags=562952101494812,MetaDataArray=((DataKey=\"Category\",DataValue=\"UI_Thumbstick\"))),(VarName=\"Container\",VarGuid=61C14FF54901B41CEE946AA6C7077E30,VarType=(PinCategory=\"object\",PinSubCategoryObject=\"/Script/CoreUObject.Class'/Script/UMG.SizeBox'\"),FriendlyName=\"Container\",PropertyFlags=562952101494812,MetaDataArray=((DataKey=\"Category\",DataValue=\"UI_Thumbstick\"))))"
+  -
+    name: "CategorySorting"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: "(\"Event Graph\",\"UI Thumbstick\",\"Default\",\"\")"
+  -
+    name: "ImportedNamespaces"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x10010800000200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Bookmarks"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "BookmarkNodes"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "Breakpoints"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "WatchedPins"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "DeprecatedPinWatches"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ComponentTemplateNameIndex"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OldToNewComponentTemplateNames"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Extensions"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ThumbnailInfo"
+    cpp_type: "TObjectPtr<UThumbnailInfo>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, InstancedReference, raw=0x11E0018000A0209"
+    array_dim: 1
+    value: "None"
+  -
+    name: "CrcLastCompiledCDO"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "137236729"
+  -
+    name: "CrcLastCompiledSignature"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "2895267547"
+  -
+    name: "bCachedDependenciesUpToDate"
+    cpp_type: "bool"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "True"
+  -
+    name: "CachedDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedDependents"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "(\"/Script/UMGEditor.WidgetBlueprint'/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple'\")"
+  -
+    name: "CachedUDSDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OriginalClass"
+    cpp_type: "TObjectPtr<UClass>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x11C001800202200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "bLegacyNeedToPurgeSkelRefs"
+    cpp_type: "bool"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "BlueprintGuid"
+    cpp_type: "FGuid"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x48001040000200"
+    array_dim: 1
+    value: "F6BB18584FC5B24DDCB19CAC4B08355A"
+implemented_interfaces:
+  []
+member_variables:
+  -
+    name: "TrackInput"
+    guid: "745B792E-41F5-E10E-9F27-6BA7C9E09F07"
+    friendly_name: "Track Input"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "TrackInput"
+    metadata:
+      []
+  -
+    name: "Initial Touch Location"
+    guid: "9A03CA7C-4F78-D4E3-2195-50BB4EE24631"
+    friendly_name: "Initial Touch Location"
+    category: "Default"
+    pin_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector2D, container=None"
+    declared_default: ""
+    generated_default: "(X=0.000000,Y=0.000000)"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "FVector2D"
+    generated_property_name: "Initial Touch Location"
+    metadata:
+      []
+  -
+    name: "Position"
+    guid: "409E3DE8-4C86-40F3-C403-0D860790C32B"
+    friendly_name: "Position"
+    category: "Default"
+    pin_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector2D, container=None"
+    declared_default: ""
+    generated_default: "(X=150.000000,Y=930.000000)"
+    property_flags: "Edit, BlueprintVisible, raw=0x5"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "FVector2D"
+    generated_property_name: "Position"
+    metadata:
+      []
+  -
+    name: "Stick Input"
+    guid: "033079C9-4D31-7AFE-9436-A7B06750305B"
+    friendly_name: "Stick Input"
+    category: "Default"
+    pin_type: "category=mcdelegate, container=None"
+    declared_default: ""
+    generated_default: "()"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x100010010005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "FStick Input"
+    generated_property_name: "Stick Input"
+    metadata:
+      []
+  -
+    name: "Thumbstick Size"
+    guid: "15B9B40D-4BE7-B6E9-E02E-91AAE3C14575"
+    friendly_name: "Thumbstick Size"
+    category: "Default"
+    pin_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector2D, container=None"
+    declared_default: ""
+    generated_default: "(X=200.000000,Y=200.000000)"
+    property_flags: "Edit, BlueprintVisible, raw=0x5"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "FVector2D"
+    generated_property_name: "Thumbstick Size"
+    metadata:
+      []
+  -
+    name: "Invert X"
+    guid: "C9F3357A-4CF2-9E8D-BE50-C1B4579B11D9"
+    friendly_name: "Invert X"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, raw=0x5"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "Invert X"
+    metadata:
+      []
+  -
+    name: "Invert Y"
+    guid: "12F0D267-4E78-F66B-0E1E-BAAAE298F2C9"
+    friendly_name: "Invert Y"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, raw=0x5"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "Invert Y"
+    metadata:
+      []
+  -
+    name: "Scale Output"
+    guid: "38598269-480C-1366-B111-A49EF6F6222C"
+    friendly_name: "Scale Output"
+    category: "Default"
+    pin_type: "category=real, subcategory=double, container=None"
+    declared_default: ""
+    generated_default: "1.000000"
+    property_flags: "Edit, BlueprintVisible, raw=0x5"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "double"
+    generated_property_name: "Scale Output"
+    metadata:
+      []
+  -
+    name: "Touch Target"
+    guid: "38E46ED6-4FB1-18F9-37E3-E18C30E690B6"
+    friendly_name: "Touch Target"
+    category: "Default"
+    pin_type: "category=byte, subcategory_object=/Script/InputCore.ETouchIndex, container=None"
+    declared_default: ""
+    generated_default: "Touch1"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "TEnumAsByte<ETouchIndex::Type>"
+    generated_property_name: "Touch Target"
+    metadata:
+      []
+generated_class_properties:
+  -
+    name: "UberGraphFrame"
+    cpp_type: "FPointerToUberGraphFrame"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: false
+    property_flags: "Transient, raw=0x202200"
+    default_value: "()"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Stick"
+    cpp_type: "UImage*"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, InstancedReference, raw=0xA00108009021C"
+    default_value: "None"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Container"
+    cpp_type: "USizeBox*"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, BlueprintReadOnly, DisableEditOnInstance, InstancedReference, raw=0xA00108009021C"
+    default_value: "None"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "TrackInput"
+    cpp_type: "bool"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "False"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Initial Touch Location"
+    cpp_type: "FVector2D"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "(X=0.000000,Y=0.000000)"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Position"
+    cpp_type: "FVector2D"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, raw=0x8001040000205"
+    default_value: "(X=150.000000,Y=930.000000)"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Stick Input"
+    cpp_type: "FStick Input"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x100010010205"
+    default_value: "()"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Thumbstick Size"
+    cpp_type: "FVector2D"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, raw=0x8001040000205"
+    default_value: "(X=200.000000,Y=200.000000)"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Invert X"
+    cpp_type: "bool"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, raw=0x8001040000205"
+    default_value: "False"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Invert Y"
+    cpp_type: "bool"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, raw=0x8001040000205"
+    default_value: "False"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Scale Output"
+    cpp_type: "double"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, raw=0x8001040000205"
+    default_value: "1.000000"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+  -
+    name: "Touch Target"
+    cpp_type: "TEnumAsByte<ETouchIndex::Type>"
+    owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "Touch1"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+inherited_blueprint_generated_properties:
+  []
+simple_construction_script:
+  []
+component_templates:
+  []
+inheritable_component_overrides:
+  []
+timelines:
+  []
+functions:
+  -
+    name: "Touch Input Check"
+    graph: "Touch Input Check"
+    kind: "Function"
+    generated_function: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C:Touch Input Check"
+    function_flags: "Public, BlueprintCallable, BlueprintEvent, raw=0xC020000"
+    extra_flags: "Public, BlueprintCallable, BlueprintEvent, raw=0xC020000"
+    tool_tip: ""
+    category: ""
+    keywords: ""
+    compact_node_title: ""
+    deprecation_message: ""
+    deprecated: false
+    call_in_editor: false
+    thread_safe: false
+    unsafe_during_actor_construction: false
+    enforce_const_correctness: true
+    parameters:
+      -
+        name: "FingerIndex"
+        direction: "Output"
+        type: "category=byte, subcategory_object=/Script/InputCore.ETouchIndex, container=None"
+        default_value: "Touch1"
+        default_object: "None"
+        default_text_value: ""
+    return_values:
+      []
+    local_variables:
+      []
+    metadata_map:
+      []
+  -
+    name: "Stick Input"
+    graph: "Stick Input"
+    kind: "DelegateSignature"
+    generated_function: "None"
+    function_flags: "Public, BlueprintCallable, BlueprintEvent, raw=0xC020000"
+    extra_flags: "Public, BlueprintCallable, BlueprintEvent, raw=0xC020000"
+    tool_tip: ""
+    category: ""
+    keywords: ""
+    compact_node_title: ""
+    deprecation_message: ""
+    deprecated: false
+    call_in_editor: false
+    thread_safe: false
+    unsafe_during_actor_construction: false
+    enforce_const_correctness: true
+    parameters:
+      -
+        name: "NewParam"
+        direction: "Output"
+        type: "category=struct, subcategory_object=/Script/CoreUObject.Vector2D, container=None"
+        default_value: ""
+        default_object: "None"
+        default_text_value: ""
+    return_values:
+      []
+    local_variables:
+      []
+    metadata_map:
+      []
+generated_functions_by_class_hierarchy:
+  -
+    name: "Touch Input Check"
+    owner_class: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+    declared_in_this_blueprint: true
+    function_flags: "Public, BlueprintCallable, BlueprintEvent, raw=0xC020000"
+    num_parms: 1
+    parm_size: 1
+    parameters:
+      -
+        name: "FingerIndex"
+        cpp_type: "TEnumAsByte<ETouchIndex::Type>"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x8001040000294"
+    return_values:
+      []
+  -
+    name: "PreConstruct"
+    owner_class: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+    declared_in_this_blueprint: true
+    function_flags: "Public, BlueprintEvent, BlueprintCosmetic, Event, raw=0x8020808"
+    num_parms: 1
+    parm_size: 1
+    parameters:
+      -
+        name: "IsDesignTime"
+        cpp_type: "bool"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x8001040000294"
+    return_values:
+      []
+  -
+    name: "Tick"
+    owner_class: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+    declared_in_this_blueprint: true
+    function_flags: "Public, BlueprintEvent, BlueprintCosmetic, Event, raw=0x8020808"
+    num_parms: 2
+    parm_size: 60
+    parameters:
+      -
+        name: "MyGeometry"
+        cpp_type: "FGeometry"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x1040000094"
+      -
+        name: "InDeltaTime"
+        cpp_type: "float"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x8001040000294"
+    return_values:
+      []
+  -
+    name: "ExecuteUbergraph_UI_Thumbstick"
+    owner_class: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+    declared_in_this_blueprint: true
+    function_flags: "None, raw=0x808001"
+    num_parms: 1
+    parm_size: 4
+    parameters:
+      -
+        name: "EntryPoint"
+        cpp_type: "int32"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x8001040000294"
+    return_values:
+      []
+  -
+    name: "Stick Input__DelegateSignature"
+    owner_class: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    owner_blueprint: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+    declared_in_this_blueprint: true
+    function_flags: "Public, BlueprintCallable, BlueprintEvent, Delegate, raw=0xC120000"
+    num_parms: 1
+    parm_size: 16
+    parameters:
+      -
+        name: "NewParam"
+        cpp_type: "FVector2D"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x8001040000294"
+    return_values:
+      []
+graphs:
+  -
+    name: "Touch Input Check"
+    path: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick:Touch Input Check"
+    class: "/Script/Engine.EdGraph"
+    kind: "Function"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 13
+    raw_file: "UI_Thumbstick/Function_Touch Input Check.txt"
+    structured_file: "UI_Thumbstick/Function_Touch Input Check.txt"
+    dot_file: "UI_Thumbstick/Function_Touch Input Check.dot"
+    mmid_file: "UI_Thumbstick/Function_Touch Input Check.mmid"
+  -
+    name: "EventGraph"
+    path: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick:EventGraph"
+    class: "/Script/Engine.EdGraph"
+    kind: "Ubergraph"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 60
+    raw_file: "UI_Thumbstick/Ubergraph_EventGraph.txt"
+    structured_file: "UI_Thumbstick/Ubergraph_EventGraph.txt"
+    dot_file: "UI_Thumbstick/Ubergraph_EventGraph.dot"
+    mmid_file: "UI_Thumbstick/Ubergraph_EventGraph.mmid"
+  -
+    name: "Stick Input"
+    path: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick:Stick Input"
+    class: "/Script/Engine.EdGraph"
+    kind: "DelegateSignature"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 1
+    raw_file: "UI_Thumbstick/DelegateSignature_Stick Input.txt"
+    structured_file: "UI_Thumbstick/DelegateSignature_Stick Input.txt"
+    dot_file: "UI_Thumbstick/DelegateSignature_Stick Input.dot"
+    mmid_file: "UI_Thumbstick/DelegateSignature_Stick Input.mmid"

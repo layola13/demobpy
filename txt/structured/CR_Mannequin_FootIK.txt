@@ -1,0 +1,874 @@
+﻿blueprint:
+  name: "CR_Mannequin_FootIK"
+  asset_path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+  class: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+  blueprint_type: "BPTYPE_Normal"
+  parent_class: "/Script/ControlRig.ControlRig"
+  generated_class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+  skeleton_generated_class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.SKEL_CR_Mannequin_FootIK_C"
+class_hierarchy:
+  -
+    class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    name: "CR_Mannequin_FootIK_C"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+    native_class: false
+  -
+    class: "/Script/ControlRig.ControlRig"
+    name: "ControlRig"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/RigVM.RigVMHost"
+    name: "RigVMHost"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/CoreUObject.Object"
+    name: "Object"
+    owner_blueprint: "None"
+    native_class: true
+blueprint_reflected_properties:
+  -
+    name: "ModularRigSettings"
+    cpp_type: "FModularRigSettings"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x10001000000001"
+    array_dim: 1
+    value: "(bAutoResolve=True)"
+  -
+    name: "HierarchySettings"
+    cpp_type: "FRigHierarchySettings"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x10001000000001"
+    array_dim: 1
+    value: "(ElementNameDisplayMode=Auto,ProceduralElementLimit=2000)"
+  -
+    name: "RigModuleSettings"
+    cpp_type: "FRigModuleSettings"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x10010000000001"
+    array_dim: 1
+    value: "(Identifier=(Name=\"\",Type=\"Module\"),Icon=None,Category=\"\",Keywords=\"\",Description=\"\",ExposedConnectors=)"
+  -
+    name: "CustomThumbnail"
+    cpp_type: "FString"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18010000000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "ModuleReferenceData"
+    cpp_type: "TArray"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x10010000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ConnectionMap"
+    cpp_type: "TMap"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x10000020000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "ArrayConnectionMap"
+    cpp_type: "TMap"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x10000000000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "PublicFunctions"
+    cpp_type: "TArray"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x20090020000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GizmoLibrary"
+    cpp_type: "TSoftObjectPtr<UControlRigShapeLibrary>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x1C000820000000"
+    array_dim: 1
+    value: "None"
+  -
+    name: "ShapeLibraries"
+    cpp_type: "TArray"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x14000800000201"
+    array_dim: 1
+    value: "(\"/ControlRig/Controls/DefaultGizmoLibraryNormalized.DefaultGizmoLibraryNormalized\")"
+  -
+    name: "Statistics"
+    cpp_type: "FRigVMStatistics"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Transient, raw=0x10001820202000"
+    array_dim: 1
+    value: "(BytesForCDO=0,BytesPerInstance=0,LiteralMemory=(RegisterCount=0,DataBytes=0,TotalBytes=0),WorkMemory=(RegisterCount=0,DataBytes=0,TotalBytes=0),DebugMemory=(RegisterCount=0,DataBytes=0,TotalBytes=0),BytesForCaching=0,ByteCode=(InstructionCount=0,DataBytes=0))"
+  -
+    name: "DrawContainer"
+    cpp_type: "FRigVMDrawContainer"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x10000000000001"
+    array_dim: 1
+    value: "(Instructions=)"
+  -
+    name: "Influences"
+    cpp_type: "FRigInfluenceMapPerEvent"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, raw=0x10000000000001"
+    array_dim: 1
+    value: "(Maps=,EventToIndex=())"
+  -
+    name: "HierarchyContainer"
+    cpp_type: "FRigHierarchyContainer"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x10000820000000"
+    array_dim: 1
+    value: "(BoneHierarchy=(Bones=),SpaceHierarchy=(Spaces=),ControlHierarchy=(Controls=),CurveContainer=(Curves=))"
+  -
+    name: "Hierarchy"
+    cpp_type: "TObjectPtr<URigHierarchy>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x11C001000000214"
+    array_dim: 1
+    value: "Hierarchy"
+  -
+    name: "ModularRigModel"
+    cpp_type: "FModularRigModel"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x10000000000014"
+    array_dim: 1
+    value: "(Modules=,Connections=(ConnectionList=),PreviousModulePaths=())"
+  -
+    name: "ControlRigType"
+    cpp_type: "EControlRigType"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "IndependentRig"
+  -
+    name: "ItemTypeDisplayName"
+    cpp_type: "FName"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "Control Rig"
+  -
+    name: "bSupportsInversion"
+    cpp_type: "bool"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48011040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bSupportsControls"
+    cpp_type: "bool"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48011040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "PreviewSkeletalMesh"
+    cpp_type: "TSoftObjectPtr<USkeletalMesh>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x4C010800000001"
+    array_dim: 1
+    value: "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple"
+  -
+    name: "SourceHierarchyImport"
+    cpp_type: "TSoftObjectPtr<UObject>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x4C010000200001"
+    array_dim: 1
+    value: "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin"
+  -
+    name: "SourceCurveImport"
+    cpp_type: "TSoftObjectPtr<UObject>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x4C010000200001"
+    array_dim: 1
+    value: "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin"
+  -
+    name: "bExposesAnimatableControls"
+    cpp_type: "bool"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x48011040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bAllowMultipleInstances"
+    cpp_type: "bool"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18011040000201"
+    array_dim: 1
+    value: "False"
+  -
+    name: "Validator"
+    cpp_type: "TObjectPtr<UControlRigValidator>"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x14C001000000200"
+    array_dim: 1
+    value: "ControlRigValidator"
+  -
+    name: "ModulesRecompilationBracket"
+    cpp_type: "int32"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "Transient, raw=0x48001040202200"
+    array_dim: 1
+    value: "0"
+  -
+    name: "DebugBoneRadius"
+    cpp_type: "float"
+    owner: "/Script/ControlRigDeveloper.ControlRigBlueprint"
+    property_flags: "None, raw=0x48001040000200"
+    array_dim: 1
+    value: "1.000000"
+  -
+    name: "FunctionLibraryEdGraph"
+    cpp_type: "TObjectPtr<URigVMEdGraph>"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x11C001800000200"
+    array_dim: 1
+    value: "RigVMFunctionLibraryEdGraph"
+  -
+    name: "RigGraphDisplaySettings"
+    cpp_type: "FRigVMEdGraphDisplaySettings"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, raw=0x10000000000001"
+    array_dim: 1
+    value: "(bShowNodeInstructionIndex=False,bShowNodeRunCounts=False,NodeRunLowerBound=0,NodeRunLimit=256,AverageFrames=64,bAutoDetermineRange=True,MinDurationColor=(R=0.000000,G=1.000000,B=0.000000,A=1.000000),MaxDurationColor=(R=1.000000,G=0.000000,B=0.000000,A=1.000000),TagDisplayMode=All)"
+  -
+    name: "VMRuntimeSettings"
+    cpp_type: "FRigVMRuntimeSettings"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, raw=0x10000000000001"
+    array_dim: 1
+    value: "(MaximumArraySize=2048,bEnableProfiling=False)"
+  -
+    name: "VMCompileSettings"
+    cpp_type: "FRigVMCompileSettings"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, BlueprintVisible, raw=0x10000000000005"
+    array_dim: 1
+    value: "(SurpressInfoMessages=True,SurpressWarnings=False,SurpressErrors=False,EnablePinWatches=True,SetupNodeInstructionIndex=True,ASTErrorsAsNotifications=False,bWarnAboutDeprecatedNodes=False,bWarnAboutDuplicateEvents=False)"
+  -
+    name: "PythonLogSettings"
+    cpp_type: "FRigVMPythonSettings"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, raw=0x10001000000001"
+    array_dim: 1
+    value: "()"
+  -
+    name: "UserDefinedStructGuidToPathName"
+    cpp_type: "TMap"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x10000000000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "UserDefinedEnumToPathName"
+    cpp_type: "TMap"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x10000000000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "UserDefinedTypesInUse"
+    cpp_type: "TSet"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Transient, raw=0x114000000002200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Model"
+    cpp_type: "TObjectPtr<URigVMGraph>"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x12C081820000200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "FunctionLibrary"
+    cpp_type: "TObjectPtr<URigVMFunctionLibrary>"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x12C081820000200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "RigVMClient"
+    cpp_type: "FRigVMClient"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x20080000000000"
+    array_dim: 1
+    value: "(Models=(\"RigVMModel\"),FunctionLibrary=\"RigVMFunctionLibrary\")"
+  -
+    name: "ReferencedObjectPathsStored"
+    cpp_type: "bool"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x28081840000200"
+    array_dim: 1
+    value: "True"
+  -
+    name: "ReferencedObjectPaths"
+    cpp_type: "TArray"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "None, raw=0x20080800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "PublicGraphFunctions"
+    cpp_type: "TArray"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x20090000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "FunctionReferenceNodeData"
+    cpp_type: "TArray"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x20090000000200"
+    array_dim: 1
+    value: "((ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK:RigVMModel.FootTrace\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK:RigVMFunctionLibrary.FootTrace\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C\")),(ReferenceNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK:RigVMModel.FootTrace_1\",ReferencedFunctionIdentifier=(LibraryNodePath=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK:RigVMFunctionLibrary.FootTrace\",HostObject=\"/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C\")))"
+  -
+    name: "AssetVariant"
+    cpp_type: "FRigVMVariant"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x20090800000001"
+    array_dim: 1
+    value: "(Guid=83732C484BAD34D702626C858AFF77CA,Tags=)"
+  -
+    name: "SupportedEventNames"
+    cpp_type: "TArray"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x40010000000200"
+    array_dim: 1
+    value: "(\"Forwards Solve\")"
+  -
+    name: "EditorHost"
+    cpp_type: "TObjectPtr<URigVMHost>"
+    owner: "/Script/RigVMDeveloper.RigVMBlueprint"
+    property_flags: "Transient, raw=0x12C081000002200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "BlueprintType"
+    cpp_type: "TEnumAsByte<EBlueprintType>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "BPTYPE_Normal"
+  -
+    name: "bRecompileOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Config, raw=0x18001000004000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bHasBeenRegenerated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bIsRegeneratingOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bBeingCompiled"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bIsNewlyCreated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bForceFullEditor"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bQueuedForCompilation"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bRunConstructionScriptOnDrag"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bRunConstructionScriptInSequencer"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateConstClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateAbstractClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDisplayCompilePIEWarning"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bDeprecate"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDuplicatingReadOnly"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001800000000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "ShouldCookPropertyGuidsValue"
+    cpp_type: "EShouldCookBlueprintPropertyGuids"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Inherit"
+  -
+    name: "CompileMode"
+    cpp_type: "EBlueprintCompileMode"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Default"
+  -
+    name: "Status"
+    cpp_type: "TEnumAsByte<EBlueprintStatus>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840002200"
+    array_dim: 1
+    value: "BS_UpToDate"
+  -
+    name: "BlueprintDisplayName"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintDescription"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintNamespace"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18010800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintCategory"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "HideCategories"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x10000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintSystemVersion"
+    cpp_type: "int32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "2"
+  -
+    name: "IntermediateGeneratedGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "EventGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "PRIVATE_CachedMacroInfo"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "ComponentClassOverrides"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GeneratedVariables"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "CategorySorting"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: "(\"Forwards Solve Graph\",\"Default\",\"\")"
+  -
+    name: "ImportedNamespaces"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x10010800000200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Bookmarks"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "BookmarkNodes"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "Breakpoints"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "WatchedPins"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "DeprecatedPinWatches"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ComponentTemplateNameIndex"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OldToNewComponentTemplateNames"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Extensions"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ThumbnailInfo"
+    cpp_type: "TObjectPtr<UThumbnailInfo>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, InstancedReference, raw=0x11E0018000A0209"
+    array_dim: 1
+    value: "None"
+  -
+    name: "CrcLastCompiledCDO"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "2550858441"
+  -
+    name: "CrcLastCompiledSignature"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "2599349417"
+  -
+    name: "bCachedDependenciesUpToDate"
+    cpp_type: "bool"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "CachedDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedDependents"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "(\"/Script/Engine.AnimBlueprint'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed'\")"
+  -
+    name: "CachedUDSDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OriginalClass"
+    cpp_type: "TObjectPtr<UClass>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x11C001800202200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "bLegacyNeedToPurgeSkelRefs"
+    cpp_type: "bool"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "BlueprintGuid"
+    cpp_type: "FGuid"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x48001040000200"
+    array_dim: 1
+    value: "B0862FAC42F7958D3CC5C1928405805B"
+implemented_interfaces:
+  []
+member_variables:
+  -
+    name: "ZOffset_L_Target"
+    guid: "5E3CA8E7-4708-E57C-C429-D997450D0296"
+    friendly_name: "ZOffset L Target"
+    category: "Default"
+    pin_type: "category=real, subcategory=double, container=None"
+    declared_default: ""
+    generated_default: "0.000000"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "double"
+    generated_property_name: "ZOffset_L_Target"
+    metadata:
+      []
+  -
+    name: "ZOffset_R_Target"
+    guid: "266C8E72-4D15-9A91-C0AF-369415AFEFF2"
+    friendly_name: "ZOffset R Target"
+    category: "Default"
+    pin_type: "category=real, subcategory=double, container=None"
+    declared_default: ""
+    generated_default: "0.000000"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "double"
+    generated_property_name: "ZOffset_R_Target"
+    metadata:
+      []
+  -
+    name: "ZOffset_L"
+    guid: "10EAC063-4115-F714-C7BA-EFAF8449DC88"
+    friendly_name: "ZOffset L"
+    category: "Default"
+    pin_type: "category=real, subcategory=double, container=None"
+    declared_default: ""
+    generated_default: "0.000000"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "double"
+    generated_property_name: "ZOffset_L"
+    metadata:
+      []
+  -
+    name: "ZOffset_R"
+    guid: "82314312-4684-35F4-2758-E5B69DA2826A"
+    friendly_name: "ZOffset R"
+    category: "Default"
+    pin_type: "category=real, subcategory=double, container=None"
+    declared_default: ""
+    generated_default: "0.000000"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "double"
+    generated_property_name: "ZOffset_R"
+    metadata:
+      []
+  -
+    name: "ZOffset_Pelvis"
+    guid: "047694AE-4A80-4909-ABCD-3783D5D85FDB"
+    friendly_name: "ZOffset Pelvis"
+    category: "Default"
+    pin_type: "category=real, subcategory=double, container=None"
+    declared_default: ""
+    generated_default: "0.000000"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "double"
+    generated_property_name: "ZOffset_Pelvis"
+    metadata:
+      []
+  -
+    name: "ShouldDoIKTrace"
+    guid: "7080F0D4-4DF4-BBF3-914A-0489DE815B7B"
+    friendly_name: "Should Do IKTrace"
+    category: "Default"
+    pin_type: "category=bool, container=None"
+    declared_default: ""
+    generated_default: "False"
+    property_flags: "Edit, BlueprintVisible, raw=0x5"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "bool"
+    generated_property_name: "ShouldDoIKTrace"
+    metadata:
+      []
+generated_class_properties:
+  -
+    name: "ZOffset_L_Target"
+    cpp_type: "double"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "0.000000"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+  -
+    name: "ZOffset_R_Target"
+    cpp_type: "double"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "0.000000"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+  -
+    name: "ZOffset_L"
+    cpp_type: "double"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "0.000000"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+  -
+    name: "ZOffset_R"
+    cpp_type: "double"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "0.000000"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+  -
+    name: "ZOffset_Pelvis"
+    cpp_type: "double"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "0.000000"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+  -
+    name: "ShouldDoIKTrace"
+    cpp_type: "bool"
+    owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, raw=0x8001040000205"
+    default_value: "False"
+    owner_blueprint: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+inherited_blueprint_generated_properties:
+  []
+simple_construction_script:
+  []
+component_templates:
+  []
+inheritable_component_overrides:
+  []
+timelines:
+  []
+functions:
+  []
+generated_functions_by_class_hierarchy:
+  []
+graphs:
+  -
+    name: "FootTrace_SubGraph"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK:FootTrace_SubGraph"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Function"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 8
+    raw_file: "CR_Mannequin_FootIK/Function_FootTrace_SubGraph.txt"
+    structured_file: "CR_Mannequin_FootIK/Function_FootTrace_SubGraph.txt"
+    dot_file: "CR_Mannequin_FootIK/Function_FootTrace_SubGraph.dot"
+    mmid_file: "CR_Mannequin_FootIK/Function_FootTrace_SubGraph.mmid"
+  -
+    name: "Rig"
+    path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK:Rig"
+    class: "/Script/ControlRigDeveloper.ControlRigGraph"
+    kind: "Ubergraph"
+    schema: "/Script/ControlRigDeveloper.Default__ControlRigGraphSchema"
+    node_count: 41
+    raw_file: "CR_Mannequin_FootIK/Ubergraph_Rig.txt"
+    structured_file: "CR_Mannequin_FootIK/Ubergraph_Rig.txt"
+    dot_file: "CR_Mannequin_FootIK/Ubergraph_Rig.dot"
+    mmid_file: "CR_Mannequin_FootIK/Ubergraph_Rig.mmid"

@@ -1,0 +1,4 @@
+﻿digraph "UserConstructionScript" {
+  label="BP_ThirdPersonCharacter::UserConstructionScript";
+  node_74E04FBF4DABFC3A7E57C09F966C5C77 [label="Construction Script"];
+}

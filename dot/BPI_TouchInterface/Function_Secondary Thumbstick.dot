@@ -1,0 +1,4 @@
+﻿digraph "Secondary Thumbstick" {
+  label="BPI_TouchInterface::Secondary Thumbstick";
+  node_04F8636446D2F0542DA0DAB8B712C3AB [label="Secondary Thumbstick"];
+}

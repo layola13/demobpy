@@ -1,0 +1,1760 @@
+﻿blueprint:
+  name: "BP_JumpPad"
+  asset_path: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  class: "/Script/Engine.Blueprint"
+  blueprint_type: "BPTYPE_Normal"
+  parent_class: "/Script/Engine.Actor"
+  generated_class: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+  skeleton_generated_class: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.SKEL_BP_JumpPad_C"
+class_hierarchy:
+  -
+    class: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    name: "BP_JumpPad_C"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+    native_class: false
+  -
+    class: "/Script/Engine.Actor"
+    name: "Actor"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/CoreUObject.Object"
+    name: "Object"
+    owner_blueprint: "None"
+    native_class: true
+blueprint_reflected_properties:
+  -
+    name: "BlueprintType"
+    cpp_type: "TEnumAsByte<EBlueprintType>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "BPTYPE_Normal"
+  -
+    name: "bRecompileOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Config, raw=0x18001000004000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bHasBeenRegenerated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bIsRegeneratingOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bBeingCompiled"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bIsNewlyCreated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bForceFullEditor"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bQueuedForCompilation"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bRunConstructionScriptOnDrag"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bRunConstructionScriptInSequencer"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateConstClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateAbstractClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDisplayCompilePIEWarning"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bDeprecate"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDuplicatingReadOnly"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001800000000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "ShouldCookPropertyGuidsValue"
+    cpp_type: "EShouldCookBlueprintPropertyGuids"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Inherit"
+  -
+    name: "CompileMode"
+    cpp_type: "EBlueprintCompileMode"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Default"
+  -
+    name: "Status"
+    cpp_type: "TEnumAsByte<EBlueprintStatus>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840002200"
+    array_dim: 1
+    value: "BS_UpToDate"
+  -
+    name: "BlueprintDisplayName"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintDescription"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintNamespace"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18010800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintCategory"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "HideCategories"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x10000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintSystemVersion"
+    cpp_type: "int32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "2"
+  -
+    name: "IntermediateGeneratedGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "EventGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: "(\"/Script/Engine.EdGraph'/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad:ReceiveActorBeginOverlap'\")"
+  -
+    name: "PRIVATE_CachedMacroInfo"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "ComponentClassOverrides"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GeneratedVariables"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "CategorySorting"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: "(\"Default\",\"\",\"Event Graph\")"
+  -
+    name: "ImportedNamespaces"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x10010800000200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Bookmarks"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "BookmarkNodes"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "Breakpoints"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "WatchedPins"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "DeprecatedPinWatches"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ComponentTemplateNameIndex"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OldToNewComponentTemplateNames"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Extensions"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ThumbnailInfo"
+    cpp_type: "TObjectPtr<UThumbnailInfo>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, InstancedReference, raw=0x11E0018000A0209"
+    array_dim: 1
+    value: "None"
+  -
+    name: "CrcLastCompiledCDO"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "1812636161"
+  -
+    name: "CrcLastCompiledSignature"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "1801963237"
+  -
+    name: "bCachedDependenciesUpToDate"
+    cpp_type: "bool"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "True"
+  -
+    name: "CachedDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedDependents"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedUDSDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OriginalClass"
+    cpp_type: "TObjectPtr<UClass>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x11C001800202200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "bLegacyNeedToPurgeSkelRefs"
+    cpp_type: "bool"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "BlueprintGuid"
+    cpp_type: "FGuid"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x48001040000200"
+    array_dim: 1
+    value: "7BCE2C7D407417763FA6E59452A1770E"
+implemented_interfaces:
+  []
+member_variables:
+  -
+    name: "Velocity"
+    guid: "6F5E8DA0-4FED-EA04-1AA4-E28F2DC026B1"
+    friendly_name: "Velocity"
+    category: "Default"
+    pin_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector, container=None"
+    declared_default: ""
+    generated_default: "(X=0.000000,Y=0.000000,Z=800.000000)"
+    property_flags: "Edit, BlueprintVisible, raw=0x5"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "FVector"
+    generated_property_name: "Velocity"
+    metadata:
+      []
+  -
+    name: "Color Target"
+    guid: "1A09BC08-4B33-F423-2A6D-9E9324F6DB08"
+    friendly_name: "Color Target"
+    category: "Default"
+    pin_type: "category=struct, subcategory_object=/Script/CoreUObject.LinearColor, container=None"
+    declared_default: ""
+    generated_default: "(R=1.000000,G=1.000000,B=1.000000,A=1.000000)"
+    property_flags: "Edit, BlueprintVisible, raw=0x5"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "FLinearColor"
+    generated_property_name: "Color Target"
+    metadata:
+      []
+  -
+    name: "Exclusion Tag"
+    guid: "2C1DAB47-4088-55DB-6A38-169C595C4220"
+    friendly_name: "Exclusion Tag"
+    category: "Default"
+    pin_type: "category=name, container=None"
+    declared_default: ""
+    generated_default: "Dead"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "FName"
+    generated_property_name: "Exclusion Tag"
+    metadata:
+      []
+generated_class_properties:
+  -
+    name: "UberGraphFrame"
+    cpp_type: "FPointerToUberGraphFrame"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: false
+    property_flags: "Transient, raw=0x202200"
+    default_value: "()"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "Cylinder1"
+    cpp_type: "UStaticMeshComponent*"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "PointLight"
+    cpp_type: "UPointLightComponent*"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "NS_JumpDemo"
+    cpp_type: "UNiagaraComponent*"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "Sphere"
+    cpp_type: "USphereComponent*"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "Cylinder"
+    cpp_type: "UStaticMeshComponent*"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "DefaultSceneRoot"
+    cpp_type: "USceneComponent*"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "Velocity"
+    cpp_type: "FVector"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, raw=0x8001040000205"
+    default_value: "(X=0.000000,Y=0.000000,Z=800.000000)"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "Color Target"
+    cpp_type: "FLinearColor"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, raw=0x8001040000205"
+    default_value: "(R=1.000000,G=1.000000,B=1.000000,A=1.000000)"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+  -
+    name: "Exclusion Tag"
+    cpp_type: "FName"
+    owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    default_value: "Dead"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+inherited_blueprint_generated_properties:
+  []
+simple_construction_script:
+  path: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C:SimpleConstructionScript_0"
+  owner_class: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+  parent_class: "/Script/Engine.Actor"
+  all_node_count: 6
+  root_nodes:
+    -
+      variable_name: "DefaultSceneRoot"
+      variable_guid: "47F85311-432C-B306-A058-6AA68A2122B4"
+      is_default_scene_root: true
+      is_root_node: true
+      component_class: "/Script/Engine.SceneComponent"
+      component_template: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C:DefaultSceneRoot_GEN_VARIABLE"
+      attach_to_name: "None"
+      parent_component_or_variable_name: "None"
+      parent_component_owner_class_name: "None"
+      parent_component_native: false
+      category_name: "Default"
+      resolved_parent_component_template: "None"
+      metadata:
+        []
+      component_template_properties:
+        -
+          name: "AttachSocketName"
+          cpp_type: "FName"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Replicated, RepNotify, raw=0x48001140000220"
+          array_dim: 1
+          value: "None"
+        -
+          name: "RelativeLocation"
+          cpp_type: "FVector"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Replicated, RepNotify, raw=0x48001140000235"
+          array_dim: 1
+          value: "(X=0.000000,Y=0.000000,Z=0.000000)"
+        -
+          name: "RelativeRotation"
+          cpp_type: "FRotator"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Replicated, RepNotify, raw=0x40001140000235"
+          array_dim: 1
+          value: "(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)"
+        -
+          name: "RelativeScale3D"
+          cpp_type: "FVector"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Replicated, RepNotify, raw=0x48001140000235"
+          array_dim: 1
+          value: "(X=1.000000,Y=1.000000,Z=1.000000)"
+        -
+          name: "ComponentVelocity"
+          cpp_type: "FVector"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "None, raw=0x18001040000200"
+          array_dim: 1
+          value: "(X=0.000000,Y=0.000000,Z=0.000000)"
+        -
+          name: "bComponentToWorldUpdated"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Transient, raw=0x48001000002000"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bAbsoluteLocation"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, Replicated, RepNotify, AdvancedDisplay, raw=0x48041100000025"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bAbsoluteRotation"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, Replicated, RepNotify, AdvancedDisplay, raw=0x48041100000025"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bAbsoluteScale"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, Replicated, RepNotify, AdvancedDisplay, raw=0x48041100000025"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bVisible"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Replicated, RepNotify, raw=0x48001100000035"
+          array_dim: 1
+          value: "True"
+        -
+          name: "bShouldBeAttached"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Transient, Replicated, raw=0x48001000002020"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bShouldSnapLocationWhenAttached"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Transient, Replicated, raw=0x48001000002020"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bShouldSnapRotationWhenAttached"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Transient, Replicated, raw=0x48001000002020"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bShouldSnapScaleWhenAttached"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Transient, Replicated, raw=0x48001000002020"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bHiddenEdTemporary"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Transient, raw=0x48001800002000"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bShouldUpdatePhysicsVolume"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x48041000000005"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bHiddenInGame"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Interp, raw=0x18001200000015"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bBoundsChangeTriggersStreamingDataRebuild"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "None, raw=0x18001000000000"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bUseAttachParentBound"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bComputeFastLocalBounds"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "None, raw=0x18001000000000"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bComputeBoundsOnceForGame"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "None, raw=0x18001000000000"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bComputedBoundsOnceForGame"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "None, raw=0x18001000000000"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bIsNotRenderAttachmentRoot"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "None, raw=0x18001000000000"
+          array_dim: 1
+          value: "False"
+        -
+          name: "bVisualizeComponent"
+          cpp_type: "uint8"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "None, raw=0x18001800000000"
+          array_dim: 1
+          value: "True"
+        -
+          name: "Mobility"
+          cpp_type: "TEnumAsByte<EComponentMobility::Type>"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Replicated, raw=0x18001040000235"
+          array_dim: 1
+          value: "Movable"
+        -
+          name: "DetailMode"
+          cpp_type: "TEnumAsByte<EDetailMode>"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+          array_dim: 1
+          value: "DM_Low"
+        -
+          name: "PhysicsVolumeChangedDelegate"
+          cpp_type: "FPhysicsVolumeChanged"
+          owner: "/Script/Engine.SceneComponent"
+          property_flags: "InstancedReference, raw=0x10001010080000"
+          array_dim: 1
+          value: "()"
+      children:
+        -
+          variable_name: "Cylinder"
+          variable_guid: "7A59516F-4E9C-6C4B-6CFC-F481B7D4D3B8"
+          is_default_scene_root: false
+          is_root_node: false
+          component_class: "/Script/Engine.StaticMeshComponent"
+          component_template: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C:Cylinder_GEN_VARIABLE"
+          attach_to_name: "None"
+          parent_component_or_variable_name: "None"
+          parent_component_owner_class_name: "None"
+          parent_component_native: false
+          category_name: "Default"
+          resolved_parent_component_template: "None"
+          metadata:
+            []
+          component_template_properties:
+            -
+              name: "ForcedLodModel"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0"
+            -
+              name: "MinLOD"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0"
+            -
+              name: "SubDivisionStepSize"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001040000200"
+              array_dim: 1
+              value: "32"
+            -
+              name: "WireframeColorOverride"
+              cpp_type: "FColor"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "(B=255,G=255,R=255,A=255)"
+            -
+              name: "WorldPositionOffsetDisableDistance"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0"
+            -
+              name: "bForceNaniteForMasked"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisallowNanite"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bForceDisableNanite"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001000000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEvaluateWorldPositionOffset"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bWorldPositionOffsetWritesVelocity"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bEvaluateWorldPositionOffsetInRayTracing"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "SelectedEditorSection"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001840002200"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "SelectedEditorMaterial"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001840002200"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "SectionIndexPreview"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001840002200"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "MaterialIndexPreview"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001840002200"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "StaticMeshImportVersion"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001840000200"
+              array_dim: 1
+              value: "1"
+            -
+              name: "bOverrideWireframeColor"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x18001000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideMinLOD"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideNavigationExport"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bForceNavigationObstacle"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bDisallowMeshPaintPerInstance"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001020000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bIgnoreInstanceForTextureStreaming"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideLightMapRes"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x18001000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bCastDistanceFieldIndirectShadow"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideDistanceFieldSelfShadowBias"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bUseSubDivisions"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001000000000"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bUseDefaultCollision"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, raw=0x18001000000001"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bCustomOverrideVertexColorPerLOD"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001800000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisplayVertexColors"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001800002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisplayPhysicalMaterialMasks"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001800002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisplayNaniteFallbackMesh"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001800000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bRegistering"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001800002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bSortTriangles"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bReverseCulling"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEnableVertexColorMeshPainting"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bEnableTextureColorMeshPainting"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bOverrideMeshPaintTextureCoordinateIndex"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideMeshPaintTextureResolution"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "OverriddenMeshPaintTextureCoordinateIndex"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "0"
+            -
+              name: "OverriddenMeshPaintTextureResolution"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "0"
+            -
+              name: "OverriddenLightMapRes"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x18001040000215"
+              array_dim: 1
+              value: "64"
+            -
+              name: "MaterialCacheTileCount"
+              cpp_type: "FIntPoint"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "(X=8,Y=8)"
+            -
+              name: "DistanceFieldIndirectShadowMinVisibility"
+              cpp_type: "float"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0.100000"
+            -
+              name: "DistanceFieldSelfShadowBias"
+              cpp_type: "float"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0.000000"
+            -
+              name: "StreamingDistanceMultiplier"
+              cpp_type: "float"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "1.000000"
+            -
+              name: "NanitePixelProgrammableDistance"
+              cpp_type: "float"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0.000000"
+            -
+              name: "StaticMeshDerivedDataKey"
+              cpp_type: "FString"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18000800000200"
+              array_dim: 1
+              value: ""
+            -
+              name: "LightmassSettings"
+              cpp_type: "FLightmassPrimitiveSettings"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, raw=0x10001000000001"
+              array_dim: 1
+              value: "(bUseTwoSidedLighting=False,bShadowIndirectOnly=False,bUseEmissiveForStaticLighting=False,bUseVertexNormalForHemisphereGather=False,EmissiveLightFalloffExponent=8.000000,EmissiveLightExplicitInfluenceRadius=0.000000,EmissiveBoost=1.000000,DiffuseBoost=1.000000,FullyOccludedSamplesFraction=1.000000)"
+          children:
+            []
+        -
+          variable_name: "Sphere"
+          variable_guid: "0901CA8E-4F2A-18CF-10E2-F89C7F4C58DB"
+          is_default_scene_root: false
+          is_root_node: false
+          component_class: "/Script/Engine.SphereComponent"
+          component_template: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C:Sphere_GEN_VARIABLE"
+          attach_to_name: "None"
+          parent_component_or_variable_name: "None"
+          parent_component_owner_class_name: "None"
+          parent_component_native: false
+          category_name: "Default"
+          resolved_parent_component_template: "None"
+          metadata:
+            []
+          component_template_properties:
+            -
+              name: "SphereRadius"
+              cpp_type: "float"
+              owner: "/Script/Engine.SphereComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x2808104000021D"
+              array_dim: 1
+              value: "77.437134"
+          children:
+            []
+        -
+          variable_name: "NS_JumpDemo"
+          variable_guid: "98F36462-47CB-1032-6A46-FEAB00334C0D"
+          is_default_scene_root: false
+          is_root_node: false
+          component_class: "/Script/Niagara.NiagaraComponent"
+          component_template: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C:NS_JumpDemo_GEN_VARIABLE"
+          attach_to_name: "None"
+          parent_component_or_variable_name: "None"
+          parent_component_owner_class_name: "None"
+          parent_component_native: false
+          category_name: "Default"
+          resolved_parent_component_template: "None"
+          metadata:
+            []
+          component_template_properties:
+            -
+              name: "TickBehavior"
+              cpp_type: "ENiagaraTickBehavior"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, raw=0x48001040000201"
+              array_dim: 1
+              value: "UsePrereqs"
+            -
+              name: "RandomSeedOffset"
+              cpp_type: "int32"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, raw=0x48001040000201"
+              array_dim: 1
+              value: "0"
+            -
+              name: "OverrideParameters"
+              cpp_type: "FNiagaraUserRedirectionParameterStore"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "None, raw=0x40000000000000"
+              array_dim: 1
+              value: "(UserParameterRedirects=(((Name=\"Color\",TypeDefHandle=(RegisteredTypeIndex=101)), (Name=\"User.Color\",TypeDefHandle=(RegisteredTypeIndex=101)))),ParameterOffsets=(),SortedParameterOffsets=((Offset=0,Name=\"User.Color\",TypeDefHandle=(RegisteredTypeIndex=101))),ParameterData=(0,0,0,0,206,197,191,61,176,170,30,63,0,0,0,64),DataInterfaces=,UObjects=,OriginalPositionData=,ParameterGuidMapping=())"
+            -
+              name: "bEnableGpuComputeDebug"
+              cpp_type: "uint8"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, raw=0x48001000000001"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideWarmupSettings"
+              cpp_type: "uint8"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, raw=0x48001000000001"
+              array_dim: 1
+              value: "False"
+            -
+              name: "WarmupTickCount"
+              cpp_type: "int32"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, raw=0x48001040000201"
+              array_dim: 1
+              value: "0"
+            -
+              name: "WarmupTickDelta"
+              cpp_type: "float"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, raw=0x48001040000201"
+              array_dim: 1
+              value: "0.066667"
+            -
+              name: "bAutoDestroy"
+              cpp_type: "uint8"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "None, raw=0x48001000000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bRenderingEnabled"
+              cpp_type: "uint8"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "None, raw=0x48001000000000"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bAutoManageAttachment"
+              cpp_type: "uint8"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x18001000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bAutoAttachWeldSimulatedBodies"
+              cpp_type: "uint8"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "MaxTimeBeforeForceUpdateTransform"
+              cpp_type: "float"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "None, raw=0x18001040000200"
+              array_dim: 1
+              value: "5.000000"
+            -
+              name: "OcclusionQueryMode"
+              cpp_type: "ENiagaraOcclusionQueryMode"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x280C1040000215"
+              array_dim: 1
+              value: "Default"
+            -
+              name: "OnSystemFinished"
+              cpp_type: "FOnNiagaraSystemFinished"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "InstancedReference, raw=0x10000010280200"
+              array_dim: 1
+              value: "()"
+            -
+              name: "AutoAttachSocketName"
+              cpp_type: "FName"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "None"
+            -
+              name: "AutoAttachLocationRule"
+              cpp_type: "EAttachmentRule"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "KeepRelative"
+            -
+              name: "AutoAttachRotationRule"
+              cpp_type: "EAttachmentRule"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "KeepRelative"
+            -
+              name: "AutoAttachScaleRule"
+              cpp_type: "EAttachmentRule"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "KeepRelative"
+            -
+              name: "bWaitForCompilationOnActivate"
+              cpp_type: "uint8"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, raw=0x18001800000001"
+              array_dim: 1
+              value: "False"
+            -
+              name: "SimCacheDebugNumFramesToCapture"
+              cpp_type: "TOptional"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, raw=0x18001840000201"
+              array_dim: 1
+              value: "()"
+            -
+              name: "bAllowScalability"
+              cpp_type: "uint8"
+              owner: "/Script/Niagara.NiagaraComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x48001000000005"
+              array_dim: 1
+              value: "True"
+          children:
+            []
+        -
+          variable_name: "PointLight"
+          variable_guid: "B33E1EF9-4975-3908-5E72-EE84B9E5FA47"
+          is_default_scene_root: false
+          is_root_node: false
+          component_class: "/Script/Engine.PointLightComponent"
+          component_template: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C:PointLight_GEN_VARIABLE"
+          attach_to_name: "None"
+          parent_component_or_variable_name: "None"
+          parent_component_owner_class_name: "None"
+          parent_component_native: false
+          category_name: "Default"
+          resolved_parent_component_template: "None"
+          metadata:
+            []
+          component_template_properties:
+            -
+              name: "bUseInverseSquaredFalloff"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.PointLightComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "True"
+            -
+              name: "LightFalloffExponent"
+              cpp_type: "float"
+              owner: "/Script/Engine.PointLightComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Interp, AdvancedDisplay, raw=0x18041240000215"
+              array_dim: 1
+              value: "8.000000"
+            -
+              name: "SourceRadius"
+              cpp_type: "float"
+              owner: "/Script/Engine.PointLightComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Interp, raw=0x18001240000215"
+              array_dim: 1
+              value: "72.000000"
+            -
+              name: "SoftSourceRadius"
+              cpp_type: "float"
+              owner: "/Script/Engine.PointLightComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Interp, raw=0x18001240000215"
+              array_dim: 1
+              value: "0.000000"
+            -
+              name: "SourceLength"
+              cpp_type: "float"
+              owner: "/Script/Engine.PointLightComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Interp, raw=0x18001240000215"
+              array_dim: 1
+              value: "0.000000"
+          children:
+            []
+        -
+          variable_name: "Cylinder1"
+          variable_guid: "7C4F1675-46DC-6FE4-EC78-3CACE7415E02"
+          is_default_scene_root: false
+          is_root_node: false
+          component_class: "/Script/Engine.StaticMeshComponent"
+          component_template: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C:Cylinder1_GEN_VARIABLE"
+          attach_to_name: "None"
+          parent_component_or_variable_name: "None"
+          parent_component_owner_class_name: "None"
+          parent_component_native: false
+          category_name: "Default"
+          resolved_parent_component_template: "None"
+          metadata:
+            []
+          component_template_properties:
+            -
+              name: "ForcedLodModel"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0"
+            -
+              name: "MinLOD"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0"
+            -
+              name: "SubDivisionStepSize"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001040000200"
+              array_dim: 1
+              value: "32"
+            -
+              name: "WireframeColorOverride"
+              cpp_type: "FColor"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "(B=255,G=255,R=255,A=255)"
+            -
+              name: "WorldPositionOffsetDisableDistance"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0"
+            -
+              name: "bForceNaniteForMasked"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisallowNanite"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bForceDisableNanite"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001000000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEvaluateWorldPositionOffset"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bWorldPositionOffsetWritesVelocity"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bEvaluateWorldPositionOffsetInRayTracing"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "SelectedEditorSection"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001840002200"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "SelectedEditorMaterial"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001840002200"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "SectionIndexPreview"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001840002200"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "MaterialIndexPreview"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001840002200"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "StaticMeshImportVersion"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001840000200"
+              array_dim: 1
+              value: "1"
+            -
+              name: "bOverrideWireframeColor"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x18001000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideMinLOD"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideNavigationExport"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bForceNavigationObstacle"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bDisallowMeshPaintPerInstance"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001020000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bIgnoreInstanceForTextureStreaming"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideLightMapRes"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x18001000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bCastDistanceFieldIndirectShadow"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideDistanceFieldSelfShadowBias"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bUseSubDivisions"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001000000000"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bUseDefaultCollision"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, raw=0x18001000000001"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bCustomOverrideVertexColorPerLOD"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001800000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisplayVertexColors"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001800002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisplayPhysicalMaterialMasks"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001800002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisplayNaniteFallbackMesh"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18001800000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bRegistering"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Transient, raw=0x18001800002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bSortTriangles"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bReverseCulling"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEnableVertexColorMeshPainting"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bEnableTextureColorMeshPainting"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bOverrideMeshPaintTextureCoordinateIndex"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideMeshPaintTextureResolution"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "OverriddenMeshPaintTextureCoordinateIndex"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "0"
+            -
+              name: "OverriddenMeshPaintTextureResolution"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "0"
+            -
+              name: "OverriddenLightMapRes"
+              cpp_type: "int32"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x18001040000215"
+              array_dim: 1
+              value: "64"
+            -
+              name: "MaterialCacheTileCount"
+              cpp_type: "FIntPoint"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "(X=8,Y=8)"
+            -
+              name: "DistanceFieldIndirectShadowMinVisibility"
+              cpp_type: "float"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0.100000"
+            -
+              name: "DistanceFieldSelfShadowBias"
+              cpp_type: "float"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0.000000"
+            -
+              name: "StreamingDistanceMultiplier"
+              cpp_type: "float"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "1.000000"
+            -
+              name: "NanitePixelProgrammableDistance"
+              cpp_type: "float"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041040000215"
+              array_dim: 1
+              value: "0.000000"
+            -
+              name: "StaticMeshDerivedDataKey"
+              cpp_type: "FString"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "None, raw=0x18000800000200"
+              array_dim: 1
+              value: ""
+            -
+              name: "LightmassSettings"
+              cpp_type: "FLightmassPrimitiveSettings"
+              owner: "/Script/Engine.StaticMeshComponent"
+              property_flags: "Edit, raw=0x10001000000001"
+              array_dim: 1
+              value: "(bUseTwoSidedLighting=False,bShadowIndirectOnly=False,bUseEmissiveForStaticLighting=False,bUseVertexNormalForHemisphereGather=False,EmissiveLightFalloffExponent=8.000000,EmissiveLightExplicitInfluenceRadius=0.000000,EmissiveBoost=1.000000,DiffuseBoost=1.000000,FullyOccludedSamplesFraction=1.000000)"
+          children:
+            []
+component_templates:
+  []
+inheritable_component_overrides:
+  []
+timelines:
+  []
+functions:
+  -
+    name: "UserConstructionScript"
+    graph: "UserConstructionScript"
+    kind: "Function"
+    generated_function: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C:UserConstructionScript"
+    function_flags: "Public, BlueprintCallable, BlueprintEvent, Event, raw=0xC020800"
+    extra_flags: "None, raw=0x0"
+    tool_tip: ""
+    category: ""
+    keywords: ""
+    compact_node_title: ""
+    deprecation_message: ""
+    deprecated: false
+    call_in_editor: false
+    thread_safe: false
+    unsafe_during_actor_construction: false
+    enforce_const_correctness: true
+    parameters:
+      []
+    return_values:
+      []
+    local_variables:
+      []
+    metadata_map:
+      []
+generated_functions_by_class_hierarchy:
+  -
+    name: "UserConstructionScript"
+    owner_class: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+    declared_in_this_blueprint: true
+    function_flags: "Public, BlueprintCallable, BlueprintEvent, Event, raw=0xC020800"
+    num_parms: 0
+    parm_size: 0
+    parameters:
+      []
+    return_values:
+      []
+  -
+    name: "ReceiveActorBeginOverlap"
+    owner_class: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+    declared_in_this_blueprint: true
+    function_flags: "Public, BlueprintEvent, Event, raw=0x8020800"
+    num_parms: 1
+    parm_size: 8
+    parameters:
+      -
+        name: "OtherActor"
+        cpp_type: "AActor*"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x8001000000294"
+    return_values:
+      []
+  -
+    name: "ExecuteUbergraph_BP_JumpPad"
+    owner_class: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    owner_blueprint: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+    declared_in_this_blueprint: true
+    function_flags: "None, raw=0x8001"
+    num_parms: 1
+    parm_size: 4
+    parameters:
+      -
+        name: "EntryPoint"
+        cpp_type: "int32"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x8001040000294"
+    return_values:
+      []
+graphs:
+  -
+    name: "UserConstructionScript"
+    path: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad:UserConstructionScript"
+    class: "/Script/Engine.EdGraph"
+    kind: "Function"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 11
+    raw_file: "BP_JumpPad/Function_UserConstructionScript.txt"
+    structured_file: "BP_JumpPad/Function_UserConstructionScript.txt"
+    dot_file: "BP_JumpPad/Function_UserConstructionScript.dot"
+    mmid_file: "BP_JumpPad/Function_UserConstructionScript.mmid"
+  -
+    name: "EventGraph"
+    path: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad:EventGraph"
+    class: "/Script/Engine.EdGraph"
+    kind: "Ubergraph"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 13
+    raw_file: "BP_JumpPad/Ubergraph_EventGraph.txt"
+    structured_file: "BP_JumpPad/Ubergraph_EventGraph.txt"
+    dot_file: "BP_JumpPad/Ubergraph_EventGraph.dot"
+    mmid_file: "BP_JumpPad/Ubergraph_EventGraph.mmid"

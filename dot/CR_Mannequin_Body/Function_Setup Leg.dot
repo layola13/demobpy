@@ -1,0 +1,4 @@
+﻿digraph "Setup Leg" {
+  label="CR_Mannequin_Body::Setup Leg";
+  empty_graph [label="Setup Leg"];
+}

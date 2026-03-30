@@ -1,0 +1,4 @@
+﻿digraph "Exponential Softness_SubGraph" {
+  label="CR_Mannequin_Body::Exponential Softness_SubGraph";
+  empty_graph [label="Exponential Softness_SubGraph"];
+}

@@ -1,0 +1,4 @@
+﻿digraph "Compute Pole Vector Parent" {
+  label="CR_Mannequin_Body::Compute Pole Vector Parent";
+  empty_graph [label="Compute Pole Vector Parent"];
+}

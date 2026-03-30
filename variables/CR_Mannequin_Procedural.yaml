@@ -1,0 +1,33 @@
+﻿# CR_Mannequin_Procedural Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "CR_Mannequin_Procedural"
+  parent_class: "ControlRig"
+  generated_class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Procedural.CR_Mannequin_Procedural_C"
+  asset_path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Procedural.CR_Mannequin_Procedural"
+components:
+  []
+variables:
+  []
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_Procedural.Default__CR_Mannequin_Procedural_C"
+  generated_class_properties:
+    []
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  []

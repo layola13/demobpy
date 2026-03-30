@@ -1,0 +1,4 @@
+﻿digraph "Setup Clavicle" {
+  label="CR_Mannequin_Body::Setup Clavicle";
+  empty_graph [label="Setup Clavicle"];
+}

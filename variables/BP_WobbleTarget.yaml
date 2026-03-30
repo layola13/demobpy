@@ -1,0 +1,88 @@
+﻿# BP_WobbleTarget Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BP_WobbleTarget"
+  parent_class: "Actor"
+  generated_class: "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget.BP_WobbleTarget_C"
+  asset_path: "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget.BP_WobbleTarget"
+components:
+  -
+    name: "BasePlate"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UStaticMeshComponent> BasePlate = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UStaticMeshComponent>(TEXT(\"BasePlate\"));"
+    attachment: "DefaultSceneRoot"
+  -
+    name: "DefaultSceneRoot"
+    cpp_type: "USceneComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USceneComponent> DefaultSceneRoot = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USceneComponent>(TEXT(\"DefaultSceneRoot\"));"
+    attachment: "RootComponent"
+  -
+    name: "Dummy"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UStaticMeshComponent> Dummy = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UStaticMeshComponent>(TEXT(\"Dummy\"));"
+    attachment: "DefaultSceneRoot"
+  -
+    name: "PhysicsConstraint"
+    cpp_type: "UPhysicsConstraintComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UPhysicsConstraintComponent> PhysicsConstraint = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UPhysicsConstraintComponent>(TEXT(\"PhysicsConstraint\"));"
+    attachment: "DefaultSceneRoot"
+variables:
+  []
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget.Default__BP_WobbleTarget_C"
+  generated_class_properties:
+    -
+      name: "BasePlate"
+      cpp_type: "UStaticMeshComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget.BP_WobbleTarget_C"
+    -
+      name: "PhysicsConstraint"
+      cpp_type: "UPhysicsConstraintComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget.BP_WobbleTarget_C"
+    -
+      name: "Dummy"
+      cpp_type: "UStaticMeshComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget.BP_WobbleTarget_C"
+    -
+      name: "DefaultSceneRoot"
+      cpp_type: "USceneComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Target/BP_WobbleTarget.BP_WobbleTarget_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  -
+    function: "ReceiveActorBeginOverlap"
+    cpp_equivalent: "ReceiveActorBeginOverlap()"
+  -
+    function: "ReceiveTick"
+    cpp_equivalent: "Tick(float DeltaSeconds)"

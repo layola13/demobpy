@@ -1,0 +1,4 @@
+﻿digraph "Primary Thumbstick" {
+  label="BPI_TouchInterface::Primary Thumbstick";
+  node_2D720C2A4CEEB758ABAA7A8AF1E4D0A5 [label="Primary Thumbstick"];
+}

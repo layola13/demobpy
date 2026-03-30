@@ -1,0 +1,4 @@
+﻿digraph "Setup Arm" {
+  label="CR_Mannequin_Body::Setup Arm";
+  empty_graph [label="Setup Arm"];
+}

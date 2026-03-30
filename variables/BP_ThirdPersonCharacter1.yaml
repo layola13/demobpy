@@ -1,0 +1,68 @@
+﻿# BP_ThirdPersonCharacter1 Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BP_ThirdPersonCharacter1"
+  parent_class: "Character"
+  generated_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter1.BP_ThirdPersonCharacter1_C"
+  asset_path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter1.BP_ThirdPersonCharacter1"
+components:
+  -
+    name: "CameraBoom"
+    cpp_type: "USpringArmComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USpringArmComponent> CameraBoom = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USpringArmComponent>(TEXT(\"CameraBoom\"));"
+    attachment: "RootComponent"
+  -
+    name: "FollowCamera"
+    cpp_type: "UCameraComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UCameraComponent> FollowCamera = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UCameraComponent>(TEXT(\"FollowCamera\"));"
+    attachment: "CameraBoom"
+variables:
+  []
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter1.Default__BP_ThirdPersonCharacter1_C"
+  generated_class_properties:
+    -
+      name: "FollowCamera"
+      cpp_type: "UCameraComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter1.BP_ThirdPersonCharacter1_C"
+    -
+      name: "CameraBoom"
+      cpp_type: "USpringArmComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter1.BP_ThirdPersonCharacter1_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  -
+    function: "Primary Thumbstick"
+    cpp_equivalent: "Primary Thumbstick()"
+  -
+    function: "Secondary Thumbstick"
+    cpp_equivalent: "Secondary Thumbstick()"
+  -
+    function: "Touch Jump End"
+    cpp_equivalent: "Touch Jump End()"
+  -
+    function: "Touch Jump Start"
+    cpp_equivalent: "Touch Jump Start()"

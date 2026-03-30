@@ -1,0 +1,174 @@
+﻿# UI_Thumbstick Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "UI_Thumbstick"
+  parent_class: "UserWidget"
+  generated_class: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+  asset_path: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick"
+components:
+  []
+variables:
+  -
+    bp_name: "TrackInput"
+    cpp_name: "TrackInput"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool TrackInput;"
+  -
+    bp_name: "Initial Touch Location"
+    cpp_name: "Initial_Touch_Location"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector2D, container=None"
+    cpp_type: "FVector2D"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "(X=0.000000,Y=0.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FVector2D Initial_Touch_Location;"
+  -
+    bp_name: "Position"
+    cpp_name: "Position"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector2D, container=None"
+    cpp_type: "FVector2D"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "(X=150.000000,Y=930.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FVector2D Position;"
+  -
+    bp_name: "Stick Input"
+    cpp_name: "Stick_Input"
+    bp_type: "category=mcdelegate, container=None"
+    cpp_type: "FStick Input"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "()"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FStick Input Stick_Input;"
+  -
+    bp_name: "Thumbstick Size"
+    cpp_name: "Thumbstick_Size"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector2D, container=None"
+    cpp_type: "FVector2D"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "(X=200.000000,Y=200.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FVector2D Thumbstick_Size;"
+  -
+    bp_name: "Invert X"
+    cpp_name: "Invert_X"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool Invert_X;"
+  -
+    bp_name: "Invert Y"
+    cpp_name: "Invert_Y"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool Invert_Y;"
+  -
+    bp_name: "Scale Output"
+    cpp_name: "Scale_Output"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "1.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") double Scale_Output;"
+  -
+    bp_name: "Touch Target"
+    cpp_name: "Touch_Target"
+    bp_type: "category=byte, subcategory_object=/Script/InputCore.ETouchIndex, container=None"
+    cpp_type: "TEnumAsByte<ETouchIndex::Type>"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "Touch1"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") TEnumAsByte<ETouchIndex::Type> Touch_Target;"
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/Input/Touch/UI_Thumbstick.Default__UI_Thumbstick_C"
+  generated_class_properties:
+    -
+      name: "Stick"
+      cpp_type: "UImage*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Container"
+      cpp_type: "USizeBox*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "TrackInput"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Initial Touch Location"
+      cpp_type: "FVector2D"
+      default_value: "(X=0.000000,Y=0.000000)"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Position"
+      cpp_type: "FVector2D"
+      default_value: "(X=150.000000,Y=930.000000)"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Stick Input"
+      cpp_type: "FStick Input"
+      default_value: "()"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Thumbstick Size"
+      cpp_type: "FVector2D"
+      default_value: "(X=200.000000,Y=200.000000)"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Invert X"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Invert Y"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Scale Output"
+      cpp_type: "double"
+      default_value: "1.000000"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+    -
+      name: "Touch Target"
+      cpp_type: "TEnumAsByte<ETouchIndex::Type>"
+      default_value: "Touch1"
+      declared_member_variable: true
+      owner: "/Game/Input/Touch/UI_Thumbstick.UI_Thumbstick_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  -
+    function: "PreConstruct"
+    cpp_equivalent: "PreConstruct()"
+  -
+    function: "Tick"
+    cpp_equivalent: "Tick()"

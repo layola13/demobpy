@@ -1,0 +1,4 @@
+﻿digraph "SequenceExecution_SubGraph" {
+  label="CR_Mannequin_Body::SequenceExecution_SubGraph";
+  empty_graph [label="SequenceExecution_SubGraph"];
+}

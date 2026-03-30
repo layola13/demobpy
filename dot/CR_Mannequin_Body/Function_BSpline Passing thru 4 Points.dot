@@ -1,0 +1,4 @@
+﻿digraph "BSpline Passing thru 4 Points" {
+  label="CR_Mannequin_Body::BSpline Passing thru 4 Points";
+  empty_graph [label="BSpline Passing thru 4 Points"];
+}

@@ -1,0 +1,4 @@
+﻿digraph "Softness_SubGraph" {
+  label="CR_Mannequin_Body::Softness_SubGraph";
+  empty_graph [label="Softness_SubGraph"];
+}

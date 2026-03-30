@@ -1,0 +1,5 @@
+﻿digraph "EventGraph" {
+  label="BP_WobbleTarget::EventGraph";
+  node_03B3991F4DBFF51C3FEE919F07834E04 [label="Event ActorBeginOverlap"];
+  node_ADB4FDDA4A0D81FEFB9DDB933153C90E [label="Event Tick"];
+}

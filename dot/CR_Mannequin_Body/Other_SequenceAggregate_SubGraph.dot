@@ -1,0 +1,4 @@
+﻿digraph "SequenceAggregate_SubGraph" {
+  label="CR_Mannequin_Body::SequenceAggregate_SubGraph";
+  empty_graph [label="SequenceAggregate_SubGraph"];
+}

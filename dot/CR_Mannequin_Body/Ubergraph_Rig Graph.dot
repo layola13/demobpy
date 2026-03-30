@@ -1,0 +1,4 @@
+﻿digraph "Rig Graph" {
+  label="CR_Mannequin_Body::Rig Graph";
+  empty_graph [label="Rig Graph"];
+}

@@ -1,0 +1,8 @@
+﻿Begin Object Class=/Script/BlueprintGraph.K2Node_FunctionEntry Name="K2Node_FunctionEntry_0" ExportPath="/Script/BlueprintGraph.K2Node_FunctionEntry'/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface:Touch Jump End.K2Node_FunctionEntry_0'"
+   MetaData=(Category=NSLOCTEXT("UObjectCategory", "Touch", "Touch"))
+   ExtraFlags=201457664
+   FunctionReference=(MemberName="Touch Jump End")
+   bIsEditable=True
+   NodeGuid=AA2447304A690210168AD4AFD76EB5D9
+   CustomProperties Pin (PinId=1A3A8B3F4182709A33270A84331029CC,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object

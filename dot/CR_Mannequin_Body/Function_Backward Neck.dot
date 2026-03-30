@@ -1,0 +1,4 @@
+﻿digraph "Backward Neck" {
+  label="CR_Mannequin_Body::Backward Neck";
+  empty_graph [label="Backward Neck"];
+}

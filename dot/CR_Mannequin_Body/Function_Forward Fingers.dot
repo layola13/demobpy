@@ -1,0 +1,4 @@
+﻿digraph "Forward Fingers" {
+  label="CR_Mannequin_Body::Forward Fingers";
+  empty_graph [label="Forward Fingers"];
+}

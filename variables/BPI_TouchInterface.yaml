@@ -1,0 +1,33 @@
+﻿# BPI_TouchInterface Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BPI_TouchInterface"
+  parent_class: "Interface"
+  generated_class: "/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C"
+  asset_path: "/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface"
+components:
+  []
+variables:
+  []
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/Input/Touch/BPI_TouchInterface.Default__BPI_TouchInterface_C"
+  generated_class_properties:
+    []
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  []

@@ -1,0 +1,4 @@
+﻿digraph "Setup Spine" {
+  label="CR_Mannequin_Body::Setup Spine";
+  empty_graph [label="Setup Spine"];
+}

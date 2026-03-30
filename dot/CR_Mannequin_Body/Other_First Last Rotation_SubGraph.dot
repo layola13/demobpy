@@ -1,0 +1,4 @@
+﻿digraph "First Last Rotation_SubGraph" {
+  label="CR_Mannequin_Body::First Last Rotation_SubGraph";
+  empty_graph [label="First Last Rotation_SubGraph"];
+}

@@ -1,0 +1,4 @@
+﻿digraph "UserConstructionScript" {
+  label="BP_ThirdPersonPlayerController::UserConstructionScript";
+  node_09C3A8AD4AD0FA0BC135DEBF1F8DA076 [label="Construction Script"];
+}

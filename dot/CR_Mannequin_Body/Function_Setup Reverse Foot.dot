@@ -1,0 +1,4 @@
+﻿digraph "Setup Reverse Foot" {
+  label="CR_Mannequin_Body::Setup Reverse Foot";
+  empty_graph [label="Setup Reverse Foot"];
+}

@@ -1,0 +1,70 @@
+﻿# BP_ThirdPersonPlayerController Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BP_ThirdPersonPlayerController"
+  parent_class: "PlayerController"
+  generated_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+  asset_path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController"
+components:
+  []
+variables:
+  -
+    bp_name: "Touch Controls Widget Class"
+    cpp_name: "Touch_Controls_Widget_Class"
+    bp_type: "category=class, subcategory_object=/Script/UMG.UserWidget, container=None"
+    cpp_type: "UClass*"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Input|Touch Controls\""
+    default: "/Script/UMG.WidgetBlueprintGeneratedClass'/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C'"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Input|Touch Controls\") TObjectPtr<UClass> Touch_Controls_Widget_Class = nullptr;"
+  -
+    bp_name: "Force Touch Controls"
+    cpp_name: "Force_Touch_Controls"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Input|Touch Controls\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Input|Touch Controls\") bool Force_Touch_Controls;"
+assets:
+  -
+    bp_name: "Touch Controls Widget Class"
+    cpp_name: "Touch_Controls_Widget_Class"
+    bp_type: "Class"
+    cpp_type: "UClass*"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Assets\""
+    asset_path: "/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Assets\") TObjectPtr<UClass> Touch_Controls_Widget_Class = nullptr;"
+    cpp_load: "ConstructorHelpers::FObjectFinder<UClass> Finder(TEXT(\"/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C\"));"
+    cpp_hint: "Hard reference; load in constructor via ConstructorHelpers::FObjectFinder"
+initialization_defaults:
+  cdo_object: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.Default__BP_ThirdPersonPlayerController_C"
+  generated_class_properties:
+    -
+      name: "Touch Controls Widget Class"
+      cpp_type: "UClass*"
+      default_value: "/Script/UMG.WidgetBlueprintGeneratedClass'/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C'"
+      declared_member_variable: true
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+    -
+      name: "Force Touch Controls"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  -
+    function: "ReceiveBeginPlay"
+    cpp_equivalent: "BeginPlay()"

@@ -1,0 +1,4 @@
+﻿digraph "Forward Reverse Foot" {
+  label="CR_Mannequin_Body::Forward Reverse Foot";
+  empty_graph [label="Forward Reverse Foot"];
+}

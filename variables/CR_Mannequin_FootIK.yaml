@@ -1,0 +1,115 @@
+﻿# CR_Mannequin_FootIK Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "CR_Mannequin_FootIK"
+  parent_class: "ControlRig"
+  generated_class: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+  asset_path: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK"
+components:
+  []
+variables:
+  -
+    bp_name: "ZOffset_L_Target"
+    cpp_name: "ZOffset_L_Target"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "0.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") double ZOffset_L_Target;"
+  -
+    bp_name: "ZOffset_R_Target"
+    cpp_name: "ZOffset_R_Target"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "0.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") double ZOffset_R_Target;"
+  -
+    bp_name: "ZOffset_L"
+    cpp_name: "ZOffset_L"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "0.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") double ZOffset_L;"
+  -
+    bp_name: "ZOffset_R"
+    cpp_name: "ZOffset_R"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "0.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") double ZOffset_R;"
+  -
+    bp_name: "ZOffset_Pelvis"
+    cpp_name: "ZOffset_Pelvis"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "0.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") double ZOffset_Pelvis;"
+  -
+    bp_name: "ShouldDoIKTrace"
+    cpp_name: "ShouldDoIKTrace"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") bool ShouldDoIKTrace;"
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.Default__CR_Mannequin_FootIK_C"
+  generated_class_properties:
+    -
+      name: "ZOffset_L_Target"
+      cpp_type: "double"
+      default_value: "0.000000"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    -
+      name: "ZOffset_R_Target"
+      cpp_type: "double"
+      default_value: "0.000000"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    -
+      name: "ZOffset_L"
+      cpp_type: "double"
+      default_value: "0.000000"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    -
+      name: "ZOffset_R"
+      cpp_type: "double"
+      default_value: "0.000000"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    -
+      name: "ZOffset_Pelvis"
+      cpp_type: "double"
+      default_value: "0.000000"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+    -
+      name: "ShouldDoIKTrace"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  []

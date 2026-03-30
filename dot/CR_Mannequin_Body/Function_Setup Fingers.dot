@@ -1,0 +1,4 @@
+﻿digraph "Setup Fingers" {
+  label="CR_Mannequin_Body::Setup Fingers";
+  empty_graph [label="Setup Fingers"];
+}

@@ -1,0 +1,4 @@
+﻿digraph "Neck IK Neck_SubGraph" {
+  label="CR_Mannequin_Body::Neck IK Neck_SubGraph";
+  empty_graph [label="Neck IK Neck_SubGraph"];
+}

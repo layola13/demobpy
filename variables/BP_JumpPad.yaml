@@ -1,0 +1,152 @@
+﻿# BP_JumpPad Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BP_JumpPad"
+  parent_class: "Actor"
+  generated_class: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+  asset_path: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad"
+components:
+  -
+    name: "Cylinder"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UStaticMeshComponent> Cylinder = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UStaticMeshComponent>(TEXT(\"Cylinder\"));"
+    attachment: "DefaultSceneRoot"
+  -
+    name: "Cylinder1"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UStaticMeshComponent> Cylinder1 = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UStaticMeshComponent>(TEXT(\"Cylinder1\"));"
+    attachment: "DefaultSceneRoot"
+  -
+    name: "DefaultSceneRoot"
+    cpp_type: "USceneComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USceneComponent> DefaultSceneRoot = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USceneComponent>(TEXT(\"DefaultSceneRoot\"));"
+    attachment: "RootComponent"
+  -
+    name: "NS_JumpDemo"
+    cpp_type: "UNiagaraComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UNiagaraComponent> NS_JumpDemo = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UNiagaraComponent>(TEXT(\"NS_JumpDemo\"));"
+    attachment: "DefaultSceneRoot"
+  -
+    name: "PointLight"
+    cpp_type: "UPointLightComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UPointLightComponent> PointLight = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UPointLightComponent>(TEXT(\"PointLight\"));"
+    attachment: "DefaultSceneRoot"
+  -
+    name: "Sphere"
+    cpp_type: "USphereComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USphereComponent> Sphere = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USphereComponent>(TEXT(\"Sphere\"));"
+    attachment: "DefaultSceneRoot"
+variables:
+  -
+    bp_name: "Velocity"
+    cpp_name: "Velocity"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector, container=None"
+    cpp_type: "FVector"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "(X=0.000000,Y=0.000000,Z=800.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FVector Velocity;"
+  -
+    bp_name: "Color Target"
+    cpp_name: "Color_Target"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.LinearColor, container=None"
+    cpp_type: "FLinearColor"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "(R=1.000000,G=1.000000,B=1.000000,A=1.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FLinearColor Color_Target;"
+  -
+    bp_name: "Exclusion Tag"
+    cpp_name: "Exclusion_Tag"
+    bp_type: "category=name, container=None"
+    cpp_type: "FName"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "Dead"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FName Exclusion_Tag;"
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.Default__BP_JumpPad_C"
+  generated_class_properties:
+    -
+      name: "Cylinder1"
+      cpp_type: "UStaticMeshComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    -
+      name: "PointLight"
+      cpp_type: "UPointLightComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    -
+      name: "NS_JumpDemo"
+      cpp_type: "UNiagaraComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    -
+      name: "Sphere"
+      cpp_type: "USphereComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    -
+      name: "Cylinder"
+      cpp_type: "UStaticMeshComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    -
+      name: "DefaultSceneRoot"
+      cpp_type: "USceneComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    -
+      name: "Velocity"
+      cpp_type: "FVector"
+      default_value: "(X=0.000000,Y=0.000000,Z=800.000000)"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    -
+      name: "Color Target"
+      cpp_type: "FLinearColor"
+      default_value: "(R=1.000000,G=1.000000,B=1.000000,A=1.000000)"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+    -
+      name: "Exclusion Tag"
+      cpp_type: "FName"
+      default_value: "Dead"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/JumpPad/BP_JumpPad.BP_JumpPad_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  -
+    function: "ReceiveActorBeginOverlap"
+    cpp_equivalent: "ReceiveActorBeginOverlap()"

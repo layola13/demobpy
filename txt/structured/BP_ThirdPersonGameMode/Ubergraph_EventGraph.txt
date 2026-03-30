@@ -1,0 +1,55 @@
+﻿graph:
+  name: "EventGraph"
+  path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode:EventGraph"
+  class: "/Script/Engine.EdGraph"
+  outer: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.BP_ThirdPersonGameMode"
+  kind: "Ubergraph"
+  schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+  node_count: 0
+graph_reflected_properties:
+  -
+    name: "bEditable"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.EdGraph"
+    property_flags: "None, raw=0x18001000000000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bAllowDeletion"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.EdGraph"
+    property_flags: "None, raw=0x18001000000000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bAllowRenaming"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.EdGraph"
+    property_flags: "None, raw=0x18001000000000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "SubGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.EdGraph"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GraphGuid"
+    cpp_type: "FGuid"
+    owner: "/Script/Engine.EdGraph"
+    property_flags: "None, raw=0x18001840000200"
+    array_dim: 1
+    value: "DB7066BE48C92CF8AF7DA28C33E212F3"
+  -
+    name: "InterfaceGuid"
+    cpp_type: "FGuid"
+    owner: "/Script/Engine.EdGraph"
+    property_flags: "None, raw=0x18001840000200"
+    array_dim: 1
+    value: "00000000000000000000000000000000"
+nodes:
+  []
+links:
+  []

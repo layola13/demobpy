@@ -1,0 +1,89 @@
+﻿asset:
+  name: "IMC_Default"
+  path: "/Game/Input/IMC_Default.IMC_Default"
+  class: "/Script/EnhancedInput.InputMappingContext"
+  export_type: "generic_object"
+  outer: "/Game/Input/IMC_Default"
+  package: "/Game/Input/IMC_Default"
+  properties:
+    -
+      name: "DefaultKeyMappings"
+      cpp_type: "FInputMappingContextMappingData"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Config, ContainsInstancedReference, raw=0x20088000004015"
+      array_dim: 1
+      value: "(Mappings=((Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Jump.IA_Jump'\",Key=SpaceBar),(Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Jump.IA_Jump'\",Key=Gamepad_FaceButton_Bottom),(Modifiers=(\"/Script/EnhancedInput.InputModifierSwizzleAxis'/Game/Input/IMC_Default.IMC_Default:InputModifierSwizzleAxis_3'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=W),(Modifiers=(\"/Script/EnhancedInput.InputModifierSwizzleAxis'/Game/Input/IMC_Default.IMC_Default:InputModifierSwizzleAxis_4'\",\"/Script/EnhancedInput.InputModifierNegate'/Game/Input/IMC_Default.IMC_Default:InputModifierNegate_0'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=S),(Modifiers=(\"/Script/EnhancedInput.InputModifierNegate'/Game/Input/IMC_Default.IMC_Default:InputModifierNegate_3'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=A),(Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=D),(Modifiers=(\"/Script/EnhancedInput.InputModifierSwizzleAxis'/Game/Input/IMC_Default.IMC_Default:InputModifierSwizzleAxis_5'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=Up),(Modifiers=(\"/Script/EnhancedInput.InputModifierSwizzleAxis'/Game/Input/IMC_Default.IMC_Default:InputModifierSwizzleAxis_6'\",\"/Script/EnhancedInput.InputModifierNegate'/Game/Input/IMC_Default.IMC_Default:InputModifierNegate_2'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=Down),(Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=Right),(Modifiers=(\"/Script/EnhancedInput.InputModifierNegate'/Game/Input/IMC_Default.IMC_Default:InputModifierNegate_6'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=Left),(Modifiers=(\"/Script/EnhancedInput.InputModifierDeadZone'/Game/Input/IMC_Default.IMC_Default:InputModifierDeadZone_0'\",\"/Script/EnhancedInput.InputModifierScalar'/Game/Input/IMC_Default.IMC_Default:InputModifierScalar_0'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Move.IA_Move'\",Key=Gamepad_Left2D),(Modifiers=(\"/Script/EnhancedInput.InputModifierDeadZone'/Game/Input/IMC_Default.IMC_Default:InputModifierDeadZone_1'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_Look.IA_Look'\",Key=Gamepad_Right2D),(Action=\"/Script/EnhancedInput.InputAction'/Game/Input/IA_FaceCamera.IA_FaceCamera'\",Key=V)))"
+    -
+      name: "InputModeFilterOptions"
+      cpp_type: "EMappingContextInputModeFilterOptions"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x28081040000215"
+      array_dim: 1
+      value: "UseProjectDefaultQuery"
+    -
+      name: "InputModeQueryOverride"
+      cpp_type: "FGameplayTagQuery"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Config, raw=0x20080000004015"
+      array_dim: 1
+      value: "(TokenStreamVersion=0,TagDictionary=,QueryTokenStream=,UserDescription=\"\",AutoDescription=\"\")"
+    -
+      name: "RegistrationTrackingMode"
+      cpp_type: "EMappingContextRegistrationTrackingMode"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x28081040000215"
+      array_dim: 1
+      value: "Untracked"
+    -
+      name: "ContextDescription"
+      cpp_type: "FText"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x10000000000015"
+      array_dim: 1
+      value: ""
+  subobject_count: 11
+  subobjects:
+    -
+      name: "InputModifierDeadZone_0"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierDeadZone_0"
+      class: "/Script/EnhancedInput.InputModifierDeadZone"
+    -
+      name: "InputModifierDeadZone_1"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierDeadZone_1"
+      class: "/Script/EnhancedInput.InputModifierDeadZone"
+    -
+      name: "InputModifierNegate_0"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierNegate_0"
+      class: "/Script/EnhancedInput.InputModifierNegate"
+    -
+      name: "InputModifierNegate_2"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierNegate_2"
+      class: "/Script/EnhancedInput.InputModifierNegate"
+    -
+      name: "InputModifierNegate_3"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierNegate_3"
+      class: "/Script/EnhancedInput.InputModifierNegate"
+    -
+      name: "InputModifierNegate_6"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierNegate_6"
+      class: "/Script/EnhancedInput.InputModifierNegate"
+    -
+      name: "InputModifierScalar_0"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierScalar_0"
+      class: "/Script/EnhancedInput.InputModifierScalar"
+    -
+      name: "InputModifierSwizzleAxis_3"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierSwizzleAxis_3"
+      class: "/Script/EnhancedInput.InputModifierSwizzleAxis"
+    -
+      name: "InputModifierSwizzleAxis_4"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierSwizzleAxis_4"
+      class: "/Script/EnhancedInput.InputModifierSwizzleAxis"
+    -
+      name: "InputModifierSwizzleAxis_5"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierSwizzleAxis_5"
+      class: "/Script/EnhancedInput.InputModifierSwizzleAxis"
+    -
+      name: "InputModifierSwizzleAxis_6"
+      gate: "/Game/Input/IMC_Default.IMC_Default:InputModifierSwizzleAxis_6"
+      class: "/Script/EnhancedInput.InputModifierSwizzleAxis"

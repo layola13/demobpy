@@ -1,0 +1,4 @@
+﻿digraph "EventGraph" {
+  label="BP_ThirdPersonGameMode::EventGraph";
+  empty_graph [label="EventGraph"];
+}

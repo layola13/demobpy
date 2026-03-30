@@ -1,0 +1,331 @@
+﻿# BP_DoorFrame Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BP_DoorFrame"
+  parent_class: "Actor"
+  generated_class: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+  asset_path: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame"
+components:
+  -
+    name: "Box"
+    cpp_type: "UBoxComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UBoxComponent> Box = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UBoxComponent>(TEXT(\"Box\"));"
+    attachment: "DefaultSceneRoot"
+  -
+    name: "DefaultSceneRoot"
+    cpp_type: "USceneComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USceneComponent> DefaultSceneRoot = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USceneComponent>(TEXT(\"DefaultSceneRoot\"));"
+    attachment: "RootComponent"
+  -
+    name: "NODE_AddStaticMeshComponent-1"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UStaticMeshComponent> NODE_AddStaticMeshComponent_1 = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UStaticMeshComponent>(TEXT(\"NODE_AddStaticMeshComponent-1\"));"
+    attachment: "None"
+  -
+    name: "NODE_AddStaticMeshComponent-5"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UStaticMeshComponent> NODE_AddStaticMeshComponent_5 = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UStaticMeshComponent>(TEXT(\"NODE_AddStaticMeshComponent-5\"));"
+    attachment: "None"
+  -
+    name: "NODE_AddStaticMeshComponent-6"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UStaticMeshComponent> NODE_AddStaticMeshComponent_6 = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UStaticMeshComponent>(TEXT(\"NODE_AddStaticMeshComponent-6\"));"
+    attachment: "None"
+  -
+    name: "NODE_AddStaticMeshComponent-7"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UStaticMeshComponent> NODE_AddStaticMeshComponent_7 = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UStaticMeshComponent>(TEXT(\"NODE_AddStaticMeshComponent-7\"));"
+    attachment: "None"
+variables:
+  -
+    bp_name: "Door Size"
+    cpp_name: "Door_Size"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector, container=None"
+    cpp_type: "FVector"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Door\""
+    default: "(X=400.000000,Y=100.000000,Z=400.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Door\") FVector Door_Size;"
+  -
+    bp_name: "Door Frame"
+    cpp_name: "Door_Frame"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Door Frame\""
+    default: "True"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Door Frame\") bool Door_Frame;"
+  -
+    bp_name: "Door Frame Scale"
+    cpp_name: "Door_Frame_Scale"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Door Frame\""
+    default: "1.000000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Door Frame\") double Door_Frame_Scale;"
+  -
+    bp_name: "Door"
+    cpp_name: "Door"
+    bp_type: "category=object, subcategory_object=/Script/Engine.StaticMeshComponent, container=None"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "None"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") TObjectPtr<UStaticMeshComponent> Door = nullptr;"
+  -
+    bp_name: "Closed Position"
+    cpp_name: "Closed_Position"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector, container=None"
+    cpp_type: "FVector"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "(X=0.000000,Y=0.000000,Z=0.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FVector Closed_Position;"
+  -
+    bp_name: "Door Detection Adjust"
+    cpp_name: "Door_Detection_Adjust"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector, container=None"
+    cpp_type: "FVector"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Door\""
+    default: "(X=100.000000,Y=400.000000,Z=0.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Door\") FVector Door_Detection_Adjust;"
+  -
+    bp_name: "Door Thickness"
+    cpp_name: "Door_Thickness"
+    bp_type: "category=real, subcategory=double, container=None"
+    cpp_type: "double"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Door\""
+    default: "0.200000"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Door\") double Door_Thickness;"
+  -
+    bp_name: "Split Door"
+    cpp_name: "Split_Door"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Door\""
+    default: "False"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Door\") bool Split_Door;"
+  -
+    bp_name: "Door Frame Overide Material"
+    cpp_name: "Door_Frame_Overide_Material"
+    bp_type: "category=object, subcategory_object=/Script/Engine.MaterialInterface, container=None"
+    cpp_type: "UMaterialInterface*"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Door Frame\""
+    default: "None"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Door Frame\") TObjectPtr<UMaterialInterface> Door_Frame_Overide_Material = nullptr;"
+  -
+    bp_name: "Add Door"
+    cpp_name: "Add_Door"
+    bp_type: "category=bool, container=None"
+    cpp_type: "bool"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Door\""
+    default: "True"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Door\") bool Add_Door;"
+  -
+    bp_name: "Door2"
+    cpp_name: "Door2"
+    bp_type: "category=object, subcategory_object=/Script/Engine.StaticMeshComponent, container=None"
+    cpp_type: "UStaticMeshComponent*"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "None"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") TObjectPtr<UStaticMeshComponent> Door2 = nullptr;"
+  -
+    bp_name: "Closed Position_0"
+    cpp_name: "Closed_Position_0"
+    bp_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector, container=None"
+    cpp_type: "FVector"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "(X=0.000000,Y=0.000000,Z=0.000000)"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") FVector Closed_Position_0;"
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.Default__BP_DoorFrame_C"
+  generated_class_properties:
+    -
+      name: "Box"
+      cpp_type: "UBoxComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "DefaultSceneRoot"
+      cpp_type: "USceneComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door_Control_NewTrack_0_9027BDA34FB8CF4858BE4191F8EB344A"
+      cpp_type: "float"
+      default_value: "0.000000"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door_Control__Direction_9027BDA34FB8CF4858BE4191F8EB344A"
+      cpp_type: "TEnumAsByte<ETimelineDirection::Type>"
+      default_value: "Forward"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door Control"
+      cpp_type: "UTimelineComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door Size"
+      cpp_type: "FVector"
+      default_value: "(X=400.000000,Y=100.000000,Z=400.000000)"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door Frame"
+      cpp_type: "bool"
+      default_value: "True"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door Frame Scale"
+      cpp_type: "double"
+      default_value: "1.000000"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door"
+      cpp_type: "UStaticMeshComponent*"
+      default_value: "None"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Closed Position"
+      cpp_type: "FVector"
+      default_value: "(X=0.000000,Y=0.000000,Z=0.000000)"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door Detection Adjust"
+      cpp_type: "FVector"
+      default_value: "(X=100.000000,Y=400.000000,Z=0.000000)"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door Thickness"
+      cpp_type: "double"
+      default_value: "0.200000"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Split Door"
+      cpp_type: "bool"
+      default_value: "False"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door Frame Overide Material"
+      cpp_type: "UMaterialInterface*"
+      default_value: "None"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Add Door"
+      cpp_type: "bool"
+      default_value: "True"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Door2"
+      cpp_type: "UStaticMeshComponent*"
+      default_value: "None"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+    -
+      name: "Closed Position_0"
+      cpp_type: "FVector"
+      default_value: "(X=0.000000,Y=0.000000,Z=0.000000)"
+      declared_member_variable: true
+      owner: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C"
+  component_template_defaults:
+    -
+      name: "NODE_AddStaticMeshComponent-5"
+      class: "/Script/Engine.StaticMeshComponent"
+      path: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C:NODE_AddStaticMeshComponent-5"
+      property_overrides:
+        []
+    -
+      name: "NODE_AddStaticMeshComponent-6"
+      class: "/Script/Engine.StaticMeshComponent"
+      path: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C:NODE_AddStaticMeshComponent-6"
+      property_overrides:
+        []
+    -
+      name: "NODE_AddStaticMeshComponent-7"
+      class: "/Script/Engine.StaticMeshComponent"
+      path: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C:NODE_AddStaticMeshComponent-7"
+      property_overrides:
+        []
+    -
+      name: "NODE_AddStaticMeshComponent-1"
+      class: "/Script/Engine.StaticMeshComponent"
+      path: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C:NODE_AddStaticMeshComponent-1"
+      property_overrides:
+        -
+          name: "BodyInstance"
+          cpp_type: "FBodyInstance"
+          default_value: "(PositionSolverIterationCount=8,VelocitySolverIterationCount=2,ProjectionSolverIterationCount=1,ObjectType=ECC_WorldStatic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bUseMACD=False,bAllowPartialIslandSleep=True,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSmoothEdgeCollisions=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bOverrideIterationCounts=False,bInterpolateWhenSubStepping=True,bInertiaConditioning=True,bOneWayInteraction=False,bOverrideSolverAsyncDeltaTime=False,SolverAsyncDeltaTime=0.016667,CollisionProfileName=\"BlockAll\",CollisionResponses=(ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,GravityGroupIndex=0,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bUpdateKinematicFromSimulation=False,bGyroscopicTorqueEnabled=False,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=True)"
+          class_default: "(PositionSolverIterationCount=8,VelocitySolverIterationCount=2,ProjectionSolverIterationCount=1,ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bUseMACD=False,bAllowPartialIslandSleep=True,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSmoothEdgeCollisions=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bOverrideIterationCounts=False,bInterpolateWhenSubStepping=True,bInertiaConditioning=True,bOneWayInteraction=False,bOverrideSolverAsyncDeltaTime=False,SolverAsyncDeltaTime=0.016667,CollisionProfileName=\"BlockAllDynamic\",CollisionResponses=(ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,GravityGroupIndex=0,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bUpdateKinematicFromSimulation=False,bGyroscopicTorqueEnabled=False,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=True)"
+        -
+          name: "Mobility"
+          cpp_type: "TEnumAsByte<EComponentMobility::Type>"
+          default_value: "Static"
+          class_default: "Movable"
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    -
+      name: "Door Control_Template"
+      path: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C:Door Control_Template"
+      variable_name: "Door Control"
+      timeline_length: "0.300000"
+      length_mode: "TL_TimelineLength"
+      auto_play: false
+      loop: false
+      replicated: false
+      ignore_time_dilation: false
+      event_tracks:
+        []
+      float_tracks:
+        -
+          track_name: "NewTrack_0"
+          property_name: "Door_Control_NewTrack_0_9027BDA34FB8CF4858BE4191F8EB344A"
+          curve: "/Game/LevelPrototyping/Interactable/Door/BP_DoorFrame.BP_DoorFrame_C:CurveFloat_0"
+          external_curve: false
+      vector_tracks:
+        []
+      linear_color_tracks:
+        []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  -
+    function: "ReceiveActorBeginOverlap"
+    cpp_equivalent: "ReceiveActorBeginOverlap()"
+  -
+    function: "ReceiveActorEndOverlap"
+    cpp_equivalent: "ReceiveActorEndOverlap()"
+  -
+    function: "ReceiveBeginPlay"
+    cpp_equivalent: "BeginPlay()"

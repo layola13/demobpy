@@ -1,0 +1,4 @@
+﻿digraph "Setup Neck" {
+  label="CR_Mannequin_Body::Setup Neck";
+  empty_graph [label="Setup Neck"];
+}

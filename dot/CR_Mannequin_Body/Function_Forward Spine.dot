@@ -1,0 +1,4 @@
+﻿digraph "Forward Spine" {
+  label="CR_Mannequin_Body::Forward Spine";
+  empty_graph [label="Forward Spine"];
+}

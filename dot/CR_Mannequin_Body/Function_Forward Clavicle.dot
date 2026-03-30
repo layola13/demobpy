@@ -1,0 +1,4 @@
+﻿digraph "Forward Clavicle" {
+  label="CR_Mannequin_Body::Forward Clavicle";
+  empty_graph [label="Forward Clavicle"];
+}

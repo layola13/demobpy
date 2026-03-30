@@ -1,0 +1,4 @@
+﻿digraph "b2t2_SubGraph" {
+  label="CR_Mannequin_Body::b2t2_SubGraph";
+  empty_graph [label="b2t2_SubGraph"];
+}

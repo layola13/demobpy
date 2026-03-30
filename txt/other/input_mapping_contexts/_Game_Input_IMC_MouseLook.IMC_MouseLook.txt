@@ -1,0 +1,49 @@
+﻿asset:
+  name: "IMC_MouseLook"
+  path: "/Game/Input/IMC_MouseLook.IMC_MouseLook"
+  class: "/Script/EnhancedInput.InputMappingContext"
+  export_type: "generic_object"
+  outer: "/Game/Input/IMC_MouseLook"
+  package: "/Game/Input/IMC_MouseLook"
+  properties:
+    -
+      name: "DefaultKeyMappings"
+      cpp_type: "FInputMappingContextMappingData"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Config, ContainsInstancedReference, raw=0x20088000004015"
+      array_dim: 1
+      value: "(Mappings=((Modifiers=(\"/Script/EnhancedInput.InputModifierNegate'/Game/Input/IMC_MouseLook.IMC_MouseLook:InputModifierNegate_0'\"),Action=\"/Script/EnhancedInput.InputAction'/Game/Input/Actions/IA_MouseLook.IA_MouseLook'\",Key=Mouse2D)))"
+    -
+      name: "InputModeFilterOptions"
+      cpp_type: "EMappingContextInputModeFilterOptions"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x28081040000215"
+      array_dim: 1
+      value: "UseProjectDefaultQuery"
+    -
+      name: "InputModeQueryOverride"
+      cpp_type: "FGameplayTagQuery"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Config, raw=0x20080000004015"
+      array_dim: 1
+      value: "(TokenStreamVersion=0,TagDictionary=,QueryTokenStream=,UserDescription=\"\",AutoDescription=\"\")"
+    -
+      name: "RegistrationTrackingMode"
+      cpp_type: "EMappingContextRegistrationTrackingMode"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x28081040000215"
+      array_dim: 1
+      value: "Untracked"
+    -
+      name: "ContextDescription"
+      cpp_type: "FText"
+      owner: "/Script/EnhancedInput.InputMappingContext"
+      property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x10000000000015"
+      array_dim: 1
+      value: ""
+  subobject_count: 1
+  subobjects:
+    -
+      name: "InputModifierNegate_0"
+      gate: "/Game/Input/IMC_MouseLook.IMC_MouseLook:InputModifierNegate_0"
+      class: "/Script/EnhancedInput.InputModifierNegate"

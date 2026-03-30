@@ -1,0 +1,4 @@
+﻿digraph "Find Finger Controls" {
+  label="CR_Mannequin_Body::Find Finger Controls";
+  empty_graph [label="Find Finger Controls"];
+}
