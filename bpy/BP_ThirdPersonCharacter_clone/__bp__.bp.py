@@ -28,6 +28,7 @@ bp = Blueprint(
 # ── Variables ───────────────────────────────────────────
 
 # ── Class Defaults ──────────────────────────────────────
+bp.default("JumpMaxCount", 2)
 bp.default("bUseControllerRotationYaw", False)
 
 # ── Inherited Component Defaults ────────────────────────

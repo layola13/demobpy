@@ -24,6 +24,17 @@ def register(bp):
         EnhancedInputAction_1 = g.node(type="EnhancedInputAction")
         EnhancedInputAction_2 = g.node(type="EnhancedInputAction")
         Touch_Jump_Start = g.event("Touch Jump Start")
+        Branch_0 = g.branch()
+        Branch_1 = g.branch()
+        PlaySlotAnimationAsDynamicMontage = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage")
+        PlaySlotAnimationAsDynamicMontage.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Jump.MM_Jump")
+        PlaySlotAnimationAsDynamicMontage.pin("SlotNodeName", "DefaultSlot")
+        PlaySlotAnimationAsDynamicMontage.pin("BlendInTime", 0.250000)
+        PlaySlotAnimationAsDynamicMontage.pin("BlendOutTime", 0.250000)
+        PlaySlotAnimationAsDynamicMontage.pin("InPlayRate", 1.0)
+        PlaySlotAnimationAsDynamicMontage.pin("LoopCount", 1)
+        PlaySlotAnimationAsDynamicMontage.pin("BlendOutTriggerTime", -1.000000)
+        PlaySlotAnimationAsDynamicMontage.pin("InTimeToStartMontageAt", 0.000000)
         Jump = g.call("Jump")
         Secondary_Thumbstick = g.event("Secondary Thumbstick")
         EnhancedInputAction_3 = g.node(type="EnhancedInputAction")
@@ -33,6 +44,11 @@ def register(bp):
         Aim = g.call("Aim")
         Aim_1 = g.call("Aim")
         Aim_2 = g.call("Aim")
+        IsFalling = g.call("NavMovementComponent::IsFalling")
+        CanJump = g.call("CanJump")
+        GetAnimInstance = g.call("SkeletalMeshComponent::GetAnimInstance")
+        CharacterMovement = g.get_var("CharacterMovement")
+        Mesh = g.get_var("Mesh")
 
         # Data flow
         EnhancedInputAction_1.ActionValue_X >> Move["X Axis"]
@@ -45,14 +61,24 @@ def register(bp):
         EnhancedInputAction_3.ActionValue_Y >> Aim_2["Y Axis"]
         Primary_Thumbstick.Axis_X >> Move_1["X Axis"]
         Primary_Thumbstick.Axis_Y >> Move_1["Y Axis"]
+        IsFalling.result >> Branch_0.condition
+        CanJump.result >> Branch_1.condition
+        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage.self_
+        CharacterMovement.value >> IsFalling.self_
+        Mesh.value >> GetAnimInstance.self_
 
         # Exec flow
-        EnhancedInputAction["Started"] >> Jump.exec
+        EnhancedInputAction["Started"] >> Branch_0.exec
         EnhancedInputAction["Completed"] >> StopJumping.exec
         Touch_Jump_End.then >> StopJumping.exec
         EnhancedInputAction_1["Triggered"] >> Move.exec
         EnhancedInputAction_2["Triggered"] >> Aim.exec
-        Touch_Jump_Start.then >> Jump.exec
+        Touch_Jump_Start.then >> Branch_0.exec
+        Branch_0.true_ >> Branch_1.exec
+        Branch_0.false_ >> Jump.exec
+        Branch_1.true_ >> PlaySlotAnimationAsDynamicMontage.exec
+        Branch_1.false_ >> Jump.exec
+        PlaySlotAnimationAsDynamicMontage.then >> Jump.exec
         Secondary_Thumbstick.then >> Aim_1.exec
         EnhancedInputAction_3["Triggered"] >> Aim_2.exec
         Primary_Thumbstick.then >> Move_1.exec

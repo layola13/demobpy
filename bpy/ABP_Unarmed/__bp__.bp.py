@@ -32,6 +32,10 @@ bp.var("Direction", "real/double", container="single", default="0.000000")
 bp.var("ShouldMove", "bool", container="single", default="False")
 bp.var("IsFalling", "bool", container="single", default="False")
 
+# ── Class Defaults ──────────────────────────────────────
+
+# ── Inherited Component Defaults ────────────────────────
+
 # ── Components ──────────────────────────────────────────
 
 # ── Interfaces ──────────────────────────────────────────
