@@ -17,7 +17,30 @@ bp = json.loads(r'''{
 	"interfaces": [
 		"/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C"
 	],
-	"variables": [],
+	"variables": [
+		{
+			"name": "FaceCameraPulseActive",
+			"type": "bool",
+			"container": "single",
+			"default": "False",
+			"category": "Default",
+			"replicated": false,
+			"rep_notify": "None",
+			"instance_editable": true,
+			"tooltip": ""
+		},
+		{
+			"name": "FaceCameraPulseElapsed",
+			"type": "real/double",
+			"container": "single",
+			"default": "0.000000",
+			"category": "Default",
+			"replicated": false,
+			"rep_notify": "None",
+			"instance_editable": true,
+			"tooltip": ""
+		}
+	],
 	"dispatchers": [],
 	"components": [
 		{
@@ -895,15 +918,15 @@ bp = json.loads(r'''{
 					},
 					"pin_ids":
 					{
-						"Triggered": "49DB2A41494A1296E1508283A13B9C31",
-						"Started": "112BE2924FA651E31B6DF28F89D1EDA4",
-						"Ongoing": "DCF1A6C84BCCA882FD88D59D4F2375DA",
-						"Canceled": "B04BBA914725282E92614EB93E58D01D",
-						"Completed": "55C06AA344FA9C2FF7652CB968872B52",
-						"ActionValue": "79C7DF5C4A52A1831996BC804DBD20DC",
-						"ElapsedSeconds": "44BC6FD44427009639529F8072046207",
-						"TriggeredSeconds": "F48D3A704BD7D498840A89B0DB7F3D13",
-						"InputAction": "20B65B7A4E8F8353279D8AAE47A77BF4"
+						"Triggered": "D1F1080D4EFD7B9B1C53808D9A945925",
+						"Started": "0B7D8A084552C76CE03DB488E1A8D08B",
+						"Ongoing": "A581AF00404A3C5148E9799CCA2C56D2",
+						"Canceled": "B33DD58C4236AFF54241DB99903446D7",
+						"Completed": "F77CE813429FBD2E64FD9082D53EDFF1",
+						"ActionValue": "3B7D343543E40D5813B196BB423BCE32",
+						"ElapsedSeconds": "987727924D867AB18EF718BF3451C00B",
+						"TriggeredSeconds": "06CD0686431E53EC3C774C81084170A6",
+						"InputAction": "8838615A46EDEB1C3A40D4869CB5F548"
 					}
 				},
 				{
@@ -933,6 +956,33 @@ bp = json.loads(r'''{
 						"Axis": "40EAFF5A44F60457ECE682879A2C271F",
 						"Axis_X": "4502714E461CC35A34D0B9BAED9903C7",
 						"Axis_Y": "DFAB197C40B5D80B62B6B6A3B5BE6E64"
+					}
+				},
+				{
+					"uid": "B93D7A5AD1D656B9B739BDBB2733C628",
+					"node_class": "K2Node_Event",
+					"pos_x": 384,
+					"pos_y": -1168,
+					"node_guid": "B93D7A5AD1D656B9B739BDBB2733C628",
+					"member_name": "ReceiveTick",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"OutputDelegate": "3AE229C04CA39D9BB6DB51A1C9A44CA5",
+						"then": "2E6972504A197242D6110B994750040F",
+						"DeltaSeconds": "9EE1A5BB47CE7213B6CD599F485D6846"
 					}
 				},
 				{
@@ -1081,35 +1131,6 @@ bp = json.loads(r'''{
 					}
 				},
 				{
-					"uid": "29BA3B7A025159F196341E774B5B434A",
-					"node_class": "K2Node_CallFunction",
-					"pos_x": 384,
-					"pos_y": -1168,
-					"node_guid": "29BA3B7A025159F196341E774B5B434A",
-					"member_name": "",
-					"function_ref": "GetControlRotation",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-					},
-					"node_props":
-					{
-					},
-					"pin_aliases":
-					{
-					},
-					"pin_ids":
-					{
-						"self": "1CAF626A4E09A0F1FDA98988AB441541",
-						"ReturnValue": "99EBCD6C4A3BA089412B748CD5A642CE",
-						"ReturnValue_Roll": "EF0F50744D213868DB4605A1E430CFFA",
-						"ReturnValue_Pitch": "2DDAAF0A4272CB2D90DA49AE4F0F4A6D",
-						"ReturnValue_Yaw": "F9FA8B564681573FFAC968831C4C71E6"
-					}
-				},
-				{
 					"uid": "838311B9B47A5CCEA58B1B2149E88AB9",
 					"node_class": "K2Node_PromotableOperator",
 					"pos_x": 384,
@@ -1132,46 +1153,396 @@ bp = json.loads(r'''{
 					},
 					"pin_ids":
 					{
-						"A": "D73A56094C1817E428F961B2D2E6BFB6",
-						"B": "E2A4D2464C9DDBA6B4428D8B1853981F",
-						"ReturnValue": "4D92D19C46C851F8FFD1158A4489F807"
+						"A": "4FBA21AE4A15927FC6850996DF24710A",
+						"B": "DC0A2A1D40B2468D1F9519BBFC777D92",
+						"ReturnValue": "9A9895034903FEA397F4D5A7D369F4AC"
 					}
 				},
 				{
-					"uid": "4F97AB50E0BD5683B5685B1D8E1BE9AE",
-					"node_class": "K2Node_CallFunction",
+					"uid": "56F1E04CFD8951DFA2E514453FF44BBB",
+					"node_class": "K2Node_PromotableOperator",
 					"pos_x": 384,
 					"pos_y": -720,
-					"node_guid": "4F97AB50E0BD5683B5685B1D8E1BE9AE",
+					"node_guid": "56F1E04CFD8951DFA2E514453FF44BBB",
 					"member_name": "",
-					"function_ref": "K2_SetActorRotation",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Less_DoubleDouble",
 					"target_type": "",
 					"tunnel_type": "",
 					"custom_params": [],
 					"defaults":
 					{
-						"NewRotation": "0, 0, 0",
-						"NewRotation_Roll": "0",
-						"NewRotation_Pitch": "0",
-						"bTeleportPhysics": "false"
+						"B": "0.4"
 					},
 					"node_props":
 					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
 					},
 					"pin_aliases":
 					{
 					},
 					"pin_ids":
 					{
-						"execute": "3498D0FD4E4E8C2AA79DEA93DE36D057",
-						"then": "6404CFC144A34D91DF0EDC99E0ED814D",
-						"self": "2C428EB548AD0E7D9E744C903DCD0789",
-						"NewRotation": "F7D4D44B4F42E5CC449CFDB3C87B1E67",
-						"NewRotation_Roll": "07BFCFE2455E51C6C72A4FBEA34F158E",
-						"NewRotation_Pitch": "0C1B781F4A67D772CA99C498DAF8A0FF",
-						"NewRotation_Yaw": "5DDD21B846384235B4C99EBADA8006CA",
-						"bTeleportPhysics": "63A0329A459CFDFED5D6C8B790F479CB",
-						"ReturnValue": "C52DC2934A9F1A7A4EECA4A5553F7FD1"
+						"A": "DCA925E74672DD30E435D0913641EB2B",
+						"B": "9047963D4206631CE01E36B592D9AF16",
+						"ReturnValue": "9C8312A245DFABEB06B3538D2AEF3154",
+						"ErrorTolerance": "78F715F444D944EFCEBEBCB66F2ECBAB"
+					}
+				},
+				{
+					"uid": "7AE36E837BD7557D9877A2A46630ADBC",
+					"node_class": "K2Node_PromotableOperator",
+					"pos_x": 384,
+					"pos_y": -496,
+					"node_guid": "7AE36E837BD7557D9877A2A46630ADBC",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Multiply_DoubleDouble",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"B": "450.0"
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"A": "4CA956004D84418C8D7BB5A9091D2B93",
+						"B": "38463B4B4137FBC2F56B05B0D031A289",
+						"ReturnValue": "C0E70FAC4CEC487055A0788BA6A284E1"
+					}
+				},
+				{
+					"uid": "645A75ADA6405B5599EADAC8E9BFB5D0",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 384,
+					"pos_y": -272,
+					"node_guid": "645A75ADA6405B5599EADAC8E9BFB5D0",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "BAF2FD4E431EAC23A8C39FBACEAF850B",
+						"Condition": "F0BF2F0D4790A98A126CA8BF8CA7A531",
+						"True": "B03CD0254A53D6F2A6A1D884BC31310C",
+						"False": "D1C570324E643B6770FE87B865F11ED1"
+					}
+				},
+				{
+					"uid": "803FF14B38AD523D9FF66E42659EBF71",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -1392,
+					"node_guid": "803FF14B38AD523D9FF66E42659EBF71",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "E390EC8D42DB81B0ECA025B34714DBB8",
+						"Condition": "90A9B8074D401033EBB28FA96B18730D",
+						"True": "6523B55C42EFA39573E2F991303FA1D7",
+						"False": "4BD2EA6F4528A261BBAAABB30465B7F9"
+					}
+				},
+				{
+					"uid": "20255EC0EE035BA6B0F88062942C058D",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -1168,
+					"node_guid": "20255EC0EE035BA6B0F88062942C058D",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "023F23194059C598D1951BA424170970",
+						"Condition": "A6C992BA46700CE7121385B73A91E99E",
+						"True": "D7258DE846A8143ABB13138C19484BA0",
+						"False": "6A5A167A405214453797768EC45C8A18"
+					}
+				},
+				{
+					"uid": "EAF91DD6199E57AEAC89F2765F8C5E65",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -944,
+					"node_guid": "EAF91DD6199E57AEAC89F2765F8C5E65",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "10D1F0A742BDDE002FF89B8B44525FCB",
+						"Condition": "B080539F4E6F7B0FD1F49C9230D83D95",
+						"True": "4AD899ED4D64875A6A59D1AF5110CC1D",
+						"False": "C1304EB84FBA127A5E68D5AAD2A74D08"
+					}
+				},
+				{
+					"uid": "AE11053826A95DD8A6B17514E1153B55",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -720,
+					"node_guid": "AE11053826A95DD8A6B17514E1153B55",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "2779C39D472B62C48660DCAF748FD655",
+						"Condition": "FA7FF41F4AFAD058E026D4B66F1D70A6",
+						"True": "C9FE490649E523693B4DFD835DF037DD",
+						"False": "9A8C602D423BAA5FB90062A98AEAF8DE"
+					}
+				},
+				{
+					"uid": "48C43DF4791151079508A30A1638A486",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -496,
+					"node_guid": "48C43DF4791151079508A30A1638A486",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "1FA056684D7ABBCA9A1F69B1BABC550D",
+						"Condition": "9565525A4E08EDDA4798109ACF5B457C",
+						"True": "F515718E47B56B5F02C741ACC6CE1F22",
+						"False": "80AD130F4998B4A4E18F92911811B3AD"
+					}
+				},
+				{
+					"uid": "1B3096817B3559E3957CD0EE703E21ED",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -272,
+					"node_guid": "1B3096817B3559E3957CD0EE703E21ED",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "01A10EE04D5BD8F7F2DF6EB4940A9283",
+						"Condition": "C6C4CBFA456BFB9AEC5A8FA4FAD97592",
+						"True": "13926B21447E7D7BF90EE4B3DD58023D",
+						"False": "BED96739400948934E7E62B0185A91DD"
+					}
+				},
+				{
+					"uid": "970292D4BCFB500EAB41ED6854CB01EA",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 1152,
+					"pos_y": -1392,
+					"node_guid": "970292D4BCFB500EAB41ED6854CB01EA",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "4C9C7C7A42CF8AC596979D833F3379D7",
+						"Condition": "16DDC7BA482017F5DC4B709FFFBE9D91",
+						"True": "D0D3D43D48ADDB8775BDA581E475EAB5",
+						"False": "DB5A425F4E54F9707AA47E8C08BDA133"
+					}
+				},
+				{
+					"uid": "EE232D0230B35588B9DE198B93EA1AAE",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 1152,
+					"pos_y": -1168,
+					"node_guid": "EE232D0230B35588B9DE198B93EA1AAE",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "ADA24AF443EFE4C7A00D7F95B8ADDD2B",
+						"Condition": "2E836D99445E5FB12C888FB6DA19AD8C",
+						"True": "7B8159F04F4817F758318D85B27F44A1",
+						"False": "A310DADF426AE44FC2F9E299C21B95D9"
+					}
+				},
+				{
+					"uid": "AD92A2988AE1586B82AD38BAA12F4E51",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 1152,
+					"pos_y": -944,
+					"node_guid": "AD92A2988AE1586B82AD38BAA12F4E51",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "FDF6AECC4339299F3D2F7692B6F5BA21",
+						"Condition": "A2DC8C334FAFEBE5BB89C88630041CA1",
+						"True": "F61701E84290EA44AA147A9A929483C0",
+						"False": "3B9C4DB949CFBFCF6F4DAA87DF1196EE"
+					}
+				},
+				{
+					"uid": "8E684EECCAEB5A588DEEA4B52C79EB58",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 1152,
+					"pos_y": -720,
+					"node_guid": "8E684EECCAEB5A588DEEA4B52C79EB58",
+					"member_name": "",
+					"function_ref": "/Script/Engine.MovementComponent::StopMovementImmediately",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.MovementComponent"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "29E646FC45E797FC3FBA61BC06571F81",
+						"then": "0C14DB4B46CEB78D5545A4BF354874D3",
+						"self": "E6AA8FD34D694187D64C3FABD1C8679E"
 					}
 				},
 				{
@@ -1255,6 +1626,394 @@ bp = json.loads(r'''{
 					}
 				},
 				{
+					"uid": "DEDC79745C1D549CAB4681EDAC161DEB",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 1152,
+					"pos_y": -496,
+					"node_guid": "DEDC79745C1D549CAB4681EDAC161DEB",
+					"member_name": "",
+					"function_ref": "AddControllerYawInput",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"Val": "0.0"
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "AD3EBDE54AB265B5BC094D9B40655EFF",
+						"then": "306CA4AD400646DF7605FB95BDEBB435",
+						"self": "EBEF70844A4DBD486905C689100E02AE",
+						"Val": "14DD094445A88D3A943A1DAC2C0B8F1F"
+					}
+				},
+				{
+					"uid": "B894633929665F7F84442BB90FAB3237",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 1152,
+					"pos_y": -272,
+					"node_guid": "B894633929665F7F84442BB90FAB3237",
+					"member_name": "",
+					"function_ref": "GetController",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"self": "0C338CDE4830EF19ECD55D8464666123",
+						"ReturnValue": "37D293C541F2B8D207C2279489D6AB30"
+					}
+				},
+				{
+					"uid": "0FEA78F2C6DE55449CC8E3041E3D77F1",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 1536,
+					"pos_y": -1392,
+					"node_guid": "0FEA78F2C6DE55449CC8E3041E3D77F1",
+					"member_name": "",
+					"function_ref": "GetControlRotation",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"self": "3104EB714DC2C24304369EAC6BC872F9",
+						"ReturnValue": "3B2314684F59D4E7DB1E76B96A38D434",
+						"ReturnValue_Roll": "897D6FC94DD8B620678BBF96076E1ECD",
+						"ReturnValue_Pitch": "6EA93E4E4D830686DAA00BA44C98719F",
+						"ReturnValue_Yaw": "280D37804643B33FF2BF3493B199515D"
+					}
+				},
+				{
+					"uid": "1873E349D96B515EBB20798A20680717",
+					"node_class": "K2Node_PromotableOperator",
+					"pos_x": 1536,
+					"pos_y": -1168,
+					"node_guid": "1873E349D96B515EBB20798A20680717",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Add_DoubleDouble",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"A": "3F7FC54F417A59290DEB18BDE8914B27",
+						"B": "128BE858438B6790CFDA3DA76805B547",
+						"ReturnValue": "F498D49A402064E9DA5AD3BBA643279E"
+					}
+				},
+				{
+					"uid": "E4479D62A7BF5F8AB1AEC54DD88FA2C5",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 1536,
+					"pos_y": -944,
+					"node_guid": "E4479D62A7BF5F8AB1AEC54DD88FA2C5",
+					"member_name": "",
+					"function_ref": "/Script/Engine.Controller::SetControlRotation",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"NewRotation": "0, 0, 0"
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.Controller"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "7DB7D7D64888488E34AC54B551D59E59",
+						"then": "B5396840462483703C1E93B2376405DF",
+						"self": "9F3B852E4DA3D1B26711FCBE1BF19B1C",
+						"NewRotation": "397693C14F1B879630AF67BE15C9037F",
+						"NewRotation_Roll": "C3E7C04B49CF1BF1AC0EB78F1F09FEEB",
+						"NewRotation_Pitch": "7E4D4EF448CAC9C22BCC27B8315AEC37",
+						"NewRotation_Yaw": "0DB94E2B413B13210A397782A360AC46"
+					}
+				},
+				{
+					"uid": "466D6C780CA155E9AD98B6B848800FE6",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 1536,
+					"pos_y": -720,
+					"node_guid": "466D6C780CA155E9AD98B6B848800FE6",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetSystemLibrary::PrintString",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"self": "/Script/Engine.Default__KismetSystemLibrary",
+						"InString": "V PRESSED: IA_FaceCamera",
+						"bPrintToScreen": "true",
+						"bPrintToLog": "true",
+						"TextColor": "(R=1.000000,G=0.900000,B=0.100000,A=1.000000)",
+						"Duration": "5",
+						"Key": "None"
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetSystemLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "FE2480ED4910B66FFFF850B35083E454",
+						"then": "CBE9CAED4994CAAB9D40568150D4CD47",
+						"self": "4D8F592A4EF4EFA4321F459DEDAE4246",
+						"WorldContextObject": "8D089290476437CB4913F8886751FB7A",
+						"InString": "FDB91F1D4331C09187BE7B946B278056",
+						"bPrintToScreen": "D3BEA9C54027689D4E8B248BB3A15FB0",
+						"bPrintToLog": "68C028FF40CB3A58B4264AB1F29B5D47",
+						"TextColor": "930678DC496B73A11C38C3BB44A64367",
+						"Duration": "334A38DA4F655F0B814927874562E834",
+						"Key": "A67630A4497191216C6DB58DFF6AE5EF"
+					}
+				},
+				{
+					"uid": "8984B17955445903835FDBA989A9D47D",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 1536,
+					"pos_y": -496,
+					"node_guid": "8984B17955445903835FDBA989A9D47D",
+					"member_name": "FaceCameraPulseActive",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"FaceCameraPulseActive": "true"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "97D4448941D63B903279FA956B569F60",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "2FA3C5904D9D2986AD9801B08442426D",
+						"then": "52A63BB4482F8700F45328ABC9A093C5",
+						"FaceCameraPulseActive": "48A777E34C09D67B55DEA1897F9CB6C0",
+						"Output_Get": "1AE6FD074E8FE825745713AF69BCA521",
+						"self": "268DC0D14F2DDAD530197CAAD251CB9F"
+					}
+				},
+				{
+					"uid": "56B1A0064562586F928B6E39E4664838",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 1536,
+					"pos_y": -272,
+					"node_guid": "56B1A0064562586F928B6E39E4664838",
+					"member_name": "FaceCameraPulseActive",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"FaceCameraPulseActive": "false"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "97D4448941D63B903279FA956B569F60",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "29AEE3C24D459EF0BFF2A6B56D38B93E",
+						"then": "FE8389D0491A005CDD4F7A9048983DCD",
+						"FaceCameraPulseActive": "CCCBB42749EE89C948CA249654115CC5",
+						"Output_Get": "B83E00A64368D044C441A48464CB7985",
+						"self": "CF19E9624F457D7F780E4FB98FD61277"
+					}
+				},
+				{
+					"uid": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"node_class": "K2Node_VariableGet",
+					"pos_x": 1920,
+					"pos_y": -1392,
+					"node_guid": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"member_name": "FaceCameraPulseActive",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "97D4448941D63B903279FA956B569F60",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"FaceCameraPulseActive": "E4EA00114CF0B9CBBD2C5E9138365FD1",
+						"self": "C4A4DB7647B5FD1032DC7BA649D53125"
+					}
+				},
+				{
+					"uid": "26382E4E80085BEEA9297E7D2483F6CB",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 1920,
+					"pos_y": -1168,
+					"node_guid": "26382E4E80085BEEA9297E7D2483F6CB",
+					"member_name": "FaceCameraPulseElapsed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"FaceCameraPulseElapsed": "0"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "A27F567640DAADC96704D5A545E299BB",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "297A0DAB4B71DB141C02099FA80B730B",
+						"then": "A2F625CD423F13F8B9843CAF1536AF11",
+						"FaceCameraPulseElapsed": "A234E65B47F1BF54DFDF998C290F4475",
+						"Output_Get": "587A899C4A11B1D97D40EFBF3CBD4339",
+						"self": "D2684FB14CE81D998540FCA1A8317956"
+					}
+				},
+				{
+					"uid": "601CBD98042C5E8D89BF1570D4A39431",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 1920,
+					"pos_y": -944,
+					"node_guid": "601CBD98042C5E8D89BF1570D4A39431",
+					"member_name": "FaceCameraPulseElapsed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "A27F567640DAADC96704D5A545E299BB",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "841110134791A979B774788453BC3B91",
+						"then": "D12D22F34A754D557C9A51877BBD6A68",
+						"FaceCameraPulseElapsed": "D8DA951440F264A0FE4657B53BA3282E",
+						"Output_Get": "8E9B38D4460459861953B7ABDCA63D2D",
+						"self": "7661291F41DCCF23FFDAD98E370B15B9"
+					}
+				},
+				{
+					"uid": "4CD4A33E28565F2AB9753CD02AC969B6",
+					"node_class": "K2Node_VariableGet",
+					"pos_x": 1920,
+					"pos_y": -720,
+					"node_guid": "4CD4A33E28565F2AB9753CD02AC969B6",
+					"member_name": "FaceCameraPulseElapsed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "A27F567640DAADC96704D5A545E299BB",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"FaceCameraPulseElapsed": "6B372914425C8DA6BEF6E0888334E486",
+						"self": "EC567CE24AE3B91BEE11DABC791D92DB"
+					}
+				},
+				{
 					"uid": "396444A64783755269B59884DB4DA08C",
 					"node_class": "K2Node_VariableGet",
 					"pos_x": 0,
@@ -1319,7 +2078,7 @@ bp = json.loads(r'''{
 				{
 					"src_node": "672F607A4180CE3E674E50851C9BD4FD",
 					"src_pin": "Started",
-					"dst_node": "7E4D19654508BF77F6503BBF9668421B",
+					"dst_node": "20255EC0EE035BA6B0F88062942C058D",
 					"dst_pin": "execute"
 				},
 				{
@@ -1337,7 +2096,7 @@ bp = json.loads(r'''{
 				{
 					"src_node": "3B6B61E04D04694B3B5FE1981B8BE352",
 					"src_pin": "Triggered",
-					"dst_node": "8E77327F4858D781E3BB62A0757A0809",
+					"dst_node": "AE11053826A95DD8A6B17514E1153B55",
 					"dst_pin": "execute"
 				},
 				{
@@ -1355,7 +2114,7 @@ bp = json.loads(r'''{
 				{
 					"src_node": "5B08D4F74BE3E3E9C6966FB1DB8433E2",
 					"src_pin": "Triggered",
-					"dst_node": "53628BE94A88FB35700F8B92EE822156",
+					"dst_node": "1B3096817B3559E3957CD0EE703E21ED",
 					"dst_pin": "execute"
 				},
 				{
@@ -1373,7 +2132,7 @@ bp = json.loads(r'''{
 				{
 					"src_node": "42FEBC3B4636E0ED4E1943BEA99FA891",
 					"src_pin": "then",
-					"dst_node": "7E4D19654508BF77F6503BBF9668421B",
+					"dst_node": "EAF91DD6199E57AEAC89F2765F8C5E65",
 					"dst_pin": "execute"
 				},
 				{
@@ -1409,7 +2168,7 @@ bp = json.loads(r'''{
 				{
 					"src_node": "E7C95C0E485FFA3E6659FDBF0C342022",
 					"src_pin": "then",
-					"dst_node": "C491FBE241B25C2F41B8C6A2DD7E715A",
+					"dst_node": "970292D4BCFB500EAB41ED6854CB01EA",
 					"dst_pin": "execute"
 				},
 				{
@@ -1427,7 +2186,7 @@ bp = json.loads(r'''{
 				{
 					"src_node": "FEC5300047FDCC4FB7722BBE0EDE51EC",
 					"src_pin": "Triggered",
-					"dst_node": "997BB34B47B05D63DD84FEBE9AC56559",
+					"dst_node": "EE232D0230B35588B9DE198B93EA1AAE",
 					"dst_pin": "execute"
 				},
 				{
@@ -1445,13 +2204,13 @@ bp = json.loads(r'''{
 				{
 					"src_node": "8B45E86DA9E75A91B4E61C72A4D9871A",
 					"src_pin": "Started",
-					"dst_node": "4F97AB50E0BD5683B5685B1D8E1BE9AE",
+					"dst_node": "466D6C780CA155E9AD98B6B848800FE6",
 					"dst_pin": "execute"
 				},
 				{
 					"src_node": "40FFDD1C458680F3C5BF3EA3591E2F95",
 					"src_pin": "then",
-					"dst_node": "1589FD8F4AFF67A3FC8155A18EDAE329",
+					"dst_node": "48C43DF4791151079508A30A1638A486",
 					"dst_pin": "execute"
 				},
 				{
@@ -1467,16 +2226,118 @@ bp = json.loads(r'''{
 					"dst_pin": "Y Axis"
 				},
 				{
-					"src_node": "29BA3B7A025159F196341E774B5B434A",
-					"src_pin": "ReturnValue_Yaw",
+					"src_node": "B93D7A5AD1D656B9B739BDBB2733C628",
+					"src_pin": "then",
+					"dst_node": "645A75ADA6405B5599EADAC8E9BFB5D0",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "B93D7A5AD1D656B9B739BDBB2733C628",
+					"src_pin": "DeltaSeconds",
 					"dst_node": "838311B9B47A5CCEA58B1B2149E88AB9",
+					"dst_pin": "B"
+				},
+				{
+					"src_node": "B93D7A5AD1D656B9B739BDBB2733C628",
+					"src_pin": "DeltaSeconds",
+					"dst_node": "7AE36E837BD7557D9877A2A46630ADBC",
 					"dst_pin": "A"
 				},
 				{
 					"src_node": "838311B9B47A5CCEA58B1B2149E88AB9",
 					"src_pin": "ReturnValue",
-					"dst_node": "4F97AB50E0BD5683B5685B1D8E1BE9AE",
-					"dst_pin": "NewRotation_Yaw"
+					"dst_node": "601CBD98042C5E8D89BF1570D4A39431",
+					"dst_pin": "FaceCameraPulseElapsed"
+				},
+				{
+					"src_node": "838311B9B47A5CCEA58B1B2149E88AB9",
+					"src_pin": "ReturnValue",
+					"dst_node": "56F1E04CFD8951DFA2E514453FF44BBB",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "56F1E04CFD8951DFA2E514453FF44BBB",
+					"src_pin": "ReturnValue",
+					"dst_node": "803FF14B38AD523D9FF66E42659EBF71",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "7AE36E837BD7557D9877A2A46630ADBC",
+					"src_pin": "ReturnValue",
+					"dst_node": "1873E349D96B515EBB20798A20680717",
+					"dst_pin": "B"
+				},
+				{
+					"src_node": "645A75ADA6405B5599EADAC8E9BFB5D0",
+					"src_pin": "then",
+					"dst_node": "601CBD98042C5E8D89BF1570D4A39431",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "803FF14B38AD523D9FF66E42659EBF71",
+					"src_pin": "then",
+					"dst_node": "E4479D62A7BF5F8AB1AEC54DD88FA2C5",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "803FF14B38AD523D9FF66E42659EBF71",
+					"src_pin": "else",
+					"dst_node": "56B1A0064562586F928B6E39E4664838",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "20255EC0EE035BA6B0F88062942C058D",
+					"src_pin": "else",
+					"dst_node": "7E4D19654508BF77F6503BBF9668421B",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "EAF91DD6199E57AEAC89F2765F8C5E65",
+					"src_pin": "else",
+					"dst_node": "7E4D19654508BF77F6503BBF9668421B",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "AE11053826A95DD8A6B17514E1153B55",
+					"src_pin": "else",
+					"dst_node": "8E77327F4858D781E3BB62A0757A0809",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "48C43DF4791151079508A30A1638A486",
+					"src_pin": "else",
+					"dst_node": "1589FD8F4AFF67A3FC8155A18EDAE329",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "1B3096817B3559E3957CD0EE703E21ED",
+					"src_pin": "else",
+					"dst_node": "53628BE94A88FB35700F8B92EE822156",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "970292D4BCFB500EAB41ED6854CB01EA",
+					"src_pin": "else",
+					"dst_node": "C491FBE241B25C2F41B8C6A2DD7E715A",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "EE232D0230B35588B9DE198B93EA1AAE",
+					"src_pin": "else",
+					"dst_node": "997BB34B47B05D63DD84FEBE9AC56559",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "AD92A2988AE1586B82AD38BAA12F4E51",
+					"src_pin": "else",
+					"dst_node": "8E684EECCAEB5A588DEEA4B52C79EB58",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "8E684EECCAEB5A588DEEA4B52C79EB58",
+					"src_pin": "then",
+					"dst_node": "26382E4E80085BEEA9297E7D2483F6CB",
+					"dst_pin": "execute"
 				},
 				{
 					"src_node": "0C16A0DC49A5E2FDCEB07FB4EE64AFC2",
@@ -1494,6 +2355,126 @@ bp = json.loads(r'''{
 					"src_node": "F2B9782448388BC90D46B5BAF7AC7329",
 					"src_pin": "ReturnValue",
 					"dst_node": "8FA809D3409D8406E5EB03A986881A47",
+					"dst_pin": "self"
+				},
+				{
+					"src_node": "B894633929665F7F84442BB90FAB3237",
+					"src_pin": "ReturnValue",
+					"dst_node": "E4479D62A7BF5F8AB1AEC54DD88FA2C5",
+					"dst_pin": "self"
+				},
+				{
+					"src_node": "0FEA78F2C6DE55449CC8E3041E3D77F1",
+					"src_pin": "ReturnValue_Roll",
+					"dst_node": "E4479D62A7BF5F8AB1AEC54DD88FA2C5",
+					"dst_pin": "NewRotation_Roll"
+				},
+				{
+					"src_node": "0FEA78F2C6DE55449CC8E3041E3D77F1",
+					"src_pin": "ReturnValue_Pitch",
+					"dst_node": "E4479D62A7BF5F8AB1AEC54DD88FA2C5",
+					"dst_pin": "NewRotation_Pitch"
+				},
+				{
+					"src_node": "0FEA78F2C6DE55449CC8E3041E3D77F1",
+					"src_pin": "ReturnValue_Yaw",
+					"dst_node": "1873E349D96B515EBB20798A20680717",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "1873E349D96B515EBB20798A20680717",
+					"src_pin": "ReturnValue",
+					"dst_node": "E4479D62A7BF5F8AB1AEC54DD88FA2C5",
+					"dst_pin": "NewRotation_Yaw"
+				},
+				{
+					"src_node": "466D6C780CA155E9AD98B6B848800FE6",
+					"src_pin": "then",
+					"dst_node": "AD92A2988AE1586B82AD38BAA12F4E51",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "56B1A0064562586F928B6E39E4664838",
+					"src_pin": "then",
+					"dst_node": "26382E4E80085BEEA9297E7D2483F6CB",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "645A75ADA6405B5599EADAC8E9BFB5D0",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "20255EC0EE035BA6B0F88062942C058D",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "EAF91DD6199E57AEAC89F2765F8C5E65",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "AE11053826A95DD8A6B17514E1153B55",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "48C43DF4791151079508A30A1638A486",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "1B3096817B3559E3957CD0EE703E21ED",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "970292D4BCFB500EAB41ED6854CB01EA",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "EE232D0230B35588B9DE198B93EA1AAE",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"src_pin": "FaceCameraPulseActive",
+					"dst_node": "AD92A2988AE1586B82AD38BAA12F4E51",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "26382E4E80085BEEA9297E7D2483F6CB",
+					"src_pin": "then",
+					"dst_node": "8984B17955445903835FDBA989A9D47D",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "601CBD98042C5E8D89BF1570D4A39431",
+					"src_pin": "then",
+					"dst_node": "803FF14B38AD523D9FF66E42659EBF71",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "4CD4A33E28565F2AB9753CD02AC969B6",
+					"src_pin": "FaceCameraPulseElapsed",
+					"dst_node": "838311B9B47A5CCEA58B1B2149E88AB9",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "396444A64783755269B59884DB4DA08C",
+					"src_pin": "CharacterMovement",
+					"dst_node": "8E684EECCAEB5A588DEEA4B52C79EB58",
 					"dst_pin": "self"
 				},
 				{

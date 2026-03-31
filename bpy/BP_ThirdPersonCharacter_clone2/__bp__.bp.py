@@ -14,8 +14,8 @@ def _load_graph_module(stem):
 
 _GRAPH_MODULES = [
     _load_graph_module("fn_UserConstructionScript"),
-    _load_graph_module("fn_Move"),
     _load_graph_module("fn_Aim"),
+    _load_graph_module("fn_Move"),
     _load_graph_module("evt_EventGraph"),
 ]
 
@@ -50,3 +50,4 @@ bp.interface("/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C")
 bp.build()
 for _graph_module in _GRAPH_MODULES:
     _graph_module.register(bp)
+

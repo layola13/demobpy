@@ -26,6 +26,8 @@ def register(bp):
         Touch_Jump_Start = g.event("Touch Jump Start")
         Branch_0 = g.branch()
         Branch_1 = g.branch()
+        Branch_2 = g.branch()
+        Branch_3 = g.branch()
         PlaySlotAnimationAsDynamicMontage = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage")
         PlaySlotAnimationAsDynamicMontage.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Jump.MM_Jump")
         PlaySlotAnimationAsDynamicMontage.pin("SlotNodeName", "DefaultSlot")
@@ -39,54 +41,53 @@ def register(bp):
         Secondary_Thumbstick = g.event("Secondary Thumbstick")
         EnhancedInputAction_3 = g.node(type="EnhancedInputAction")
         EnhancedInputAction_4 = g.node(type="EnhancedInputAction")
-        EnhancedInputAction_4.set_extra_prop("InputAction", "/Game/Input/IA_FaceCamera.IA_FaceCamera")
         Primary_Thumbstick = g.event("Primary Thumbstick")
         ReceiveTick = g.event("ReceiveTick")
+        Branch_4 = g.branch()
         Move = g.call("Move")
+        Branch_5 = g.branch()
         Move_1 = g.call("Move")
+        Branch_6 = g.branch()
         Aim = g.call("Aim")
+        Branch_7 = g.branch()
         Aim_1 = g.call("Aim")
+        Branch_8 = g.branch()
         Aim_2 = g.call("Aim")
         Add_DoubleDouble = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
         Less_DoubleDouble = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
-        Less_DoubleDouble.pin("B", 0.40)
+        Less_DoubleDouble.pin("B", 0.4)
         Multiply_DoubleDouble = g.call("KismetMathLibrary::Multiply_DoubleDouble", node_class="K2Node_PromotableOperator")
         Multiply_DoubleDouble.pin("B", 450.0)
-        Branch_2 = g.branch()
-        Branch_3 = g.branch()
-        Branch_4 = g.branch()
-        Branch_5 = g.branch()
-        Branch_6 = g.branch()
-        Branch_7 = g.branch()
-        Branch_8 = g.branch()
         Branch_9 = g.branch()
+        Set_FaceCameraPulseElapsed = g.set_var("FaceCameraPulseElapsed")
         Branch_10 = g.branch()
-        Branch_11 = g.branch()
-        StopMovementImmediately = g.call("MovementComponent::StopMovementImmediately")
-        IsFalling = g.call("NavMovementComponent::IsFalling")
-        CanJump = g.call("CanJump")
-        GetAnimInstance = g.call("SkeletalMeshComponent::GetAnimInstance")
-        AddControllerYawInput = g.call("AddControllerYawInput")
-        GetController = g.call("GetController")
-        GetControlRotation = g.call("GetControlRotation")
-        Add_DoubleDouble_1 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
-        Add_DoubleDouble_1.pin("B", 180.0)
-        SetControlRotation = g.call("Controller::SetControlRotation")
         PrintString = g.call("KismetSystemLibrary::PrintString")
         PrintString.pin("self", "/Script/Engine.Default__KismetSystemLibrary")
         PrintString.pin("InString", "V PRESSED: IA_FaceCamera")
         PrintString.pin("bPrintToScreen", True)
         PrintString.pin("bPrintToLog", True)
         PrintString.pin("TextColor", "(R=1.000000,G=0.900000,B=0.100000,A=1.000000)")
-        PrintString.pin("Duration", 5.0)
+        PrintString.pin("Duration", 5)
+        PrintString.pin("Key", "None")
+        Branch_11 = g.branch()
+        StopMovementImmediately = g.call("MovementComponent::StopMovementImmediately")
+        IsFalling = g.call("NavMovementComponent::IsFalling")
+        CanJump = g.call("CanJump")
+        GetAnimInstance = g.call("SkeletalMeshComponent::GetAnimInstance")
+        AddControllerYawInput = g.call("AddControllerYawInput")
+        AddControllerYawInput.pin("Val", 0.0)
+        GetController = g.call("GetController")
+        GetControlRotation = g.call("GetControlRotation")
+        Add_DoubleDouble_1 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        SetControlRotation = g.call("Controller::SetControlRotation")
+        SetControlRotation.pin("NewRotation", "0, 0, 0")
         Set_FaceCameraPulseActive = g.set_var("FaceCameraPulseActive")
-        Set_FaceCameraPulseActive.pin("FaceCameraPulseActive", True)
-        Set_FaceCameraPulseActive_1 = g.set_var("FaceCameraPulseActive")
-        Set_FaceCameraPulseActive_1.pin("FaceCameraPulseActive", False)
-        FaceCameraPulseActive = g.get_var("FaceCameraPulseActive")
-        Set_FaceCameraPulseElapsed = g.set_var("FaceCameraPulseElapsed")
-        Set_FaceCameraPulseElapsed.pin("FaceCameraPulseElapsed", 0.0)
+        Set_FaceCameraPulseActive.pin("FaceCameraPulseActive", False)
         Set_FaceCameraPulseElapsed_1 = g.set_var("FaceCameraPulseElapsed")
+        Set_FaceCameraPulseElapsed_1.pin("FaceCameraPulseElapsed", 0)
+        Set_FaceCameraPulseActive_1 = g.set_var("FaceCameraPulseActive")
+        Set_FaceCameraPulseActive_1.pin("FaceCameraPulseActive", True)
+        FaceCameraPulseActive = g.get_var("FaceCameraPulseActive")
         FaceCameraPulseElapsed = g.get_var("FaceCameraPulseElapsed")
         CharacterMovement = g.get_var("CharacterMovement")
         Mesh = g.get_var("Mesh")
@@ -100,65 +101,67 @@ def register(bp):
         Secondary_Thumbstick.Axis_Y >> Aim_1["Y Axis"]
         EnhancedInputAction_3.ActionValue_X >> Aim_2["X Axis"]
         EnhancedInputAction_3.ActionValue_Y >> Aim_2["Y Axis"]
-        ReceiveTick.DeltaSeconds >> Add_DoubleDouble.B
-        Add_DoubleDouble.result >> Set_FaceCameraPulseElapsed_1.FaceCameraPulseElapsed
-        Add_DoubleDouble.result >> Less_DoubleDouble.A
         Primary_Thumbstick.Axis_X >> Move_1["X Axis"]
         Primary_Thumbstick.Axis_Y >> Move_1["Y Axis"]
-        IsFalling.result >> Branch_0.condition
-        CanJump.result >> Branch_1.condition
+        ReceiveTick.DeltaSeconds >> Add_DoubleDouble.B
+        ReceiveTick.DeltaSeconds >> Multiply_DoubleDouble.A
+        Add_DoubleDouble.result >> Set_FaceCameraPulseElapsed.FaceCameraPulseElapsed
+        Add_DoubleDouble.result >> Less_DoubleDouble.A
+        Less_DoubleDouble.result >> Branch_10.condition
+        Multiply_DoubleDouble.result >> Add_DoubleDouble_1.B
+        IsFalling.result >> Branch_2.condition
+        CanJump.result >> Branch_3.condition
         GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage.self_
-        FaceCameraPulseActive.value >> Branch_2.condition
+        GetController.result >> SetControlRotation.self_
+        GetControlRotation.ReturnValue_Roll >> SetControlRotation.NewRotation_Roll
+        GetControlRotation.ReturnValue_Pitch >> SetControlRotation.NewRotation_Pitch
+        GetControlRotation.ReturnValue_Yaw >> Add_DoubleDouble_1.A
+        Add_DoubleDouble_1.result >> SetControlRotation.NewRotation_Yaw
+        FaceCameraPulseActive.value >> Branch_9.condition
+        FaceCameraPulseActive.value >> Branch_0.condition
+        FaceCameraPulseActive.value >> Branch_1.condition
         FaceCameraPulseActive.value >> Branch_4.condition
         FaceCameraPulseActive.value >> Branch_5.condition
         FaceCameraPulseActive.value >> Branch_6.condition
         FaceCameraPulseActive.value >> Branch_7.condition
         FaceCameraPulseActive.value >> Branch_8.condition
-        FaceCameraPulseActive.value >> Branch_9.condition
-        FaceCameraPulseActive.value >> Branch_10.condition
         FaceCameraPulseActive.value >> Branch_11.condition
-        Less_DoubleDouble.result >> Branch_3.condition
         FaceCameraPulseElapsed.value >> Add_DoubleDouble.A
-        ReceiveTick.DeltaSeconds >> Multiply_DoubleDouble.A
-        Multiply_DoubleDouble.result >> AddControllerYawInput.Val
         CharacterMovement.value >> StopMovementImmediately.self_
         CharacterMovement.value >> IsFalling.self_
         Mesh.value >> GetAnimInstance.self_
-        GetControlRotation.ReturnValue_Pitch >> SetControlRotation.NewRotation_Pitch
-        GetControlRotation.ReturnValue_Roll >> SetControlRotation.NewRotation_Roll
-        GetControlRotation.ReturnValue_Yaw >> Add_DoubleDouble_1.A
-        Add_DoubleDouble_1.result >> SetControlRotation.NewRotation_Yaw
-        GetController.result >> SetControlRotation.self_
 
         # Exec flow
-        EnhancedInputAction["Started"] >> Branch_4.exec
+        EnhancedInputAction["Started"] >> Branch_0.exec
         EnhancedInputAction["Completed"] >> StopJumping.exec
         Touch_Jump_End.then >> StopJumping.exec
-        EnhancedInputAction_1["Triggered"] >> Branch_6.exec
-        EnhancedInputAction_2["Triggered"] >> Branch_8.exec
-        Touch_Jump_Start.then >> Branch_5.exec
-        Branch_0.true_ >> Branch_1.exec
-        Branch_0.false_ >> Jump.exec
-        Branch_1.true_ >> PlaySlotAnimationAsDynamicMontage.exec
-        Branch_1.false_ >> Jump.exec
+        EnhancedInputAction_1["Triggered"] >> Branch_4.exec
+        EnhancedInputAction_2["Triggered"] >> Branch_6.exec
+        Touch_Jump_Start.then >> Branch_1.exec
+        Branch_0.false_ >> Branch_2.exec
+        Branch_1.false_ >> Branch_2.exec
+        Branch_2.true_ >> Branch_3.exec
+        Branch_2.false_ >> Jump.exec
+        Branch_3.true_ >> PlaySlotAnimationAsDynamicMontage.exec
+        Branch_3.false_ >> Jump.exec
         PlaySlotAnimationAsDynamicMontage.then >> Jump.exec
-        Secondary_Thumbstick.then >> Branch_9.exec
-        EnhancedInputAction_3["Triggered"] >> Branch_10.exec
+        Secondary_Thumbstick.then >> Branch_7.exec
+        EnhancedInputAction_3["Triggered"] >> Branch_8.exec
         EnhancedInputAction_4["Started"] >> PrintString.exec
+        Primary_Thumbstick.then >> Branch_5.exec
+        ReceiveTick.then >> Branch_9.exec
+        Branch_4.false_ >> Move.exec
+        Branch_5.false_ >> Move_1.exec
+        Branch_6.false_ >> Aim.exec
+        Branch_7.false_ >> Aim_1.exec
+        Branch_8.false_ >> Aim_2.exec
+        Branch_9.true_ >> Set_FaceCameraPulseElapsed.exec
+        Set_FaceCameraPulseElapsed.then >> Branch_10.exec
+        Branch_10.true_ >> SetControlRotation.exec
+        Branch_10.false_ >> Set_FaceCameraPulseActive.exec
         PrintString.then >> Branch_11.exec
         Branch_11.false_ >> StopMovementImmediately.exec
-        StopMovementImmediately.then >> SetControlRotation.exec
-        ReceiveTick.then >> Branch_2.exec
-        Branch_2.true_ >> Set_FaceCameraPulseElapsed_1.exec
-        Set_FaceCameraPulseElapsed_1.then >> Branch_3.exec
-        Branch_3.true_ >> AddControllerYawInput.exec
-        Branch_3.false_ >> Set_FaceCameraPulseActive_1.exec
-        Set_FaceCameraPulseActive_1.then >> Set_FaceCameraPulseElapsed.exec
-        Primary_Thumbstick.then >> Branch_7.exec
-        Branch_4.false_ >> Branch_0.exec
-        Branch_5.false_ >> Branch_0.exec
-        Branch_6.false_ >> Move.exec
-        Branch_7.false_ >> Move_1.exec
-        Branch_8.false_ >> Aim.exec
-        Branch_9.false_ >> Aim_1.exec
-        Branch_10.false_ >> Aim_2.exec
+        StopMovementImmediately.then >> Set_FaceCameraPulseElapsed_1.exec
+        Set_FaceCameraPulseActive.then >> Set_FaceCameraPulseElapsed_1.exec
+        Set_FaceCameraPulseElapsed_1.then >> Set_FaceCameraPulseActive_1.exec
+
