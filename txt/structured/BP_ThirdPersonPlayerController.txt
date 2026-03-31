@@ -574,7 +574,7 @@ graphs:
     class: "/Script/Engine.EdGraph"
     kind: "Function"
     schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
-    node_count: 9
+    node_count: 6
     raw_file: "BP_ThirdPersonPlayerController/Function_Should Use Touch Controls.txt"
     structured_file: "BP_ThirdPersonPlayerController/Function_Should Use Touch Controls.txt"
     dot_file: "BP_ThirdPersonPlayerController/Function_Should Use Touch Controls.dot"

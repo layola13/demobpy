@@ -19,22 +19,13 @@ def register(bp):
 
         # Nodes
         Entry = g.entry()
-        SwitchString = g.node(type="SwitchString")
-        SwitchString.pin("NotEqual_StriStri", "/Script/Engine.Default__KismetStringLibrary")
         Return__0 = g.result()
         Return__0.pin("Use Mobile Controls", True)
+        Return__1 = g.result()
+        Return__1.pin("Use Mobile Controls", False)
+        SwitchString = g.node(type="SwitchString")
+        SwitchString.pin("NotEqual_StriStri", "/Script/Engine.Default__KismetStringLibrary")
         GetPlatformName = g.call("GameplayStatics::GetPlatformName")
         GetPlatformName.pin("self", "/Script/Engine.Default__GameplayStatics")
-        Return__1 = g.result()
         Force_Touch_Controls = g.get_var("Force Touch Controls")
-
-        # Data flow
-        GetPlatformName.result >> SwitchString.Selection
-        Force_Touch_Controls.value >> Return__1["Use Mobile Controls"]
-
-        # Exec flow
-        Entry.then >> SwitchString.exec
-        SwitchString["Default"] >> Return__1.exec
-        SwitchString["iOS"] >> Return__0.exec
-        SwitchString["Android"] >> Return__0.exec
 

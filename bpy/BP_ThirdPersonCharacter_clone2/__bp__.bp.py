@@ -26,6 +26,8 @@ bp = Blueprint(
 )
 
 # ── Variables ───────────────────────────────────────────
+bp.var("FaceCameraPulseActive", "bool", container="single", default="False")
+bp.var("FaceCameraPulseElapsed", "real/double", container="single", default="0.000000")
 
 # ── Class Defaults ──────────────────────────────────────
 bp.default("JumpMaxCount", 2)
@@ -48,4 +50,3 @@ bp.interface("/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C")
 bp.build()
 for _graph_module in _GRAPH_MODULES:
     _graph_module.register(bp)
-

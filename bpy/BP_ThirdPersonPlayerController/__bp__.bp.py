@@ -28,6 +28,10 @@ bp = Blueprint(
 bp.var("Touch Controls Widget Class", "class/UserWidget", container="single", default="/Script/UMG.WidgetBlueprintGeneratedClass'/Game/Input/Touch/UI_TouchSimple.UI_TouchSimple_C'")
 bp.var("Force Touch Controls", "bool", container="single", default="False")
 
+# ── Class Defaults ──────────────────────────────────────
+
+# ── Inherited Component Defaults ────────────────────────
+
 # ── Components ──────────────────────────────────────────
 
 # ── Interfaces ──────────────────────────────────────────
