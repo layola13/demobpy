@@ -162,6 +162,4 @@ def register(bp):
         PrintString.then >> Branch_11.exec
         Branch_11.false_ >> StopMovementImmediately.exec
         StopMovementImmediately.then >> Set_FaceCameraPulseElapsed_1.exec
-        Set_FaceCameraPulseActive.then >> Set_FaceCameraPulseElapsed_1.exec
         Set_FaceCameraPulseElapsed_1.then >> Set_FaceCameraPulseActive_1.exec
-
