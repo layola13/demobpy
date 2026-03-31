@@ -39,6 +39,61 @@ bp = json.loads(r'''{
 			"rep_notify": "None",
 			"instance_editable": true,
 			"tooltip": ""
+		},
+		{
+			"name": "SprintHeld",
+			"type": "bool",
+			"container": "single",
+			"default": "False",
+			"category": "Default",
+			"replicated": false,
+			"rep_notify": "None",
+			"instance_editable": true,
+			"tooltip": ""
+		},
+		{
+			"name": "WalkHeld",
+			"type": "bool",
+			"container": "single",
+			"default": "False",
+			"category": "Default",
+			"replicated": false,
+			"rep_notify": "None",
+			"instance_editable": true,
+			"tooltip": ""
+		},
+		{
+			"name": "MoveForwardAxis",
+			"type": "real/double",
+			"container": "single",
+			"default": "0.000000",
+			"category": "Default",
+			"replicated": false,
+			"rep_notify": "None",
+			"instance_editable": true,
+			"tooltip": ""
+		},
+		{
+			"name": "DashBlurActive",
+			"type": "bool",
+			"container": "single",
+			"default": "False",
+			"category": "Default",
+			"replicated": false,
+			"rep_notify": "None",
+			"instance_editable": true,
+			"tooltip": ""
+		},
+		{
+			"name": "DashBlurElapsed",
+			"type": "real/double",
+			"container": "single",
+			"default": "0.000000",
+			"category": "Default",
+			"replicated": false,
+			"rep_notify": "None",
+			"instance_editable": true,
+			"tooltip": ""
 		}
 	],
 	"dispatchers": [],
@@ -63,7 +118,9 @@ bp = json.loads(r'''{
 			{
 				"OrthoWidth": "512.000000",
 				"bAutoCalculateOrthoPlanes": "False",
-				"OrthoNearClipPlane": "0.000000"
+				"OrthoNearClipPlane": "0.000000",
+				"PostProcessBlendWeight": "0.000000",
+				"PostProcessSettings": "(bOverride_MotionBlurAmount=True,bOverride_MotionBlurMax=True,MotionBlurAmount=0.850000,MotionBlurMax=8.000000)"
 			}
 		}
 	],
@@ -699,6 +756,66 @@ bp = json.loads(r'''{
 					}
 				},
 				{
+					"uid": "20255EC0EE035BA6B0F88062942C058D",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -1168,
+					"node_guid": "20255EC0EE035BA6B0F88062942C058D",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "023F23194059C598D1951BA424170970",
+						"Condition": "A6C992BA46700CE7121385B73A91E99E",
+						"True": "D7258DE846A8143ABB13138C19484BA0",
+						"False": "6A5A167A405214453797768EC45C8A18"
+					}
+				},
+				{
+					"uid": "EAF91DD6199E57AEAC89F2765F8C5E65",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -944,
+					"node_guid": "EAF91DD6199E57AEAC89F2765F8C5E65",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "10D1F0A742BDDE002FF89B8B44525FCB",
+						"Condition": "B080539F4E6F7B0FD1F49C9230D83D95",
+						"True": "4AD899ED4D64875A6A59D1AF5110CC1D",
+						"False": "C1304EB84FBA127A5E68D5AAD2A74D08"
+					}
+				},
+				{
 					"uid": "7E4D19654508BF77F6503BBF9668421B",
 					"node_class": "K2Node_IfThenElse",
 					"pos_x": 0,
@@ -986,6 +1103,63 @@ bp = json.loads(r'''{
 					}
 				},
 				{
+					"uid": "48C85CACEAE95193B4F723A8B0BD9328",
+					"node_class": "K2Node_ExecutionSequence",
+					"pos_x": 2304,
+					"pos_y": -1760,
+					"node_guid": "48C85CACEAE95193B4F723A8B0BD9328",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "B6BE01A844F75AFEC91782B1D3241A93",
+						"then_0": "E5906C5A49F13EC823B3C78BBC592C73",
+						"then_1": "5DA083B44EE614307FEBDAA154D9A719"
+					}
+				},
+				{
+					"uid": "AE11053826A95DD8A6B17514E1153B55",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -720,
+					"node_guid": "AE11053826A95DD8A6B17514E1153B55",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "2779C39D472B62C48660DCAF748FD655",
+						"Condition": "FA7FF41F4AFAD058E026D4B66F1D70A6",
+						"True": "C9FE490649E523693B4DFD835DF037DD",
+						"False": "9A8C602D423BAA5FB90062A98AEAF8DE"
+					}
+				},
+				{
 					"uid": "8E77327F4858D781E3BB62A0757A0809",
 					"node_class": "K2Node_CallFunction",
 					"pos_x": -1536,
@@ -1012,6 +1186,36 @@ bp = json.loads(r'''{
 						"self": "A4E95E6F4D36DD7B37C313B1E7CC68FE",
 						"X Axis": "49ABFF0947A58C9EC2E9FCA338BF598B",
 						"Y Axis": "3742790149665C1CD0BE7298091F5C7F"
+					}
+				},
+				{
+					"uid": "48C43DF4791151079508A30A1638A486",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -496,
+					"node_guid": "48C43DF4791151079508A30A1638A486",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "1FA056684D7ABBCA9A1F69B1BABC550D",
+						"Condition": "9565525A4E08EDDA4798109ACF5B457C",
+						"True": "F515718E47B56B5F02C741ACC6CE1F22",
+						"False": "80AD130F4998B4A4E18F92911811B3AD"
 					}
 				},
 				{
@@ -1044,6 +1248,36 @@ bp = json.loads(r'''{
 					}
 				},
 				{
+					"uid": "1B3096817B3559E3957CD0EE703E21ED",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 768,
+					"pos_y": -272,
+					"node_guid": "1B3096817B3559E3957CD0EE703E21ED",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "01A10EE04D5BD8F7F2DF6EB4940A9283",
+						"Condition": "C6C4CBFA456BFB9AEC5A8FA4FAD97592",
+						"True": "13926B21447E7D7BF90EE4B3DD58023D",
+						"False": "BED96739400948934E7E62B0185A91DD"
+					}
+				},
+				{
 					"uid": "53628BE94A88FB35700F8B92EE822156",
 					"node_class": "K2Node_CallFunction",
 					"pos_x": -2464,
@@ -1073,6 +1307,36 @@ bp = json.loads(r'''{
 					}
 				},
 				{
+					"uid": "970292D4BCFB500EAB41ED6854CB01EA",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 1152,
+					"pos_y": -1392,
+					"node_guid": "970292D4BCFB500EAB41ED6854CB01EA",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "4C9C7C7A42CF8AC596979D833F3379D7",
+						"Condition": "16DDC7BA482017F5DC4B709FFFBE9D91",
+						"True": "D0D3D43D48ADDB8775BDA581E475EAB5",
+						"False": "DB5A425F4E54F9707AA47E8C08BDA133"
+					}
+				},
+				{
 					"uid": "C491FBE241B25C2F41B8C6A2DD7E715A",
 					"node_class": "K2Node_CallFunction",
 					"pos_x": -2464,
@@ -1099,6 +1363,36 @@ bp = json.loads(r'''{
 						"self": "24C4A96E461884F8C54EC1BE0A60B7DE",
 						"X Axis": "568BE1AF4A0EA4911D330DAA8F2DB5AC",
 						"Y Axis": "C021CFA34BB7418E49CF959FE84EDD76"
+					}
+				},
+				{
+					"uid": "EE232D0230B35588B9DE198B93EA1AAE",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 1152,
+					"pos_y": -1168,
+					"node_guid": "EE232D0230B35588B9DE198B93EA1AAE",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "ADA24AF443EFE4C7A00D7F95B8ADDD2B",
+						"Condition": "2E836D99445E5FB12C888FB6DA19AD8C",
+						"True": "7B8159F04F4817F758318D85B27F44A1",
+						"False": "A310DADF426AE44FC2F9E299C21B95D9"
 					}
 				},
 				{
@@ -1185,7 +1479,7 @@ bp = json.loads(r'''{
 						"A": "DCA925E74672DD30E435D0913641EB2B",
 						"B": "9047963D4206631CE01E36B592D9AF16",
 						"ReturnValue": "9C8312A245DFABEB06B3538D2AEF3154",
-						"ErrorTolerance": "78F715F444D944EFCEBEBCB66F2ECBAB"
+						"ErrorTolerance": "6E4BB6CD44A7D0487BF345A3949EAE8F"
 					}
 				},
 				{
@@ -1201,7 +1495,7 @@ bp = json.loads(r'''{
 					"custom_params": [],
 					"defaults":
 					{
-						"B": "450.0"
+						"B": "450"
 					},
 					"node_props":
 					{
@@ -1248,6 +1542,40 @@ bp = json.loads(r'''{
 					}
 				},
 				{
+					"uid": "601CBD98042C5E8D89BF1570D4A39431",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 1920,
+					"pos_y": -944,
+					"node_guid": "601CBD98042C5E8D89BF1570D4A39431",
+					"member_name": "FaceCameraPulseElapsed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "052F36E0479F59D5B60E108339C0B5CC",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "841110134791A979B774788453BC3B91",
+						"then": "D12D22F34A754D557C9A51877BBD6A68",
+						"FaceCameraPulseElapsed": "D8DA951440F264A0FE4657B53BA3282E",
+						"Output_Get": "8E9B38D4460459861953B7ABDCA63D2D",
+						"self": "7661291F41DCCF23FFDAD98E370B15B9"
+					}
+				},
+				{
 					"uid": "803FF14B38AD523D9FF66E42659EBF71",
 					"node_class": "K2Node_IfThenElse",
 					"pos_x": 768,
@@ -1278,213 +1606,45 @@ bp = json.loads(r'''{
 					}
 				},
 				{
-					"uid": "20255EC0EE035BA6B0F88062942C058D",
-					"node_class": "K2Node_IfThenElse",
-					"pos_x": 768,
-					"pos_y": -1168,
-					"node_guid": "20255EC0EE035BA6B0F88062942C058D",
-					"member_name": "",
-					"function_ref": "",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-					},
-					"node_props":
-					{
-					},
-					"pin_aliases":
-					{
-						"True": "then",
-						"False": "else"
-					},
-					"pin_ids":
-					{
-						"execute": "023F23194059C598D1951BA424170970",
-						"Condition": "A6C992BA46700CE7121385B73A91E99E",
-						"True": "D7258DE846A8143ABB13138C19484BA0",
-						"False": "6A5A167A405214453797768EC45C8A18"
-					}
-				},
-				{
-					"uid": "EAF91DD6199E57AEAC89F2765F8C5E65",
-					"node_class": "K2Node_IfThenElse",
-					"pos_x": 768,
-					"pos_y": -944,
-					"node_guid": "EAF91DD6199E57AEAC89F2765F8C5E65",
-					"member_name": "",
-					"function_ref": "",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-					},
-					"node_props":
-					{
-					},
-					"pin_aliases":
-					{
-						"True": "then",
-						"False": "else"
-					},
-					"pin_ids":
-					{
-						"execute": "10D1F0A742BDDE002FF89B8B44525FCB",
-						"Condition": "B080539F4E6F7B0FD1F49C9230D83D95",
-						"True": "4AD899ED4D64875A6A59D1AF5110CC1D",
-						"False": "C1304EB84FBA127A5E68D5AAD2A74D08"
-					}
-				},
-				{
-					"uid": "AE11053826A95DD8A6B17514E1153B55",
-					"node_class": "K2Node_IfThenElse",
-					"pos_x": 768,
+					"uid": "466D6C780CA155E9AD98B6B848800FE6",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 1536,
 					"pos_y": -720,
-					"node_guid": "AE11053826A95DD8A6B17514E1153B55",
+					"node_guid": "466D6C780CA155E9AD98B6B848800FE6",
 					"member_name": "",
-					"function_ref": "",
+					"function_ref": "/Script/Engine.KismetSystemLibrary::PrintString",
 					"target_type": "",
 					"tunnel_type": "",
 					"custom_params": [],
 					"defaults":
 					{
+						"self": "/Script/Engine.Default__KismetSystemLibrary",
+						"InString": "V PRESSED: IA_FaceCamera",
+						"bPrintToScreen": "true",
+						"bPrintToLog": "true",
+						"TextColor": "(R=1.000000,G=0.900000,B=0.100000,A=1.000000)",
+						"Duration": "5",
+						"Key": "None"
 					},
 					"node_props":
 					{
+						"FunctionOwnerClass": "/Script/Engine.KismetSystemLibrary"
 					},
 					"pin_aliases":
 					{
-						"True": "then",
-						"False": "else"
 					},
 					"pin_ids":
 					{
-						"execute": "2779C39D472B62C48660DCAF748FD655",
-						"Condition": "FA7FF41F4AFAD058E026D4B66F1D70A6",
-						"True": "C9FE490649E523693B4DFD835DF037DD",
-						"False": "9A8C602D423BAA5FB90062A98AEAF8DE"
-					}
-				},
-				{
-					"uid": "48C43DF4791151079508A30A1638A486",
-					"node_class": "K2Node_IfThenElse",
-					"pos_x": 768,
-					"pos_y": -496,
-					"node_guid": "48C43DF4791151079508A30A1638A486",
-					"member_name": "",
-					"function_ref": "",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-					},
-					"node_props":
-					{
-					},
-					"pin_aliases":
-					{
-						"True": "then",
-						"False": "else"
-					},
-					"pin_ids":
-					{
-						"execute": "1FA056684D7ABBCA9A1F69B1BABC550D",
-						"Condition": "9565525A4E08EDDA4798109ACF5B457C",
-						"True": "F515718E47B56B5F02C741ACC6CE1F22",
-						"False": "80AD130F4998B4A4E18F92911811B3AD"
-					}
-				},
-				{
-					"uid": "1B3096817B3559E3957CD0EE703E21ED",
-					"node_class": "K2Node_IfThenElse",
-					"pos_x": 768,
-					"pos_y": -272,
-					"node_guid": "1B3096817B3559E3957CD0EE703E21ED",
-					"member_name": "",
-					"function_ref": "",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-					},
-					"node_props":
-					{
-					},
-					"pin_aliases":
-					{
-						"True": "then",
-						"False": "else"
-					},
-					"pin_ids":
-					{
-						"execute": "01A10EE04D5BD8F7F2DF6EB4940A9283",
-						"Condition": "C6C4CBFA456BFB9AEC5A8FA4FAD97592",
-						"True": "13926B21447E7D7BF90EE4B3DD58023D",
-						"False": "BED96739400948934E7E62B0185A91DD"
-					}
-				},
-				{
-					"uid": "970292D4BCFB500EAB41ED6854CB01EA",
-					"node_class": "K2Node_IfThenElse",
-					"pos_x": 1152,
-					"pos_y": -1392,
-					"node_guid": "970292D4BCFB500EAB41ED6854CB01EA",
-					"member_name": "",
-					"function_ref": "",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-					},
-					"node_props":
-					{
-					},
-					"pin_aliases":
-					{
-						"True": "then",
-						"False": "else"
-					},
-					"pin_ids":
-					{
-						"execute": "4C9C7C7A42CF8AC596979D833F3379D7",
-						"Condition": "16DDC7BA482017F5DC4B709FFFBE9D91",
-						"True": "D0D3D43D48ADDB8775BDA581E475EAB5",
-						"False": "DB5A425F4E54F9707AA47E8C08BDA133"
-					}
-				},
-				{
-					"uid": "EE232D0230B35588B9DE198B93EA1AAE",
-					"node_class": "K2Node_IfThenElse",
-					"pos_x": 1152,
-					"pos_y": -1168,
-					"node_guid": "EE232D0230B35588B9DE198B93EA1AAE",
-					"member_name": "",
-					"function_ref": "",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-					},
-					"node_props":
-					{
-					},
-					"pin_aliases":
-					{
-						"True": "then",
-						"False": "else"
-					},
-					"pin_ids":
-					{
-						"execute": "ADA24AF443EFE4C7A00D7F95B8ADDD2B",
-						"Condition": "2E836D99445E5FB12C888FB6DA19AD8C",
-						"True": "7B8159F04F4817F758318D85B27F44A1",
-						"False": "A310DADF426AE44FC2F9E299C21B95D9"
+						"execute": "FE2480ED4910B66FFFF850B35083E454",
+						"then": "CBE9CAED4994CAAB9D40568150D4CD47",
+						"self": "4D8F592A4EF4EFA4321F459DEDAE4246",
+						"WorldContextObject": "8D089290476437CB4913F8886751FB7A",
+						"InString": "FDB91F1D4331C09187BE7B946B278056",
+						"bPrintToScreen": "D3BEA9C54027689D4E8B248BB3A15FB0",
+						"bPrintToLog": "68C028FF40CB3A58B4264AB1F29B5D47",
+						"TextColor": "930678DC496B73A11C38C3BB44A64367",
+						"Duration": "334A38DA4F655F0B814927874562E834",
+						"Key": "A67630A4497191216C6DB58DFF6AE5EF"
 					}
 				},
 				{
@@ -1638,7 +1798,7 @@ bp = json.loads(r'''{
 					"custom_params": [],
 					"defaults":
 					{
-						"Val": "0.0"
+						"Val": "0"
 					},
 					"node_props":
 					{
@@ -1771,83 +1931,6 @@ bp = json.loads(r'''{
 					}
 				},
 				{
-					"uid": "466D6C780CA155E9AD98B6B848800FE6",
-					"node_class": "K2Node_CallFunction",
-					"pos_x": 1536,
-					"pos_y": -720,
-					"node_guid": "466D6C780CA155E9AD98B6B848800FE6",
-					"member_name": "",
-					"function_ref": "/Script/Engine.KismetSystemLibrary::PrintString",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-						"self": "/Script/Engine.Default__KismetSystemLibrary",
-						"InString": "V PRESSED: IA_FaceCamera",
-						"bPrintToScreen": "true",
-						"bPrintToLog": "true",
-						"TextColor": "(R=1.000000,G=0.900000,B=0.100000,A=1.000000)",
-						"Duration": "5",
-						"Key": "None"
-					},
-					"node_props":
-					{
-						"FunctionOwnerClass": "/Script/Engine.KismetSystemLibrary"
-					},
-					"pin_aliases":
-					{
-					},
-					"pin_ids":
-					{
-						"execute": "FE2480ED4910B66FFFF850B35083E454",
-						"then": "CBE9CAED4994CAAB9D40568150D4CD47",
-						"self": "4D8F592A4EF4EFA4321F459DEDAE4246",
-						"WorldContextObject": "8D089290476437CB4913F8886751FB7A",
-						"InString": "FDB91F1D4331C09187BE7B946B278056",
-						"bPrintToScreen": "D3BEA9C54027689D4E8B248BB3A15FB0",
-						"bPrintToLog": "68C028FF40CB3A58B4264AB1F29B5D47",
-						"TextColor": "930678DC496B73A11C38C3BB44A64367",
-						"Duration": "334A38DA4F655F0B814927874562E834",
-						"Key": "A67630A4497191216C6DB58DFF6AE5EF"
-					}
-				},
-				{
-					"uid": "8984B17955445903835FDBA989A9D47D",
-					"node_class": "K2Node_VariableSet",
-					"pos_x": 1536,
-					"pos_y": -496,
-					"node_guid": "8984B17955445903835FDBA989A9D47D",
-					"member_name": "FaceCameraPulseActive",
-					"function_ref": "",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-						"FaceCameraPulseActive": "true"
-					},
-					"node_props":
-					{
-						"VariableScope": "Self",
-						"VariableGuid": "97D4448941D63B903279FA956B569F60",
-						"VariableType": "bool",
-						"VariableContainer": "single",
-						"VariableKind": "Member"
-					},
-					"pin_aliases":
-					{
-					},
-					"pin_ids":
-					{
-						"execute": "2FA3C5904D9D2986AD9801B08442426D",
-						"then": "52A63BB4482F8700F45328ABC9A093C5",
-						"FaceCameraPulseActive": "48A777E34C09D67B55DEA1897F9CB6C0",
-						"Output_Get": "1AE6FD074E8FE825745713AF69BCA521",
-						"self": "268DC0D14F2DDAD530197CAAD251CB9F"
-					}
-				},
-				{
 					"uid": "56B1A0064562586F928B6E39E4664838",
 					"node_class": "K2Node_VariableSet",
 					"pos_x": 1536,
@@ -1865,7 +1948,7 @@ bp = json.loads(r'''{
 					"node_props":
 					{
 						"VariableScope": "Self",
-						"VariableGuid": "97D4448941D63B903279FA956B569F60",
+						"VariableGuid": "2E0C630C44EC91F65B33BD8CF7AE289D",
 						"VariableType": "bool",
 						"VariableContainer": "single",
 						"VariableKind": "Member"
@@ -1880,37 +1963,6 @@ bp = json.loads(r'''{
 						"FaceCameraPulseActive": "CCCBB42749EE89C948CA249654115CC5",
 						"Output_Get": "B83E00A64368D044C441A48464CB7985",
 						"self": "CF19E9624F457D7F780E4FB98FD61277"
-					}
-				},
-				{
-					"uid": "42BDE8D4A57756CA8355DC4DD32D7EC8",
-					"node_class": "K2Node_VariableGet",
-					"pos_x": 1920,
-					"pos_y": -1392,
-					"node_guid": "42BDE8D4A57756CA8355DC4DD32D7EC8",
-					"member_name": "FaceCameraPulseActive",
-					"function_ref": "",
-					"target_type": "",
-					"tunnel_type": "",
-					"custom_params": [],
-					"defaults":
-					{
-					},
-					"node_props":
-					{
-						"VariableScope": "Self",
-						"VariableGuid": "97D4448941D63B903279FA956B569F60",
-						"VariableType": "bool",
-						"VariableContainer": "single",
-						"VariableKind": "Member"
-					},
-					"pin_aliases":
-					{
-					},
-					"pin_ids":
-					{
-						"FaceCameraPulseActive": "E4EA00114CF0B9CBBD2C5E9138365FD1",
-						"self": "C4A4DB7647B5FD1032DC7BA649D53125"
 					}
 				},
 				{
@@ -1931,7 +1983,7 @@ bp = json.loads(r'''{
 					"node_props":
 					{
 						"VariableScope": "Self",
-						"VariableGuid": "A27F567640DAADC96704D5A545E299BB",
+						"VariableGuid": "052F36E0479F59D5B60E108339C0B5CC",
 						"VariableType": "real/double",
 						"VariableContainer": "single",
 						"VariableKind": "Member"
@@ -1949,12 +2001,47 @@ bp = json.loads(r'''{
 					}
 				},
 				{
-					"uid": "601CBD98042C5E8D89BF1570D4A39431",
+					"uid": "8984B17955445903835FDBA989A9D47D",
 					"node_class": "K2Node_VariableSet",
+					"pos_x": 1536,
+					"pos_y": -496,
+					"node_guid": "8984B17955445903835FDBA989A9D47D",
+					"member_name": "FaceCameraPulseActive",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"FaceCameraPulseActive": "true"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "2E0C630C44EC91F65B33BD8CF7AE289D",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "2FA3C5904D9D2986AD9801B08442426D",
+						"then": "52A63BB4482F8700F45328ABC9A093C5",
+						"FaceCameraPulseActive": "48A777E34C09D67B55DEA1897F9CB6C0",
+						"Output_Get": "1AE6FD074E8FE825745713AF69BCA521",
+						"self": "268DC0D14F2DDAD530197CAAD251CB9F"
+					}
+				},
+				{
+					"uid": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"node_class": "K2Node_VariableGet",
 					"pos_x": 1920,
-					"pos_y": -944,
-					"node_guid": "601CBD98042C5E8D89BF1570D4A39431",
-					"member_name": "FaceCameraPulseElapsed",
+					"pos_y": -1392,
+					"node_guid": "42BDE8D4A57756CA8355DC4DD32D7EC8",
+					"member_name": "FaceCameraPulseActive",
 					"function_ref": "",
 					"target_type": "",
 					"tunnel_type": "",
@@ -1965,8 +2052,8 @@ bp = json.loads(r'''{
 					"node_props":
 					{
 						"VariableScope": "Self",
-						"VariableGuid": "A27F567640DAADC96704D5A545E299BB",
-						"VariableType": "real/double",
+						"VariableGuid": "2E0C630C44EC91F65B33BD8CF7AE289D",
+						"VariableType": "bool",
 						"VariableContainer": "single",
 						"VariableKind": "Member"
 					},
@@ -1975,11 +2062,8 @@ bp = json.loads(r'''{
 					},
 					"pin_ids":
 					{
-						"execute": "841110134791A979B774788453BC3B91",
-						"then": "D12D22F34A754D557C9A51877BBD6A68",
-						"FaceCameraPulseElapsed": "D8DA951440F264A0FE4657B53BA3282E",
-						"Output_Get": "8E9B38D4460459861953B7ABDCA63D2D",
-						"self": "7661291F41DCCF23FFDAD98E370B15B9"
+						"FaceCameraPulseActive": "E4EA00114CF0B9CBBD2C5E9138365FD1",
+						"self": "C4A4DB7647B5FD1032DC7BA649D53125"
 					}
 				},
 				{
@@ -1999,7 +2083,7 @@ bp = json.loads(r'''{
 					"node_props":
 					{
 						"VariableScope": "Self",
-						"VariableGuid": "A27F567640DAADC96704D5A545E299BB",
+						"VariableGuid": "052F36E0479F59D5B60E108339C0B5CC",
 						"VariableType": "real/double",
 						"VariableContainer": "single",
 						"VariableKind": "Member"
@@ -2072,6 +2156,1353 @@ bp = json.loads(r'''{
 						"Mesh": "D7E91BAD4A05EB2D5BFBD8B924E3CAED",
 						"self": "41D2B616460B945F231DCBA74D49DFC8"
 					}
+				},
+				{
+					"uid": "A2693C4DAC065FA8A8DF0226A962F610",
+					"node_class": "K2Node_EnhancedInputAction",
+					"pos_x": -3200,
+					"pos_y": -1760,
+					"node_guid": "A2693C4DAC065FA8A8DF0226A962F610",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"InputAction": "/Game/Input/IA_Sprint.IA_Sprint"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"Triggered": "8296C751437318C0D8B086804C47A622",
+						"Started": "747780D74F22D76B256CADB0F68D40BF",
+						"Ongoing": "6CE13B7945C92BFBA06EF0958EC22E3F",
+						"Canceled": "3E09588F479FCF7EB8ED0F9F60FA4106",
+						"Completed": "B0F3B45C44F070F429C7FEBE6456A2C2",
+						"ActionValue": "12F4F9374B6AAC378E96AFABE4B285FD",
+						"ElapsedSeconds": "0F768994427CC3DCD80E128C349D7984",
+						"TriggeredSeconds": "4B2F27FB4D5A9F500A6AC192E9A8A6DC",
+						"InputAction": "9475EC71458354D93603FC8CF9C20D7A"
+					}
+				},
+				{
+					"uid": "153CDEF0F9D35D48A2B8846F9DC24560",
+					"node_class": "K2Node_EnhancedInputAction",
+					"pos_x": -3200,
+					"pos_y": -1536,
+					"node_guid": "153CDEF0F9D35D48A2B8846F9DC24560",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"InputAction": "/Game/Input/IA_Walk.IA_Walk"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"Triggered": "2ED2DE864F87E88862A433AED28BDAC4",
+						"Started": "B5E4D8AF4D9CF6408EE2EF9D5921B38D",
+						"Ongoing": "B40E36124F6173E0500769A2462DB47C",
+						"Canceled": "6D9A0CFC465527D49FB12486C926A2DE",
+						"Completed": "DC6D33B445378AF022F684B45EABF544",
+						"ActionValue": "F4327E63411B1C479BE9C5852E897434",
+						"ElapsedSeconds": "521E6D90432A702AF1784C9D235FB32C",
+						"TriggeredSeconds": "FA7A57304DA28C9557E1D182C2B4581D",
+						"InputAction": "751823744686D16BC7FCA6B6A617D542"
+					}
+				},
+				{
+					"uid": "17870B014D165AD5BE0E8346ECFEBADD",
+					"node_class": "K2Node_EnhancedInputAction",
+					"pos_x": -3200,
+					"pos_y": -1312,
+					"node_guid": "17870B014D165AD5BE0E8346ECFEBADD",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"InputAction": "/Game/Input/IA_Dash.IA_Dash"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"Triggered": "78B7C43A46B309AD8316688C62D177F0",
+						"Started": "EF97FD6543C49607FD936FA31C2D7386",
+						"Ongoing": "C65BF24F4822608C14000185D1F4DBA2",
+						"Canceled": "B0C461884947F04712A349BF4A803278",
+						"Completed": "F518D00F4C2278C5309B1A8C491E7482",
+						"ActionValue": "7AA0FC484E31B91DB195B096D091FDE9",
+						"ElapsedSeconds": "466F36EA4CAA38310BAC929D290EF5ED",
+						"TriggeredSeconds": "E19F392F4C7A3C31C44329932AB304DF",
+						"InputAction": "ADFE8653465BC4E799E709A8E8CE0B21"
+					}
+				},
+				{
+					"uid": "F46C4E6768D152AA8CFC3A83E7C6CB95",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 2304,
+					"pos_y": -1536,
+					"node_guid": "F46C4E6768D152AA8CFC3A83E7C6CB95",
+					"member_name": "SprintHeld",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"SprintHeld": "true"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "A7B665B44453D5B1627CCDA7E377AE41",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "788A5DC84FA7C0553E06BEA51CB83827",
+						"then": "91D329C24B9A48717B418C9990CA2161",
+						"SprintHeld": "76FAA6D341A99F2D1165C8A4B73B640F",
+						"Output_Get": "E2D5613645BF79BA17C4D3A4D8488BD5",
+						"self": "A5752B8D4A0C87894A35D2940BAC3243"
+					}
+				},
+				{
+					"uid": "A30A5F0C0EA15F7695D3841D5D557641",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 2304,
+					"pos_y": -1312,
+					"node_guid": "A30A5F0C0EA15F7695D3841D5D557641",
+					"member_name": "SprintHeld",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"SprintHeld": "false"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "A7B665B44453D5B1627CCDA7E377AE41",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "CC2792954C600CE613F71CBF8CFE36CE",
+						"then": "6FC111C64461444B79298F962692DA63",
+						"SprintHeld": "755949764542D81EEA8BEE967C7A7DA5",
+						"Output_Get": "78866A584ACC16F2333628B43EB067FF",
+						"self": "23C8BC684CAA49F2B0A1A4A8EB4D4625"
+					}
+				},
+				{
+					"uid": "B61C94FA1F145727823BB1EE4C8E3548",
+					"node_class": "K2Node_VariableGet",
+					"pos_x": 2304,
+					"pos_y": -1088,
+					"node_guid": "B61C94FA1F145727823BB1EE4C8E3548",
+					"member_name": "SprintHeld",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "A7B665B44453D5B1627CCDA7E377AE41",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"SprintHeld": "99F1F993474CE5DD64104DBE92CD4996",
+						"self": "0119D12443DDCE30F5B6EBA7B3B0D7C0"
+					}
+				},
+				{
+					"uid": "64C3EF877750556E99E5C81D090C2D9B",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 2304,
+					"pos_y": -864,
+					"node_guid": "64C3EF877750556E99E5C81D090C2D9B",
+					"member_name": "WalkHeld",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"WalkHeld": "true"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "07E7797944B6BAB2643FCDBA2FEC98DE",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "1846D3F344491932BDB656B84FAFEC11",
+						"then": "20DFC5514E448F966D29AD8B8B7A9582",
+						"WalkHeld": "4F2471FE481ED11219C26DA2E5C76335",
+						"Output_Get": "2BB9452E4D9594C831F22BBE882008BD",
+						"self": "A7265C2B4ADCC29F897ED6B918F28475"
+					}
+				},
+				{
+					"uid": "B75170E8193856B5929C31E321D048F2",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 2304,
+					"pos_y": -640,
+					"node_guid": "B75170E8193856B5929C31E321D048F2",
+					"member_name": "WalkHeld",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"WalkHeld": "false"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "07E7797944B6BAB2643FCDBA2FEC98DE",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "B20D35F841568E9DFED9C995DCE21F3D",
+						"then": "A705AC37496696816517A78B399AA176",
+						"WalkHeld": "7BDF233740151799349046A6FA9140EC",
+						"Output_Get": "7520B3A649D75BD718508781E2F290D0",
+						"self": "72E46F644AC42A8257744DBB349F4150"
+					}
+				},
+				{
+					"uid": "66F1B55EA6675B5BB95C85BB94039708",
+					"node_class": "K2Node_VariableGet",
+					"pos_x": 2688,
+					"pos_y": -1760,
+					"node_guid": "66F1B55EA6675B5BB95C85BB94039708",
+					"member_name": "WalkHeld",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "07E7797944B6BAB2643FCDBA2FEC98DE",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"WalkHeld": "6A8FF29546AB16527FB4368E481859CA",
+						"self": "4AEEFBBF493DD2A7F4A9F6A7169E3FB6"
+					}
+				},
+				{
+					"uid": "7CEBD4A6F957543FA73464BD301F0C6E",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 2688,
+					"pos_y": -1536,
+					"node_guid": "7CEBD4A6F957543FA73464BD301F0C6E",
+					"member_name": "MoveForwardAxis",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "C9FE145D4765F83FCD5D81AB202F452B",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "220D5DB141109ADBE503769A91BABEE3",
+						"then": "C4E421E44493DE72C1F4C3A30298C297",
+						"MoveForwardAxis": "5AC2EEF648032021DA383FA9C58553EF",
+						"Output_Get": "5A9372484EEE585009C73383765437D7",
+						"self": "48BF999142CA9DB84CF07597D03F2FC0"
+					}
+				},
+				{
+					"uid": "12FE36F59E805F639A26EBF3783ABC4D",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 2688,
+					"pos_y": -1312,
+					"node_guid": "12FE36F59E805F639A26EBF3783ABC4D",
+					"member_name": "MoveForwardAxis",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"MoveForwardAxis": "0"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "C9FE145D4765F83FCD5D81AB202F452B",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "3B63AE92425FA82B1D0C07A86368818E",
+						"then": "EEB4913A4463D98E5FBB48858C2D8108",
+						"MoveForwardAxis": "4CAE67D340BD8F64295AB3AE9B9C296F",
+						"Output_Get": "B4D8FA624D51979E9811F0BA382971E5",
+						"self": "A0EF699F4349F4897CA3E4B02F14297A"
+					}
+				},
+				{
+					"uid": "15110022720A5D32BD0962F00E577A8D",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 2688,
+					"pos_y": -1088,
+					"node_guid": "15110022720A5D32BD0962F00E577A8D",
+					"member_name": "MoveForwardAxis",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "C9FE145D4765F83FCD5D81AB202F452B",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "651709194C2F57531988FCBDAC8D0153",
+						"then": "D37FE81B4D3B269053B44B8FBB7EF21B",
+						"MoveForwardAxis": "C0E5ABCE4C15AF779525FB99AF805032",
+						"Output_Get": "9AC6DEDE4D1C92E1AF1B5EAE05275009",
+						"self": "A2628F224239423802100C87D943AA9F"
+					}
+				},
+				{
+					"uid": "8DF42A90D80E5EA3AD4CD2DF5FA2BAF0",
+					"node_class": "K2Node_VariableGet",
+					"pos_x": 2688,
+					"pos_y": -864,
+					"node_guid": "8DF42A90D80E5EA3AD4CD2DF5FA2BAF0",
+					"member_name": "MoveForwardAxis",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "C9FE145D4765F83FCD5D81AB202F452B",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"MoveForwardAxis": "DA31ABDD4D1538DEFBD68FA898795941",
+						"self": "0FC1BD544DDCF89C255341A11C442C0A"
+					}
+				},
+				{
+					"uid": "BC45414046BC5E548A163D1994A96981",
+					"node_class": "K2Node_PromotableOperator",
+					"pos_x": 2688,
+					"pos_y": -640,
+					"node_guid": "BC45414046BC5E548A163D1994A96981",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Greater_DoubleDouble",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"B": "0.1"
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"A": "2AA2F49C4C676957582535A86A6735FE",
+						"B": "B525D92141A833B2B576B4985C7568E3",
+						"ReturnValue": "180A0A534D3D08A007A8678F451146D3",
+						"ErrorTolerance": "AC432CCD47832A7C6AD7C5B0F3EA650F"
+					}
+				},
+				{
+					"uid": "40024DDD6AFE5405803097E9C27DB033",
+					"node_class": "K2Node_PromotableOperator",
+					"pos_x": 3072,
+					"pos_y": -1760,
+					"node_guid": "40024DDD6AFE5405803097E9C27DB033",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Less_DoubleDouble",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"B": "-0.1"
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"A": "BE898C2B49A9708392234FA58DF3693F",
+						"B": "E75018BB4AD5EA6723899390B7D1D395",
+						"ReturnValue": "8201F0534F2DB27CCC018AB0AFC4BFA3",
+						"ErrorTolerance": "F42AB22944C9C0E2FDB90DB5C998CAE5"
+					}
+				},
+				{
+					"uid": "B554E340145B59DB8FF83CCB0D657401",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 3072,
+					"pos_y": -1536,
+					"node_guid": "B554E340145B59DB8FF83CCB0D657401",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "D6ED5F39466D6CBD62ECF6BEF7B348F5",
+						"Condition": "BFBF7A304230D846349DE9BD5192043C",
+						"True": "157107004548B8E475EC40A9D3E572B5",
+						"False": "157E005642733F46A8857A8269264C7B"
+					}
+				},
+				{
+					"uid": "BFA48CD670535F1F97F492E4ACF2B491",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 3072,
+					"pos_y": -1312,
+					"node_guid": "BFA48CD670535F1F97F492E4ACF2B491",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "B08ADDB844739A71D03A37AC976FF94D",
+						"Condition": "6007FF09480C0167F6F1C0B6154560FF",
+						"True": "64A77EC745E47229554B7AB7AFB5582D",
+						"False": "7A468BB046F2C8C9D315AB86DAF14616"
+					}
+				},
+				{
+					"uid": "3D087DDCD96B52579F74652CB91E36BE",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 3072,
+					"pos_y": -1088,
+					"node_guid": "3D087DDCD96B52579F74652CB91E36BE",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "8AEB674643DA721E4133D59059EB4F8A",
+						"Condition": "5278800844760CEADAA568B0CD35AEF5",
+						"True": "46E6852D4442C773F7FE71888C92BFB4",
+						"False": "47F734CB4BFCA42FF8F546855FCBAC1C"
+					}
+				},
+				{
+					"uid": "A3CA22527BFF5090B33BFF95FA3D642A",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 3072,
+					"pos_y": -864,
+					"node_guid": "A3CA22527BFF5090B33BFF95FA3D642A",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "4EE82B434327E637489262971F94FCFE",
+						"Condition": "471473A54E139731986AF3A2FCE234B7",
+						"True": "6183BDE7472E6AFF1BFC729F311464FD",
+						"False": "989DAD5747F772189CA887BCF640B9B4"
+					}
+				},
+				{
+					"uid": "0403B5F9C7A35E0CAE961B9BB6C2C6FE",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 3072,
+					"pos_y": -640,
+					"node_guid": "0403B5F9C7A35E0CAE961B9BB6C2C6FE",
+					"member_name": "MaxWalkSpeed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"MaxWalkSpeed": "800"
+					},
+					"node_props":
+					{
+						"VariableScope": "External",
+						"VariableOwnerClass": "/Script/Engine.CharacterMovementComponent",
+						"VariableType": "real/float",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "9E5DA8BE4AA7ABEFA9DD16B5372177D9",
+						"then": "2A66ECF14E7878A9A020ED8C5FA21A4D",
+						"MaxWalkSpeed": "1152562149B1A13DE57013BFF303727B",
+						"Output_Get": "3BD3FDF440791C584CE8C2B6E5C96046",
+						"self": "343F17DE424539E697C77C85F187A148"
+					}
+				},
+				{
+					"uid": "780B01C2F93C503787D09B7FAB0B8872",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 3456,
+					"pos_y": -1760,
+					"node_guid": "780B01C2F93C503787D09B7FAB0B8872",
+					"member_name": "MaxWalkSpeed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"MaxWalkSpeed": "250"
+					},
+					"node_props":
+					{
+						"VariableScope": "External",
+						"VariableOwnerClass": "/Script/Engine.CharacterMovementComponent",
+						"VariableType": "real/float",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "A5FC25C24E8FDF45FDE525BEBDC72B02",
+						"then": "6D5B67C842D33102D05EF4854883568E",
+						"MaxWalkSpeed": "CAF186BE465DC35A3CD3FEB66F591D0C",
+						"Output_Get": "93020A574C95425BBC2E14A6D9169DEE",
+						"self": "67E7D3514AEE29CCBA3D648013D27B49"
+					}
+				},
+				{
+					"uid": "73E2A75534115C78917AD36E5AFDCC95",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 3456,
+					"pos_y": -1536,
+					"node_guid": "73E2A75534115C78917AD36E5AFDCC95",
+					"member_name": "MaxWalkSpeed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"MaxWalkSpeed": "500"
+					},
+					"node_props":
+					{
+						"VariableScope": "External",
+						"VariableOwnerClass": "/Script/Engine.CharacterMovementComponent",
+						"VariableType": "real/float",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "8B81B6FD45F0F7B0A328F3870405A179",
+						"then": "A3E2DCC6432FD91C4B66DB93432B5DFC",
+						"MaxWalkSpeed": "3DBCA6AA43FA2071E3116998B3740922",
+						"Output_Get": "AAE8630445B37151E6D56C97C238B9FF",
+						"self": "5CD5FD9C4BBBF8455660D897BD379787"
+					}
+				},
+				{
+					"uid": "BD9C2D7671A056988CD62DCCF53C8EB8",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 3456,
+					"pos_y": -1312,
+					"node_guid": "BD9C2D7671A056988CD62DCCF53C8EB8",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "25F086CD41A301497CAE6CAF3942FF81",
+						"Condition": "8798934046083B6BA46A8CA7599EF3F0",
+						"True": "BC799D5C4F15E563ED06939746DFBF7B",
+						"False": "21C5763647FFE9D611162EA7139F1CED"
+					}
+				},
+				{
+					"uid": "33F9ED31A8A953E9A5F501184E0C5F24",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 3456,
+					"pos_y": -1088,
+					"node_guid": "33F9ED31A8A953E9A5F501184E0C5F24",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "4E68AE36495EC7233337C680ED4A7409",
+						"Condition": "7EACDF03444532C62E2017A8695FD161",
+						"True": "54578B5E49B42D56BD9EE0A2504709D4",
+						"False": "F9B6149F4424FAD689FBFDA90ABF38D8"
+					}
+				},
+				{
+					"uid": "B611ECE393285B58B3D6C2340853AF84",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 3456,
+					"pos_y": -864,
+					"node_guid": "B611ECE393285B58B3D6C2340853AF84",
+					"member_name": "",
+					"function_ref": "GetActorForwardVector",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"self": "681D43D9420666201C3E79B29B06B4CA",
+						"ReturnValue": "B21288854A3B73C1C46CAB939A52D371"
+					}
+				},
+				{
+					"uid": "ABDFE7AC1FA958B4A5F0E337876F1C52",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 3456,
+					"pos_y": -640,
+					"node_guid": "ABDFE7AC1FA958B4A5F0E337876F1C52",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Multiply_VectorFloat",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"self": "/Script/Engine.Default__KismetMathLibrary",
+						"B": "650"
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"self": "3888828E4C3A67C8DCA5CA845725D356",
+						"A": "37F51851486633B3A55E8DBC5E92E143",
+						"B": "CFC9BCC34A4AD8DFDA88C8A71A4DB93F",
+						"ReturnValue": "7FE259434E3BB999DBFBDF81421962C9"
+					}
+				},
+				{
+					"uid": "826DBDFD03FB5DE58DF1E9206492A175",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 3840,
+					"pos_y": -1760,
+					"node_guid": "826DBDFD03FB5DE58DF1E9206492A175",
+					"member_name": "",
+					"function_ref": "K2_GetActorLocation",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"self": "CDFE2F854EF26C0B8FDEFBA6D4111D1D",
+						"ReturnValue": "5D063714462E61B3A46B2CA213B4FCD0"
+					}
+				},
+				{
+					"uid": "51FF778150495874B0D0C8E5839BDB53",
+					"node_class": "K2Node_PromotableOperator",
+					"pos_x": 3840,
+					"pos_y": -1536,
+					"node_guid": "51FF778150495874B0D0C8E5839BDB53",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Add_VectorVector",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"A": "DE8965214A63E9DC131DA79F46CCF2A8",
+						"B": "B38784C94C0DD3F0577C579BEF548F06",
+						"ReturnValue": "F508A5C44B83D5273127F788EC1B73E1"
+					}
+				},
+				{
+					"uid": "EC1E10EE7C675AC7A108999B3F24AD53",
+					"node_class": "K2Node_CallFunction",
+					"pos_x": 3840,
+					"pos_y": -1312,
+					"node_guid": "EC1E10EE7C675AC7A108999B3F24AD53",
+					"member_name": "",
+					"function_ref": "K2_SetActorLocation",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"bSweep": "false",
+						"bTeleport": "true"
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "43F7CC404ED9F3225D96FDADA8D1E690",
+						"then": "87FAB36D47B9CD320C466F87DE65DBFE",
+						"self": "B410202C458D9B64AA48479DF26C290B",
+						"NewLocation": "7C81CD2C43496587F2B4C2975878A7AA",
+						"bSweep": "AA40AAFB468D499198800E8B3BD9A38B",
+						"SweepHitResult": "F50B37064752C204D0ED079B08F7091C",
+						"bTeleport": "90205A114B630FDF926422957FA2EEAA",
+						"ReturnValue": "2B5ECD9A4D3953D8BF4282B98A724AED"
+					}
+				},
+				{
+					"uid": "6AB8970F3C8159859262CC03A0D31425",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 3840,
+					"pos_y": -1088,
+					"node_guid": "6AB8970F3C8159859262CC03A0D31425",
+					"member_name": "DashBlurElapsed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"DashBlurElapsed": "0"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "9C47CB3249462034598518B282805403",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "CDF0B4064490CD93812C2EAA5288827A",
+						"then": "B45E3BDC404205D7ED49AE9071171D83",
+						"DashBlurElapsed": "CD1ED589447082EEB7E4DA889B7F4440",
+						"Output_Get": "B9D0A0024B71C9E4048B37BB69A2709B",
+						"self": "EB7777104FB61DE5EEBBB8870D6FBBA5"
+					}
+				},
+				{
+					"uid": "D5110DAB08B754A0BAD9093364CD2264",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 3840,
+					"pos_y": -864,
+					"node_guid": "D5110DAB08B754A0BAD9093364CD2264",
+					"member_name": "DashBlurActive",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"DashBlurActive": "true"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "10643B50428F45625A55E1BD4DDAFEF5",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "078F779744592682293DB5A01D9801D5",
+						"then": "478B9CD340759044C65D00A315F87EBA",
+						"DashBlurActive": "3247D06B45B872365805EF9EACA161CE",
+						"Output_Get": "583F63A7485EB79511A779B521A46D5D",
+						"self": "0E3683F848EF2842F820EA943F77B2DF"
+					}
+				},
+				{
+					"uid": "00E5D476DC11520D9BE56CE250B33AEF",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 3840,
+					"pos_y": -640,
+					"node_guid": "00E5D476DC11520D9BE56CE250B33AEF",
+					"member_name": "PostProcessBlendWeight",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"PostProcessBlendWeight": "1"
+					},
+					"node_props":
+					{
+						"VariableScope": "External",
+						"VariableOwnerClass": "/Script/Engine.CameraComponent",
+						"VariableType": "real/float",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "A1EE632241755FE82E1D65A15E2E3B8B",
+						"then": "2579151E4C112596064D0A88C533E33C",
+						"PostProcessBlendWeight": "11D8DE1944EDC822A18EFA9B04C8CDB2",
+						"Output_Get": "EA3C0A2F441A0BBB1FEF2CAEAF1C7D63",
+						"self": "90D3B3A14B917C61A9871A9DA292B8B9"
+					}
+				},
+				{
+					"uid": "B875A9E61A3C58BF988FDBAEEF4FDE04",
+					"node_class": "K2Node_VariableGet",
+					"pos_x": 4224,
+					"pos_y": -1760,
+					"node_guid": "B875A9E61A3C58BF988FDBAEEF4FDE04",
+					"member_name": "DashBlurActive",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "10643B50428F45625A55E1BD4DDAFEF5",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"DashBlurActive": "03F4F02542A51B665C9980B999B2EA5D",
+						"self": "6DDDC88E4C620922CBFF3EB4DA2D34CA"
+					}
+				},
+				{
+					"uid": "94CA7209CEAC5EEA9A0EBFD7749575C8",
+					"node_class": "K2Node_VariableGet",
+					"pos_x": 4224,
+					"pos_y": -1536,
+					"node_guid": "94CA7209CEAC5EEA9A0EBFD7749575C8",
+					"member_name": "DashBlurElapsed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "9C47CB3249462034598518B282805403",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"DashBlurElapsed": "7FFF564E4BDA330DC634258E7C8A28EA",
+						"self": "5C13A62841A730B7620C738835E156BA"
+					}
+				},
+				{
+					"uid": "51B6949B2A5454269E2F5B52DA56528B",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 4224,
+					"pos_y": -1312,
+					"node_guid": "51B6949B2A5454269E2F5B52DA56528B",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "49597FC24233B625B0EA309A57D87ECA",
+						"Condition": "417B1B89466944E9D82EA1B71F2397FC",
+						"True": "FA079BE94E2A13EE811A8D98CCDDB9F3",
+						"False": "6C0A7DD84F88AC7C57E0189C4EE54DA3"
+					}
+				},
+				{
+					"uid": "DBEAB760BD18508EAE7F764CEF74D229",
+					"node_class": "K2Node_PromotableOperator",
+					"pos_x": 4224,
+					"pos_y": -1088,
+					"node_guid": "DBEAB760BD18508EAE7F764CEF74D229",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Add_DoubleDouble",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"A": "CE3FBF79437CF71FC4EC37A4A5C39C5E",
+						"B": "F82894D047B6A54128352A9924E5BC47",
+						"ReturnValue": "101D2233403B1CCBC09A7FAAB39E1AE7"
+					}
+				},
+				{
+					"uid": "565B8ABCDE555B0EAC3BAEF54BC7BFC6",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 4224,
+					"pos_y": -864,
+					"node_guid": "565B8ABCDE555B0EAC3BAEF54BC7BFC6",
+					"member_name": "DashBlurElapsed",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "9C47CB3249462034598518B282805403",
+						"VariableType": "real/double",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "F301670B47D39A64CBBA5D97E7863212",
+						"then": "BEF94CE04EDBA9D19BF46DA6BEB86DA0",
+						"DashBlurElapsed": "6AD68E244671D2DA097FAAB727AC2E8F",
+						"Output_Get": "D78E87A446DA13B1AA1294A58D30B732",
+						"self": "905EA95447E670CDABAC0185535CC661"
+					}
+				},
+				{
+					"uid": "A5FB8AFAA27A5F519560D24D7C502C0C",
+					"node_class": "K2Node_IfThenElse",
+					"pos_x": 4224,
+					"pos_y": -640,
+					"node_guid": "A5FB8AFAA27A5F519560D24D7C502C0C",
+					"member_name": "",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+					},
+					"pin_aliases":
+					{
+						"True": "then",
+						"False": "else"
+					},
+					"pin_ids":
+					{
+						"execute": "065A879349F2D37C51048B8861C40B1F",
+						"Condition": "9A04E81C45903CE4ACBD79AA27615573",
+						"True": "36AE0CC24FFB6D6D092FF3850E4455AD",
+						"False": "23F295454B3A59DEE55C35BE298440E6"
+					}
+				},
+				{
+					"uid": "72D9439F03C6577BA655391CF792D963",
+					"node_class": "K2Node_PromotableOperator",
+					"pos_x": 4608,
+					"pos_y": -1760,
+					"node_guid": "72D9439F03C6577BA655391CF792D963",
+					"member_name": "",
+					"function_ref": "/Script/Engine.KismetMathLibrary::Greater_DoubleDouble",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"B": "0.25"
+					},
+					"node_props":
+					{
+						"FunctionOwnerClass": "/Script/Engine.KismetMathLibrary"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"A": "78A578E94267D04E7D1FB0AC294A1E43",
+						"B": "7A9A05B84148C17D74ACB78016927D4B",
+						"ReturnValue": "561FDC394B35797C5E78419854691706",
+						"ErrorTolerance": "17E22B014BD608B96FC7439B695DD0BC"
+					}
+				},
+				{
+					"uid": "0EE3F547A591584DA29E1FB649096C56",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 4608,
+					"pos_y": -1536,
+					"node_guid": "0EE3F547A591584DA29E1FB649096C56",
+					"member_name": "PostProcessBlendWeight",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"PostProcessBlendWeight": "0"
+					},
+					"node_props":
+					{
+						"VariableScope": "External",
+						"VariableOwnerClass": "/Script/Engine.CameraComponent",
+						"VariableType": "real/float",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "BD440DCF46868B93ED702C93ABB18BC3",
+						"then": "C0E34D6640BF82540F4D16B0C1D725A5",
+						"PostProcessBlendWeight": "FCB6297D4AAF097D1EDD2DAB45603790",
+						"Output_Get": "3A74DD4F4D2CCFDC458BB0B5B7353087",
+						"self": "47397BA04C24EFCDA92E679DBCB3AC6D"
+					}
+				},
+				{
+					"uid": "B5B8CFA425795AA68B727754A3D7AEA2",
+					"node_class": "K2Node_VariableSet",
+					"pos_x": 4608,
+					"pos_y": -1312,
+					"node_guid": "B5B8CFA425795AA68B727754A3D7AEA2",
+					"member_name": "DashBlurActive",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+						"DashBlurActive": "false"
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableGuid": "10643B50428F45625A55E1BD4DDAFEF5",
+						"VariableType": "bool",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"execute": "604F1D0A447FE143DAAA63931A7FC6E8",
+						"then": "4AE2B72B47F3F656B607EFB76E1ABC53",
+						"DashBlurActive": "8FF60A164242F30AFEFE97A663FD59A5",
+						"Output_Get": "EA4E2CE24DF2E52BAE8DD4B96C09CEBA",
+						"self": "553A73B046A3EDB25B98A795CADE4738"
+					}
+				},
+				{
+					"uid": "8B07EE66AB8D5EC080D52443D22A59F0",
+					"node_class": "K2Node_VariableGet",
+					"pos_x": 4608,
+					"pos_y": -1088,
+					"node_guid": "8B07EE66AB8D5EC080D52443D22A59F0",
+					"member_name": "FollowCamera",
+					"function_ref": "",
+					"target_type": "",
+					"tunnel_type": "",
+					"custom_params": [],
+					"defaults":
+					{
+					},
+					"node_props":
+					{
+						"VariableScope": "Self",
+						"VariableType": "object/CameraComponent",
+						"VariableContainer": "single",
+						"VariableKind": "Member"
+					},
+					"pin_aliases":
+					{
+					},
+					"pin_ids":
+					{
+						"FollowCamera": "CFAF42AE42088EEE5B8557A467D4E1C1",
+						"self": "EF726BAD490BBCCDEA78E0B8513BD1BA"
+					}
 				}
 			],
 			"connections": [
@@ -2096,7 +3527,13 @@ bp = json.loads(r'''{
 				{
 					"src_node": "3B6B61E04D04694B3B5FE1981B8BE352",
 					"src_pin": "Triggered",
-					"dst_node": "AE11053826A95DD8A6B17514E1153B55",
+					"dst_node": "7CEBD4A6F957543FA73464BD301F0C6E",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "3B6B61E04D04694B3B5FE1981B8BE352",
+					"src_pin": "Completed",
+					"dst_node": "12FE36F59E805F639A26EBF3783ABC4D",
 					"dst_pin": "execute"
 				},
 				{
@@ -2110,6 +3547,12 @@ bp = json.loads(r'''{
 					"src_pin": "ActionValue_Y",
 					"dst_node": "8E77327F4858D781E3BB62A0757A0809",
 					"dst_pin": "Y Axis"
+				},
+				{
+					"src_node": "3B6B61E04D04694B3B5FE1981B8BE352",
+					"src_pin": "ActionValue_Y",
+					"dst_node": "7CEBD4A6F957543FA73464BD301F0C6E",
+					"dst_pin": "MoveForwardAxis"
 				},
 				{
 					"src_node": "5B08D4F74BE3E3E9C6966FB1DB8433E2",
@@ -2133,6 +3576,18 @@ bp = json.loads(r'''{
 					"src_node": "42FEBC3B4636E0ED4E1943BEA99FA891",
 					"src_pin": "then",
 					"dst_node": "EAF91DD6199E57AEAC89F2765F8C5E65",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "20255EC0EE035BA6B0F88062942C058D",
+					"src_pin": "else",
+					"dst_node": "7E4D19654508BF77F6503BBF9668421B",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "EAF91DD6199E57AEAC89F2765F8C5E65",
+					"src_pin": "else",
+					"dst_node": "7E4D19654508BF77F6503BBF9668421B",
 					"dst_pin": "execute"
 				},
 				{
@@ -2210,7 +3665,7 @@ bp = json.loads(r'''{
 				{
 					"src_node": "40FFDD1C458680F3C5BF3EA3591E2F95",
 					"src_pin": "then",
-					"dst_node": "48C43DF4791151079508A30A1638A486",
+					"dst_node": "15110022720A5D32BD0962F00E577A8D",
 					"dst_pin": "execute"
 				},
 				{
@@ -2226,9 +3681,15 @@ bp = json.loads(r'''{
 					"dst_pin": "Y Axis"
 				},
 				{
+					"src_node": "40FFDD1C458680F3C5BF3EA3591E2F95",
+					"src_pin": "Axis_Y",
+					"dst_node": "15110022720A5D32BD0962F00E577A8D",
+					"dst_pin": "MoveForwardAxis"
+				},
+				{
 					"src_node": "B93D7A5AD1D656B9B739BDBB2733C628",
 					"src_pin": "then",
-					"dst_node": "645A75ADA6405B5599EADAC8E9BFB5D0",
+					"dst_node": "48C85CACEAE95193B4F723A8B0BD9328",
 					"dst_pin": "execute"
 				},
 				{
@@ -2242,6 +3703,54 @@ bp = json.loads(r'''{
 					"src_pin": "DeltaSeconds",
 					"dst_node": "7AE36E837BD7557D9877A2A46630ADBC",
 					"dst_pin": "A"
+				},
+				{
+					"src_node": "B93D7A5AD1D656B9B739BDBB2733C628",
+					"src_pin": "DeltaSeconds",
+					"dst_node": "DBEAB760BD18508EAE7F764CEF74D229",
+					"dst_pin": "B"
+				},
+				{
+					"src_node": "48C85CACEAE95193B4F723A8B0BD9328",
+					"src_pin": "then_0",
+					"dst_node": "B554E340145B59DB8FF83CCB0D657401",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "48C85CACEAE95193B4F723A8B0BD9328",
+					"src_pin": "then_1",
+					"dst_node": "51B6949B2A5454269E2F5B52DA56528B",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "AE11053826A95DD8A6B17514E1153B55",
+					"src_pin": "else",
+					"dst_node": "8E77327F4858D781E3BB62A0757A0809",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "48C43DF4791151079508A30A1638A486",
+					"src_pin": "else",
+					"dst_node": "1589FD8F4AFF67A3FC8155A18EDAE329",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "1B3096817B3559E3957CD0EE703E21ED",
+					"src_pin": "else",
+					"dst_node": "53628BE94A88FB35700F8B92EE822156",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "970292D4BCFB500EAB41ED6854CB01EA",
+					"src_pin": "else",
+					"dst_node": "C491FBE241B25C2F41B8C6A2DD7E715A",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "EE232D0230B35588B9DE198B93EA1AAE",
+					"src_pin": "else",
+					"dst_node": "997BB34B47B05D63DD84FEBE9AC56559",
+					"dst_pin": "execute"
 				},
 				{
 					"src_node": "838311B9B47A5CCEA58B1B2149E88AB9",
@@ -2274,6 +3783,12 @@ bp = json.loads(r'''{
 					"dst_pin": "execute"
 				},
 				{
+					"src_node": "601CBD98042C5E8D89BF1570D4A39431",
+					"src_pin": "then",
+					"dst_node": "803FF14B38AD523D9FF66E42659EBF71",
+					"dst_pin": "execute"
+				},
+				{
 					"src_node": "803FF14B38AD523D9FF66E42659EBF71",
 					"src_pin": "then",
 					"dst_node": "E4479D62A7BF5F8AB1AEC54DD88FA2C5",
@@ -2286,45 +3801,9 @@ bp = json.loads(r'''{
 					"dst_pin": "execute"
 				},
 				{
-					"src_node": "20255EC0EE035BA6B0F88062942C058D",
-					"src_pin": "else",
-					"dst_node": "7E4D19654508BF77F6503BBF9668421B",
-					"dst_pin": "execute"
-				},
-				{
-					"src_node": "EAF91DD6199E57AEAC89F2765F8C5E65",
-					"src_pin": "else",
-					"dst_node": "7E4D19654508BF77F6503BBF9668421B",
-					"dst_pin": "execute"
-				},
-				{
-					"src_node": "AE11053826A95DD8A6B17514E1153B55",
-					"src_pin": "else",
-					"dst_node": "8E77327F4858D781E3BB62A0757A0809",
-					"dst_pin": "execute"
-				},
-				{
-					"src_node": "48C43DF4791151079508A30A1638A486",
-					"src_pin": "else",
-					"dst_node": "1589FD8F4AFF67A3FC8155A18EDAE329",
-					"dst_pin": "execute"
-				},
-				{
-					"src_node": "1B3096817B3559E3957CD0EE703E21ED",
-					"src_pin": "else",
-					"dst_node": "53628BE94A88FB35700F8B92EE822156",
-					"dst_pin": "execute"
-				},
-				{
-					"src_node": "970292D4BCFB500EAB41ED6854CB01EA",
-					"src_pin": "else",
-					"dst_node": "C491FBE241B25C2F41B8C6A2DD7E715A",
-					"dst_pin": "execute"
-				},
-				{
-					"src_node": "EE232D0230B35588B9DE198B93EA1AAE",
-					"src_pin": "else",
-					"dst_node": "997BB34B47B05D63DD84FEBE9AC56559",
+					"src_node": "466D6C780CA155E9AD98B6B848800FE6",
+					"src_pin": "then",
+					"dst_node": "AD92A2988AE1586B82AD38BAA12F4E51",
 					"dst_pin": "execute"
 				},
 				{
@@ -2388,15 +3867,9 @@ bp = json.loads(r'''{
 					"dst_pin": "NewRotation_Yaw"
 				},
 				{
-					"src_node": "466D6C780CA155E9AD98B6B848800FE6",
+					"src_node": "26382E4E80085BEEA9297E7D2483F6CB",
 					"src_pin": "then",
-					"dst_node": "AD92A2988AE1586B82AD38BAA12F4E51",
-					"dst_pin": "execute"
-				},
-				{
-					"src_node": "56B1A0064562586F928B6E39E4664838",
-					"src_pin": "then",
-					"dst_node": "26382E4E80085BEEA9297E7D2483F6CB",
+					"dst_node": "8984B17955445903835FDBA989A9D47D",
 					"dst_pin": "execute"
 				},
 				{
@@ -2454,18 +3927,6 @@ bp = json.loads(r'''{
 					"dst_pin": "Condition"
 				},
 				{
-					"src_node": "26382E4E80085BEEA9297E7D2483F6CB",
-					"src_pin": "then",
-					"dst_node": "8984B17955445903835FDBA989A9D47D",
-					"dst_pin": "execute"
-				},
-				{
-					"src_node": "601CBD98042C5E8D89BF1570D4A39431",
-					"src_pin": "then",
-					"dst_node": "803FF14B38AD523D9FF66E42659EBF71",
-					"dst_pin": "execute"
-				},
-				{
 					"src_node": "4CD4A33E28565F2AB9753CD02AC969B6",
 					"src_pin": "FaceCameraPulseElapsed",
 					"dst_node": "838311B9B47A5CCEA58B1B2149E88AB9",
@@ -2484,9 +3945,291 @@ bp = json.loads(r'''{
 					"dst_pin": "self"
 				},
 				{
+					"src_node": "396444A64783755269B59884DB4DA08C",
+					"src_pin": "CharacterMovement",
+					"dst_node": "0403B5F9C7A35E0CAE961B9BB6C2C6FE",
+					"dst_pin": "self"
+				},
+				{
+					"src_node": "396444A64783755269B59884DB4DA08C",
+					"src_pin": "CharacterMovement",
+					"dst_node": "780B01C2F93C503787D09B7FAB0B8872",
+					"dst_pin": "self"
+				},
+				{
+					"src_node": "396444A64783755269B59884DB4DA08C",
+					"src_pin": "CharacterMovement",
+					"dst_node": "73E2A75534115C78917AD36E5AFDCC95",
+					"dst_pin": "self"
+				},
+				{
 					"src_node": "318D920D4673092AB63D9A94F4043E75",
 					"src_pin": "Mesh",
 					"dst_node": "F2B9782448388BC90D46B5BAF7AC7329",
+					"dst_pin": "self"
+				},
+				{
+					"src_node": "A2693C4DAC065FA8A8DF0226A962F610",
+					"src_pin": "Triggered",
+					"dst_node": "F46C4E6768D152AA8CFC3A83E7C6CB95",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "A2693C4DAC065FA8A8DF0226A962F610",
+					"src_pin": "Completed",
+					"dst_node": "A30A5F0C0EA15F7695D3841D5D557641",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "153CDEF0F9D35D48A2B8846F9DC24560",
+					"src_pin": "Triggered",
+					"dst_node": "64C3EF877750556E99E5C81D090C2D9B",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "153CDEF0F9D35D48A2B8846F9DC24560",
+					"src_pin": "Completed",
+					"dst_node": "B75170E8193856B5929C31E321D048F2",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "17870B014D165AD5BE0E8346ECFEBADD",
+					"src_pin": "Triggered",
+					"dst_node": "33F9ED31A8A953E9A5F501184E0C5F24",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "B61C94FA1F145727823BB1EE4C8E3548",
+					"src_pin": "SprintHeld",
+					"dst_node": "B554E340145B59DB8FF83CCB0D657401",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "66F1B55EA6675B5BB95C85BB94039708",
+					"src_pin": "WalkHeld",
+					"dst_node": "3D087DDCD96B52579F74652CB91E36BE",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "7CEBD4A6F957543FA73464BD301F0C6E",
+					"src_pin": "then",
+					"dst_node": "AE11053826A95DD8A6B17514E1153B55",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "15110022720A5D32BD0962F00E577A8D",
+					"src_pin": "then",
+					"dst_node": "48C43DF4791151079508A30A1638A486",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "8DF42A90D80E5EA3AD4CD2DF5FA2BAF0",
+					"src_pin": "MoveForwardAxis",
+					"dst_node": "BC45414046BC5E548A163D1994A96981",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "8DF42A90D80E5EA3AD4CD2DF5FA2BAF0",
+					"src_pin": "MoveForwardAxis",
+					"dst_node": "40024DDD6AFE5405803097E9C27DB033",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "BC45414046BC5E548A163D1994A96981",
+					"src_pin": "ReturnValue",
+					"dst_node": "BFA48CD670535F1F97F492E4ACF2B491",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "BC45414046BC5E548A163D1994A96981",
+					"src_pin": "ReturnValue",
+					"dst_node": "A3CA22527BFF5090B33BFF95FA3D642A",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "BC45414046BC5E548A163D1994A96981",
+					"src_pin": "ReturnValue",
+					"dst_node": "33F9ED31A8A953E9A5F501184E0C5F24",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "40024DDD6AFE5405803097E9C27DB033",
+					"src_pin": "ReturnValue",
+					"dst_node": "BD9C2D7671A056988CD62DCCF53C8EB8",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "B554E340145B59DB8FF83CCB0D657401",
+					"src_pin": "then",
+					"dst_node": "BFA48CD670535F1F97F492E4ACF2B491",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "B554E340145B59DB8FF83CCB0D657401",
+					"src_pin": "else",
+					"dst_node": "3D087DDCD96B52579F74652CB91E36BE",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "BFA48CD670535F1F97F492E4ACF2B491",
+					"src_pin": "then",
+					"dst_node": "0403B5F9C7A35E0CAE961B9BB6C2C6FE",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "BFA48CD670535F1F97F492E4ACF2B491",
+					"src_pin": "else",
+					"dst_node": "3D087DDCD96B52579F74652CB91E36BE",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "3D087DDCD96B52579F74652CB91E36BE",
+					"src_pin": "then",
+					"dst_node": "A3CA22527BFF5090B33BFF95FA3D642A",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "3D087DDCD96B52579F74652CB91E36BE",
+					"src_pin": "else",
+					"dst_node": "73E2A75534115C78917AD36E5AFDCC95",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "A3CA22527BFF5090B33BFF95FA3D642A",
+					"src_pin": "then",
+					"dst_node": "780B01C2F93C503787D09B7FAB0B8872",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "A3CA22527BFF5090B33BFF95FA3D642A",
+					"src_pin": "else",
+					"dst_node": "BD9C2D7671A056988CD62DCCF53C8EB8",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "BD9C2D7671A056988CD62DCCF53C8EB8",
+					"src_pin": "then",
+					"dst_node": "780B01C2F93C503787D09B7FAB0B8872",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "BD9C2D7671A056988CD62DCCF53C8EB8",
+					"src_pin": "else",
+					"dst_node": "73E2A75534115C78917AD36E5AFDCC95",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "33F9ED31A8A953E9A5F501184E0C5F24",
+					"src_pin": "then",
+					"dst_node": "EC1E10EE7C675AC7A108999B3F24AD53",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "B611ECE393285B58B3D6C2340853AF84",
+					"src_pin": "ReturnValue",
+					"dst_node": "ABDFE7AC1FA958B4A5F0E337876F1C52",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "ABDFE7AC1FA958B4A5F0E337876F1C52",
+					"src_pin": "ReturnValue",
+					"dst_node": "51FF778150495874B0D0C8E5839BDB53",
+					"dst_pin": "B"
+				},
+				{
+					"src_node": "826DBDFD03FB5DE58DF1E9206492A175",
+					"src_pin": "ReturnValue",
+					"dst_node": "51FF778150495874B0D0C8E5839BDB53",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "51FF778150495874B0D0C8E5839BDB53",
+					"src_pin": "ReturnValue",
+					"dst_node": "EC1E10EE7C675AC7A108999B3F24AD53",
+					"dst_pin": "NewLocation"
+				},
+				{
+					"src_node": "EC1E10EE7C675AC7A108999B3F24AD53",
+					"src_pin": "then",
+					"dst_node": "6AB8970F3C8159859262CC03A0D31425",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "6AB8970F3C8159859262CC03A0D31425",
+					"src_pin": "then",
+					"dst_node": "D5110DAB08B754A0BAD9093364CD2264",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "D5110DAB08B754A0BAD9093364CD2264",
+					"src_pin": "then",
+					"dst_node": "00E5D476DC11520D9BE56CE250B33AEF",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "B875A9E61A3C58BF988FDBAEEF4FDE04",
+					"src_pin": "DashBlurActive",
+					"dst_node": "51B6949B2A5454269E2F5B52DA56528B",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "94CA7209CEAC5EEA9A0EBFD7749575C8",
+					"src_pin": "DashBlurElapsed",
+					"dst_node": "DBEAB760BD18508EAE7F764CEF74D229",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "51B6949B2A5454269E2F5B52DA56528B",
+					"src_pin": "then",
+					"dst_node": "565B8ABCDE555B0EAC3BAEF54BC7BFC6",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "DBEAB760BD18508EAE7F764CEF74D229",
+					"src_pin": "ReturnValue",
+					"dst_node": "565B8ABCDE555B0EAC3BAEF54BC7BFC6",
+					"dst_pin": "DashBlurElapsed"
+				},
+				{
+					"src_node": "DBEAB760BD18508EAE7F764CEF74D229",
+					"src_pin": "ReturnValue",
+					"dst_node": "72D9439F03C6577BA655391CF792D963",
+					"dst_pin": "A"
+				},
+				{
+					"src_node": "565B8ABCDE555B0EAC3BAEF54BC7BFC6",
+					"src_pin": "then",
+					"dst_node": "A5FB8AFAA27A5F519560D24D7C502C0C",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "A5FB8AFAA27A5F519560D24D7C502C0C",
+					"src_pin": "then",
+					"dst_node": "0EE3F547A591584DA29E1FB649096C56",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "72D9439F03C6577BA655391CF792D963",
+					"src_pin": "ReturnValue",
+					"dst_node": "A5FB8AFAA27A5F519560D24D7C502C0C",
+					"dst_pin": "Condition"
+				},
+				{
+					"src_node": "0EE3F547A591584DA29E1FB649096C56",
+					"src_pin": "then",
+					"dst_node": "B5B8CFA425795AA68B727754A3D7AEA2",
+					"dst_pin": "execute"
+				},
+				{
+					"src_node": "8B07EE66AB8D5EC080D52443D22A59F0",
+					"src_pin": "FollowCamera",
+					"dst_node": "00E5D476DC11520D9BE56CE250B33AEF",
+					"dst_pin": "self"
+				},
+				{
+					"src_node": "8B07EE66AB8D5EC080D52443D22A59F0",
+					"src_pin": "FollowCamera",
+					"dst_node": "0EE3F547A591584DA29E1FB649096C56",
 					"dst_pin": "self"
 				}
 			]

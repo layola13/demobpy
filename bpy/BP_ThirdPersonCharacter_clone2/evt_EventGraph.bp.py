@@ -3,6 +3,7 @@ import importlib.util
 import os
 from ue_bp_dsl import *
 
+
 def _load_meta():
     meta_path = os.path.join(os.path.dirname(__file__), "evt_EventGraph_meta.py")
     spec = importlib.util.spec_from_file_location("_exportbpy_meta_evt_EventGraph_meta", meta_path)
@@ -12,17 +13,54 @@ def _load_meta():
     spec.loader.exec_module(module)
     return getattr(module, "META", {})
 
+
 META = _load_meta()
+
+
+def _set_input_action(node, action_path):
+    node.set_extra_prop("InputAction", action_path)
+    return node
+
+
+def _configure_external_member(node, owner_class, type_name):
+    node.set_extra_prop("VariableContainer", "single")
+    node.set_extra_prop("VariableKind", "Member")
+    node.set_extra_prop("VariableScope", "External")
+    node.set_extra_prop("VariableOwnerClass", owner_class)
+    node.set_extra_prop("VariableType", type_name)
+    return node
+
+
+def _make_print(g, message, pos, color="(R=1.000000,G=1.000000,B=0.000000,A=1.000000)", duration=1.5):
+    node = g.call("KismetSystemLibrary::PrintString", pos=pos)
+    node.pin("self", "/Script/Engine.Default__KismetSystemLibrary")
+    node.pin("InString", message)
+    node.pin("bPrintToScreen", True)
+    node.pin("bPrintToLog", True)
+    node.pin("TextColor", color)
+    node.pin("Duration", duration)
+    node.pin("Key", "None")
+    return node
+
 
 def register(bp):
     with bp.event_graph("EventGraph") as g:
 
         # Nodes
-        EnhancedInputAction = g.node(type="EnhancedInputAction")
+        EnhancedInputAction = _set_input_action(
+            g.node(type="EnhancedInputAction", pos=(-2800, -480)),
+            "/Game/Input/Actions/IA_Jump.IA_Jump",
+        )
         Touch_Jump_End = g.event("Touch Jump End")
         StopJumping = g.call("StopJumping")
-        EnhancedInputAction_1 = g.node(type="EnhancedInputAction")
-        EnhancedInputAction_2 = g.node(type="EnhancedInputAction")
+        EnhancedInputAction_1 = _set_input_action(
+            g.node(type="EnhancedInputAction", pos=(-1920, -1376)),
+            "/Game/Input/Actions/IA_Move.IA_Move",
+        )
+        EnhancedInputAction_2 = _set_input_action(
+            g.node(type="EnhancedInputAction", pos=(-2832, -1360)),
+            "/Game/Input/Actions/IA_Look.IA_Look",
+        )
         Touch_Jump_Start = g.event("Touch Jump Start")
         Branch_0 = g.branch()
         Branch_1 = g.branch()
@@ -38,11 +76,22 @@ def register(bp):
         PlaySlotAnimationAsDynamicMontage.pin("BlendOutTriggerTime", -1)
         PlaySlotAnimationAsDynamicMontage.pin("InTimeToStartMontageAt", 0)
         Jump = g.call("Jump")
+        Sequence_JumpStarted = g.sequence()
+        PrintString_JumpStarted = _make_print(g, "INPUT Jump Started", (-2464, -688), color="(R=0.400000,G=1.000000,B=0.400000,A=1.000000)")
+        Sequence_JumpCompleted = g.sequence()
+        PrintString_JumpCompleted = _make_print(g, "INPUT Jump Completed", (-2464, -288), color="(R=0.400000,G=1.000000,B=0.400000,A=1.000000)")
         Secondary_Thumbstick = g.event("Secondary Thumbstick")
-        EnhancedInputAction_3 = g.node(type="EnhancedInputAction")
-        EnhancedInputAction_4 = g.node(type="EnhancedInputAction")
+        EnhancedInputAction_3 = _set_input_action(
+            g.node(type="EnhancedInputAction", pos=(-2832, -864)),
+            "/Game/Input/Actions/IA_MouseLook.IA_MouseLook",
+        )
+        EnhancedInputAction_4 = _set_input_action(
+            g.node(type="EnhancedInputAction", pos=(384, -1392)),
+            "/Game/Input/IA_FaceCamera.IA_FaceCamera",
+        )
         Primary_Thumbstick = g.event("Primary Thumbstick")
         ReceiveTick = g.event("ReceiveTick")
+        Sequence_0 = g.sequence()
         Branch_4 = g.branch()
         Move = g.call("Move")
         Branch_5 = g.branch()
@@ -61,14 +110,7 @@ def register(bp):
         Branch_9 = g.branch()
         Set_FaceCameraPulseElapsed = g.set_var("FaceCameraPulseElapsed")
         Branch_10 = g.branch()
-        PrintString = g.call("KismetSystemLibrary::PrintString")
-        PrintString.pin("self", "/Script/Engine.Default__KismetSystemLibrary")
-        PrintString.pin("InString", "V PRESSED: IA_FaceCamera")
-        PrintString.pin("bPrintToScreen", True)
-        PrintString.pin("bPrintToLog", True)
-        PrintString.pin("TextColor", "(R=1.000000,G=0.900000,B=0.100000,A=1.000000)")
-        PrintString.pin("Duration", 5)
-        PrintString.pin("Key", "None")
+        PrintString = _make_print(g, "INPUT V Started: IA_FaceCamera", (672, -1504), color="(R=1.000000,G=0.900000,B=0.100000,A=1.000000)", duration=5)
         Branch_11 = g.branch()
         StopMovementImmediately = g.call("MovementComponent::StopMovementImmediately")
         IsFalling = g.call("NavMovementComponent::IsFalling")
@@ -92,9 +134,108 @@ def register(bp):
         CharacterMovement = g.get_var("CharacterMovement")
         Mesh = g.get_var("Mesh")
 
+        EnhancedInputAction_5 = _set_input_action(
+            g.node(type="EnhancedInputAction", pos=(-3200, -1760)),
+            "/Game/Input/IA_Sprint.IA_Sprint",
+        )
+        EnhancedInputAction_6 = _set_input_action(
+            g.node(type="EnhancedInputAction", pos=(-3200, -1536)),
+            "/Game/Input/IA_Walk.IA_Walk",
+        )
+        EnhancedInputAction_7 = _set_input_action(
+            g.node(type="EnhancedInputAction", pos=(-3200, -1312)),
+            "/Game/Input/IA_Dash.IA_Dash",
+        )
+        Sequence_SprintTriggered = g.sequence()
+        PrintString_SprintTriggered = _make_print(g, "INPUT Sprint Triggered", (-2768, -1888), color="(R=1.000000,G=0.500000,B=0.200000,A=1.000000)")
+        Sequence_SprintCompleted = g.sequence()
+        PrintString_SprintCompleted = _make_print(g, "INPUT Sprint Completed", (-2768, -1664), color="(R=1.000000,G=0.500000,B=0.200000,A=1.000000)")
+        Sequence_WalkTriggered = g.sequence()
+        PrintString_WalkTriggered = _make_print(g, "INPUT Walk Triggered", (-2768, -1440), color="(R=0.600000,G=1.000000,B=0.400000,A=1.000000)")
+        Sequence_WalkCompleted = g.sequence()
+        PrintString_WalkCompleted = _make_print(g, "INPUT Walk Completed", (-2768, -1216), color="(R=0.600000,G=1.000000,B=0.400000,A=1.000000)")
+        Sequence_DashTriggered = g.sequence()
+        PrintString_DashTriggered = _make_print(g, "INPUT Dash Triggered", (-2768, -992), color="(R=1.000000,G=0.250000,B=0.250000,A=1.000000)")
+
+        Set_SprintHeld = g.set_var("SprintHeld")
+        Set_SprintHeld.pin("SprintHeld", True)
+        Set_SprintHeld_1 = g.set_var("SprintHeld")
+        Set_SprintHeld_1.pin("SprintHeld", False)
+        SprintHeld = g.get_var("SprintHeld")
+
+        Set_WalkHeld = g.set_var("WalkHeld")
+        Set_WalkHeld.pin("WalkHeld", True)
+        Set_WalkHeld_1 = g.set_var("WalkHeld")
+        Set_WalkHeld_1.pin("WalkHeld", False)
+        WalkHeld = g.get_var("WalkHeld")
+
+        Set_MoveForwardAxis = g.set_var("MoveForwardAxis")
+        Set_MoveForwardAxis_1 = g.set_var("MoveForwardAxis")
+        Set_MoveForwardAxis_1.pin("MoveForwardAxis", 0.0)
+        Set_MoveForwardAxis_2 = g.set_var("MoveForwardAxis")
+        MoveForwardAxis = g.get_var("MoveForwardAxis")
+        Sequence_MoveTriggered = g.sequence()
+        PrintString_MoveTriggered = _make_print(g, "INPUT Move Triggered", (-1456, -1600), color="(R=0.350000,G=0.850000,B=1.000000,A=1.000000)", duration=0.25)
+        Sequence_MoveCompleted = g.sequence()
+        PrintString_MoveCompleted = _make_print(g, "INPUT Move Completed", (-1456, -1232), color="(R=0.350000,G=0.850000,B=1.000000,A=1.000000)", duration=0.75)
+        Sequence_LookTriggered = g.sequence()
+        PrintString_LookTriggered = _make_print(g, "INPUT Look Triggered", (-2368, -1520), color="(R=1.000000,G=0.650000,B=0.250000,A=1.000000)", duration=0.25)
+        Sequence_MouseLookTriggered = g.sequence()
+        PrintString_MouseLookTriggered = _make_print(g, "INPUT MouseLook Triggered", (-2368, -1008), color="(R=1.000000,G=0.650000,B=0.250000,A=1.000000)", duration=0.25)
+
+        Greater_DoubleDouble_1 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Greater_DoubleDouble_1.pin("B", 0.1)
+        Less_DoubleDouble_1 = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Less_DoubleDouble_1.pin("B", -0.1)
+
+        Branch_12 = g.branch()
+        Branch_13 = g.branch()
+        Branch_14 = g.branch()
+        Branch_15 = g.branch()
+
+        Set_MaxWalkSpeed = _configure_external_member(g.set_var("MaxWalkSpeed"), "/Script/Engine.CharacterMovementComponent", "real/float")
+        Set_MaxWalkSpeed.pin("MaxWalkSpeed", 800.0)
+        Set_MaxWalkSpeed_1 = _configure_external_member(g.set_var("MaxWalkSpeed"), "/Script/Engine.CharacterMovementComponent", "real/float")
+        Set_MaxWalkSpeed_1.pin("MaxWalkSpeed", 250.0)
+        Set_MaxWalkSpeed_2 = _configure_external_member(g.set_var("MaxWalkSpeed"), "/Script/Engine.CharacterMovementComponent", "real/float")
+        Set_MaxWalkSpeed_2.pin("MaxWalkSpeed", 500.0)
+
+        Branch_16 = g.branch()
+        Branch_17 = g.branch()
+        GetActorForwardVector = g.call("Actor::GetActorForwardVector")
+        Multiply_VectorFloat = g.call("KismetMathLibrary::Multiply_VectorFloat")
+        Multiply_VectorFloat.pin("B", 650.0)
+        K2_GetActorLocation = g.call("Actor::K2_GetActorLocation")
+        Add_VectorVector = g.call("KismetMathLibrary::Add_VectorVector", node_class="K2Node_PromotableOperator")
+        K2_SetActorLocation = g.call("Actor::K2_SetActorLocation")
+        K2_SetActorLocation.pin("bSweep", False)
+        K2_SetActorLocation.pin("bTeleport", True)
+
+        Set_DashBlurElapsed = g.set_var("DashBlurElapsed")
+        Set_DashBlurElapsed.pin("DashBlurElapsed", 0.0)
+        Set_DashBlurActive = g.set_var("DashBlurActive")
+        Set_DashBlurActive.pin("DashBlurActive", True)
+        Set_PostProcessBlendWeight = _configure_external_member(g.set_var("PostProcessBlendWeight"), "/Script/Engine.CameraComponent", "real/float")
+        Set_PostProcessBlendWeight.pin("PostProcessBlendWeight", 1.0)
+
+        DashBlurActive = g.get_var("DashBlurActive")
+        DashBlurElapsed = g.get_var("DashBlurElapsed")
+        Branch_18 = g.branch()
+        Add_DoubleDouble_2 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Set_DashBlurElapsed_1 = g.set_var("DashBlurElapsed")
+        Branch_19 = g.branch()
+        Greater_DoubleDouble_2 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Greater_DoubleDouble_2.pin("B", 0.25)
+        Set_PostProcessBlendWeight_1 = _configure_external_member(g.set_var("PostProcessBlendWeight"), "/Script/Engine.CameraComponent", "real/float")
+        Set_PostProcessBlendWeight_1.pin("PostProcessBlendWeight", 0.0)
+        Set_DashBlurActive_1 = g.set_var("DashBlurActive")
+        Set_DashBlurActive_1.pin("DashBlurActive", False)
+        FollowCamera = g.get_var("FollowCamera")
+
         # Data flow
         EnhancedInputAction_1.ActionValue_X >> Move["X Axis"]
         EnhancedInputAction_1.ActionValue_Y >> Move["Y Axis"]
+        EnhancedInputAction_1.ActionValue_Y >> Set_MoveForwardAxis.MoveForwardAxis
         EnhancedInputAction_2.ActionValue_X >> Aim["X Axis"]
         EnhancedInputAction_2.ActionValue_Y >> Aim["Y Axis"]
         Secondary_Thumbstick.Axis_X >> Aim_1["X Axis"]
@@ -103,8 +244,10 @@ def register(bp):
         EnhancedInputAction_3.ActionValue_Y >> Aim_2["Y Axis"]
         Primary_Thumbstick.Axis_X >> Move_1["X Axis"]
         Primary_Thumbstick.Axis_Y >> Move_1["Y Axis"]
+        Primary_Thumbstick.Axis_Y >> Set_MoveForwardAxis_2.MoveForwardAxis
         ReceiveTick.DeltaSeconds >> Add_DoubleDouble.B
         ReceiveTick.DeltaSeconds >> Multiply_DoubleDouble.A
+        ReceiveTick.DeltaSeconds >> Add_DoubleDouble_2.B
         Add_DoubleDouble.result >> Set_FaceCameraPulseElapsed.FaceCameraPulseElapsed
         Add_DoubleDouble.result >> Less_DoubleDouble.A
         Less_DoubleDouble.result >> Branch_10.condition
@@ -129,14 +272,50 @@ def register(bp):
         FaceCameraPulseElapsed.value >> Add_DoubleDouble.A
         CharacterMovement.value >> StopMovementImmediately.self_
         CharacterMovement.value >> IsFalling.self_
+        CharacterMovement.value >> Set_MaxWalkSpeed.self_
+        CharacterMovement.value >> Set_MaxWalkSpeed_1.self_
+        CharacterMovement.value >> Set_MaxWalkSpeed_2.self_
         Mesh.value >> GetAnimInstance.self_
 
+        SprintHeld.value >> Branch_12.condition
+        WalkHeld.value >> Branch_14.condition
+        MoveForwardAxis.value >> Greater_DoubleDouble_1.A
+        MoveForwardAxis.value >> Less_DoubleDouble_1.A
+        Greater_DoubleDouble_1.result >> Branch_13.condition
+        Greater_DoubleDouble_1.result >> Branch_15.condition
+        Greater_DoubleDouble_1.result >> Branch_17.condition
+        Less_DoubleDouble_1.result >> Branch_16.condition
+
+        GetActorForwardVector.result >> Multiply_VectorFloat.A
+        Multiply_VectorFloat.result >> Add_VectorVector.B
+        K2_GetActorLocation.result >> Add_VectorVector.A
+        Add_VectorVector.result >> K2_SetActorLocation.NewLocation
+
+        DashBlurActive.value >> Branch_18.condition
+        DashBlurElapsed.value >> Add_DoubleDouble_2.A
+        Add_DoubleDouble_2.result >> Set_DashBlurElapsed_1.DashBlurElapsed
+        Add_DoubleDouble_2.result >> Greater_DoubleDouble_2.A
+        Greater_DoubleDouble_2.result >> Branch_19.condition
+        FollowCamera.value >> Set_PostProcessBlendWeight.self_
+        FollowCamera.value >> Set_PostProcessBlendWeight_1.self_
+
         # Exec flow
-        EnhancedInputAction["Started"] >> Branch_0.exec
-        EnhancedInputAction["Completed"] >> StopJumping.exec
+        EnhancedInputAction["Started"] >> Sequence_JumpStarted.exec
+        Sequence_JumpStarted["then_0"] >> PrintString_JumpStarted.exec
+        Sequence_JumpStarted["then_1"] >> Branch_0.exec
+        EnhancedInputAction["Completed"] >> Sequence_JumpCompleted.exec
+        Sequence_JumpCompleted["then_0"] >> PrintString_JumpCompleted.exec
+        Sequence_JumpCompleted["then_1"] >> StopJumping.exec
         Touch_Jump_End.then >> StopJumping.exec
-        EnhancedInputAction_1["Triggered"] >> Branch_4.exec
-        EnhancedInputAction_2["Triggered"] >> Branch_6.exec
+        EnhancedInputAction_1["Triggered"] >> Sequence_MoveTriggered.exec
+        Sequence_MoveTriggered["then_0"] >> PrintString_MoveTriggered.exec
+        Sequence_MoveTriggered["then_1"] >> Set_MoveForwardAxis.exec
+        EnhancedInputAction_1["Completed"] >> Sequence_MoveCompleted.exec
+        Sequence_MoveCompleted["then_0"] >> PrintString_MoveCompleted.exec
+        Sequence_MoveCompleted["then_1"] >> Set_MoveForwardAxis_1.exec
+        EnhancedInputAction_2["Triggered"] >> Sequence_LookTriggered.exec
+        Sequence_LookTriggered["then_0"] >> PrintString_LookTriggered.exec
+        Sequence_LookTriggered["then_1"] >> Branch_6.exec
         Touch_Jump_Start.then >> Branch_1.exec
         Branch_0.false_ >> Branch_2.exec
         Branch_1.false_ >> Branch_2.exec
@@ -146,11 +325,18 @@ def register(bp):
         Branch_3.false_ >> Jump.exec
         PlaySlotAnimationAsDynamicMontage.then >> Jump.exec
         Secondary_Thumbstick.then >> Branch_7.exec
-        EnhancedInputAction_3["Triggered"] >> Branch_8.exec
+        EnhancedInputAction_3["Triggered"] >> Sequence_MouseLookTriggered.exec
+        Sequence_MouseLookTriggered["then_0"] >> PrintString_MouseLookTriggered.exec
+        Sequence_MouseLookTriggered["then_1"] >> Branch_8.exec
         EnhancedInputAction_4["Started"] >> PrintString.exec
-        Primary_Thumbstick.then >> Branch_5.exec
-        ReceiveTick.then >> Branch_9.exec
+        Primary_Thumbstick.then >> Set_MoveForwardAxis_2.exec
+        ReceiveTick.then >> Sequence_0.exec
+        Sequence_0["then_0"] >> Branch_9.exec
+        Sequence_0["then_1"] >> Branch_18.exec
+        Sequence_0["then_2"] >> Branch_12.exec
+        Set_MoveForwardAxis.then >> Branch_4.exec
         Branch_4.false_ >> Move.exec
+        Set_MoveForwardAxis_2.then >> Branch_5.exec
         Branch_5.false_ >> Move_1.exec
         Branch_6.false_ >> Aim.exec
         Branch_7.false_ >> Aim_1.exec
@@ -163,3 +349,40 @@ def register(bp):
         Branch_11.false_ >> StopMovementImmediately.exec
         StopMovementImmediately.then >> Set_FaceCameraPulseElapsed_1.exec
         Set_FaceCameraPulseElapsed_1.then >> Set_FaceCameraPulseActive_1.exec
+
+        EnhancedInputAction_5["Triggered"] >> Sequence_SprintTriggered.exec
+        Sequence_SprintTriggered["then_0"] >> PrintString_SprintTriggered.exec
+        Sequence_SprintTriggered["then_1"] >> Set_SprintHeld.exec
+        EnhancedInputAction_5["Completed"] >> Sequence_SprintCompleted.exec
+        Sequence_SprintCompleted["then_0"] >> PrintString_SprintCompleted.exec
+        Sequence_SprintCompleted["then_1"] >> Set_SprintHeld_1.exec
+        EnhancedInputAction_6["Triggered"] >> Sequence_WalkTriggered.exec
+        Sequence_WalkTriggered["then_0"] >> PrintString_WalkTriggered.exec
+        Sequence_WalkTriggered["then_1"] >> Set_WalkHeld.exec
+        EnhancedInputAction_6["Completed"] >> Sequence_WalkCompleted.exec
+        Sequence_WalkCompleted["then_0"] >> PrintString_WalkCompleted.exec
+        Sequence_WalkCompleted["then_1"] >> Set_WalkHeld_1.exec
+        EnhancedInputAction_7["Triggered"] >> Sequence_DashTriggered.exec
+        Sequence_DashTriggered["then_0"] >> PrintString_DashTriggered.exec
+        Sequence_DashTriggered["then_1"] >> Branch_17.exec
+
+        Branch_12.true_ >> Branch_13.exec
+        Branch_12.false_ >> Branch_14.exec
+        Branch_13.true_ >> Set_MaxWalkSpeed.exec
+        Branch_13.false_ >> Branch_14.exec
+        Branch_14.true_ >> Branch_15.exec
+        Branch_14.false_ >> Set_MaxWalkSpeed_2.exec
+        Branch_15.true_ >> Set_MaxWalkSpeed_1.exec
+        Branch_15.false_ >> Branch_16.exec
+        Branch_16.true_ >> Set_MaxWalkSpeed_1.exec
+        Branch_16.false_ >> Set_MaxWalkSpeed_2.exec
+
+        Branch_17.true_ >> K2_SetActorLocation.exec
+        K2_SetActorLocation.then >> Set_DashBlurElapsed.exec
+        Set_DashBlurElapsed.then >> Set_DashBlurActive.exec
+        Set_DashBlurActive.then >> Set_PostProcessBlendWeight.exec
+
+        Branch_18.true_ >> Set_DashBlurElapsed_1.exec
+        Set_DashBlurElapsed_1.then >> Branch_19.exec
+        Branch_19.true_ >> Set_PostProcessBlendWeight_1.exec
+        Set_PostProcessBlendWeight_1.then >> Set_DashBlurActive_1.exec
