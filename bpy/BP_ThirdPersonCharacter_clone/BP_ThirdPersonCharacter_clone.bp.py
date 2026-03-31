@@ -34,7 +34,8 @@ bp = json.loads(r'''{
 		{
 			"name": "FollowCamera",
 			"class_name": "CameraComponent",
-			"parent": "None",
+			"parent": "CameraBoom",
+			"attach_to_name": "SpringEndpoint",
 			"properties":
 			{
 				"OrthoWidth": "512.000000",

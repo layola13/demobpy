@@ -1,0 +1,107 @@
+Blueprint Name: BP_ThirdPersonCharacter_clone2
+Path: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.BP_ThirdPersonCharacter_clone2
+
+Parent Class: Character
+
+Components:
+- CameraBoom (SpringArmComponent)
+  - FollowCamera (CameraComponent)
+- CollisionCylinder (CapsuleComponent)
+- Arrow (ArrowComponent)
+- CharMoveComp (CharacterMovementComponent)
+- CharacterMesh0 (SkeletalMeshComponent)
+- Mesh (SkeletalMeshComponent)
+- CharacterMovement (CharacterMovementComponent)
+- CapsuleComponent (CapsuleComponent)
+- ArrowComponent (ArrowComponent)
+- RootComponent (CapsuleComponent)
+
+Default Property Values for /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.BP_ThirdPersonCharacter_clone2:
+  UCameraComponent* FollowCamera = None
+  USpringArmComponent* CameraBoom = None
+  TObjectPtr<USkeletalMeshComponent> Mesh = /Script/Engine.SkeletalMeshComponent'/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.Default__BP_ThirdPersonCharacter_clone2_C:CharacterMesh0'
+  TObjectPtr<UCharacterMovementComponent> CharacterMovement = /Script/Engine.CharacterMovementComponent'/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.Default__BP_ThirdPersonCharacter_clone2_C:CharMoveComp'
+  TObjectPtr<UCapsuleComponent> CapsuleComponent = /Script/Engine.CapsuleComponent'/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.Default__BP_ThirdPersonCharacter_clone2_C:CollisionCylinder'
+  float CrouchedEyeHeight = 32.000000
+  uint8 bIsCrouched = False
+  uint8 bPressedJump = False
+  uint8 bWasJumping = False
+  float JumpKeyHoldTime = 0.000000
+  float JumpForceTimeRemaining = 0.000000
+  float ProxyJumpForceStartedTime = 0.000000
+  float JumpMaxHoldTime = 0.000000
+  int32 JumpMaxCount = 2
+  int32 JumpCurrentCount = 0
+  int32 JumpCurrentCountPreJump = 0
+  uint8 bUseControllerRotationPitch = False
+  uint8 bUseControllerRotationYaw = False
+  uint8 bUseControllerRotationRoll = False
+  uint8 bCanAffectNavigationGeneration = False
+  float BaseEyeHeight = 64.000000
+  TEnumAsByte<EAutoReceiveInput::Type> AutoPossessPlayer = Disabled
+  EAutoPossessAI AutoPossessAI = PlacedInWorld
+  TSubclassOf<AController> AIControllerClass = /Script/CoreUObject.Class'/Script/AIModule.AIController'
+  TObjectPtr<APlayerState> PlayerState = None
+  TObjectPtr<AController> LastHitBy = None
+  TSubclassOf<UInputComponent> OverrideInputComponentClass = None
+  FActorTickFunction PrimaryActorTick = (bCanEverTick=True,bStartWithTickEnabled=True,bAllowTickOnDedicatedServer=True)
+  uint8 bOnlyRelevantToOwner = False
+  uint8 bAlwaysRelevant = False
+  uint8 bReplicateMovement = True
+  uint8 bCallPreReplication = True
+  uint8 bCallPreReplicationForReplay = True
+  uint8 bHidden = False
+  uint8 bIsMainWorldOnly = False
+  uint8 bNetLoadOnClient = True
+  uint8 bNetUseOwnerRelevancy = False
+  uint8 bRelevantForLevelBounds = True
+  uint8 bReplayRewindable = False
+  uint8 bAllowTickBeforeBeginPlay = False
+  uint8 bAutoDestroyWhenFinished = False
+  uint8 bCanBeDamaged = True
+  uint8 bBlockInput = False
+  uint8 bFindCameraComponentWhenViewTarget = True
+  uint8 bGenerateOverlapEventsDuringLevelStreaming = True
+  uint8 bIgnoresOriginShifting = False
+  uint8 bEnableAutoLODGeneration = True
+  uint8 bIsEditorOnlyActor = False
+  uint8 bReplicates = True
+  uint8 bCanBeInCluster = False
+  uint8 bMigratingAsset = False
+  uint8 bReplicateUsingRegisteredSubObjectList = False
+  uint8 bAsyncPhysicsTickEnabled = False
+  EActorUpdateOverlapsMethod UpdateOverlapsMethodDuringLevelStreaming = UseConfigDefault
+  EActorUpdateOverlapsMethod DefaultUpdateOverlapsMethodDuringLevelStreaming = OnlyUpdateMovable
+  TEnumAsByte<ENetRole> RemoteRole = ROLE_SimulatedProxy
+  float InitialLifeSpan = 0.000000
+  float CustomTimeDilation = 1.000000
+  FName RuntimeGrid = None
+  FRepMovement ReplicatedMovement = (LocationQuantizationLevel=RoundTwoDecimals)
+  TEnumAsByte<ENetRole> Role = ROLE_Authority
+  TEnumAsByte<ENetDormancy> NetDormancy = DORM_Awake
+  ESpawnActorCollisionHandlingMethod SpawnCollisionHandlingMethod = AdjustIfPossibleButDontSpawnIfColliding
+  TEnumAsByte<EAutoReceiveInput::Type> AutoReceiveInput = Disabled
+  int32 InputPriority = 0
+  float NetCullDistanceSquared = 225000000.000000
+  float NetUpdateFrequency = 100.000000
+  float MinNetUpdateFrequency = 2.000000
+  float NetPriority = 3.000000
+  EPhysicsReplicationMode PhysicsReplicationMode = Default
+  TObjectPtr<APawn> Instigator = None
+  TObjectPtr<USceneComponent> RootComponent = /Script/Engine.CapsuleComponent'/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.Default__BP_ThirdPersonCharacter_clone2_C:CollisionCylinder'
+  FVector PivotOffset = (X=0.000000,Y=0.000000,Z=0.000000)
+  TObjectPtr<UHLODLayer> HLODLayer = None
+  TArray Layers = []
+  FGuid ActorGuid = 00000000000000000000000000000000
+  FGuid ActorInstanceGuid = 00000000000000000000000000000000
+  FGuid ContentBundleGuid = 00000000000000000000000000000000
+  TArray DataLayers = []
+  TArray DataLayerAssets = []
+  TObjectPtr<UExternalDataLayerAsset> ExternalDataLayerAsset = None
+  float SpriteScale = 1.000000
+  uint8 bOptimizeBPComponentData = False
+  uint8 bIsSpatiallyLoaded = True
+  TArray Tags = []
+
+To get referenced struct types/layouts call get_asset_structs
+To get properties on components use get_blueprint_component_properties

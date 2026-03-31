@@ -38,7 +38,7 @@ bp.inherited_component("CharacterMesh0", properties={"AnimClass": "/Game/Charact
 
 # ── Components ──────────────────────────────────────────
 bp.component("CameraBoom", class_name="SpringArmComponent", parent="CollisionCylinder", properties={"TargetArmLength": 400.0, "bUsePawnControlRotation": True, "RelativeLocation": "(X=0.000000,Y=0.000000,Z=8.492264)"})
-bp.component("FollowCamera", class_name="CameraComponent", parent="", properties={"OrthoWidth": 512.0, "bAutoCalculateOrthoPlanes": False, "OrthoNearClipPlane": 0.0})
+bp.component("FollowCamera", class_name="CameraComponent", parent="CameraBoom", attach_to_name="SpringEndpoint", properties={"OrthoWidth": 512.0, "bAutoCalculateOrthoPlanes": False, "OrthoNearClipPlane": 0.0})
 
 # ── Interfaces ──────────────────────────────────────────
 bp.interface("/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C")

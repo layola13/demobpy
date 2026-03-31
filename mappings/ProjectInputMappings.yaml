@@ -5,6 +5,14 @@
     []
   input_mapping_contexts:
     -
+      name: "IMC_Default_StandaloneRoundtrip"
+      asset_path: "/Game/ExportBpyTests/IMC_Default_StandaloneRoundtrip.IMC_Default_StandaloneRoundtrip"
+      asset_class: "/Script/EnhancedInput.InputMappingContext"
+      export_file: "txt/other/input_mapping_contexts/_Game_ExportBpyTests_IMC_Default_StandaloneRoundtrip.IMC_Default_StandaloneRoundtrip.txt"
+      load_succeeded: true
+      mappings:
+        []
+    -
       name: "IMC_Default"
       asset_path: "/Game/Input/IMC_Default.IMC_Default"
       asset_class: "/Script/EnhancedInput.InputMappingContext"
