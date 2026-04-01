@@ -225,12 +225,46 @@ def register(bp):
         Set_DashBlurElapsed_1 = g.set_var("DashBlurElapsed")
         Branch_19 = g.branch()
         Greater_DoubleDouble_2 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
-        Greater_DoubleDouble_2.pin("B", 0.25)
+        Greater_DoubleDouble_2.pin("B", 0.35)
         Set_PostProcessBlendWeight_1 = _configure_external_member(g.set_var("PostProcessBlendWeight"), "/Script/Engine.CameraComponent", "real/float")
         Set_PostProcessBlendWeight_1.pin("PostProcessBlendWeight", 0.0)
         Set_DashBlurActive_1 = g.set_var("DashBlurActive")
         Set_DashBlurActive_1.pin("DashBlurActive", False)
         FollowCamera = g.get_var("FollowCamera")
+        Self_ = g.self_ref()
+
+        Set_SlowMoDuration = g.set_var("SlowMoDuration")
+        Set_SlowMoDuration.pin("SlowMoDuration", 0.45)
+        GetAudioTimeSeconds_Dash = g.call("GameplayStatics::GetAudioTimeSeconds")
+        Add_DoubleDouble_3 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Set_SlowMoEndTime = g.set_var("SlowMoEndTime")
+        Set_SlowMoActive = g.set_var("SlowMoActive")
+        Set_SlowMoActive.pin("SlowMoActive", True)
+        SetGlobalTimeDilation = g.call("GameplayStatics::SetGlobalTimeDilation")
+        SetGlobalTimeDilation.pin("TimeDilation", 0.05)
+
+        Branch_20 = g.branch()
+        GetAudioTimeSeconds_Tick = g.call("GameplayStatics::GetAudioTimeSeconds")
+        Greater_DoubleDouble_3 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Branch_21 = g.branch()
+        SetGlobalTimeDilation_1 = g.call("GameplayStatics::SetGlobalTimeDilation")
+        SetGlobalTimeDilation_1.pin("TimeDilation", 1.0)
+        Set_SlowMoActive_1 = g.set_var("SlowMoActive")
+        Set_SlowMoActive_1.pin("SlowMoActive", False)
+
+        Branch_22 = g.branch()
+        Set_SlowMoDuration_1 = g.set_var("SlowMoDuration")
+        Set_SlowMoDuration_1.pin("SlowMoDuration", 0.55)
+        GetAudioTimeSeconds_Air = g.call("GameplayStatics::GetAudioTimeSeconds")
+        Add_DoubleDouble_4 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Set_SlowMoEndTime_1 = g.set_var("SlowMoEndTime")
+        Set_SlowMoActive_2 = g.set_var("SlowMoActive")
+        Set_SlowMoActive_2.pin("SlowMoActive", True)
+        SetGlobalTimeDilation_2 = g.call("GameplayStatics::SetGlobalTimeDilation")
+        SetGlobalTimeDilation_2.pin("TimeDilation", 0.05)
+        SlowMoActive = g.get_var("SlowMoActive")
+        SlowMoEndTime = g.get_var("SlowMoEndTime")
+        SlowMoDuration = g.get_var("SlowMoDuration")
 
         # Data flow
         EnhancedInputAction_1.ActionValue_X >> Move["X Axis"]
@@ -298,6 +332,16 @@ def register(bp):
         Greater_DoubleDouble_2.result >> Branch_19.condition
         FollowCamera.value >> Set_PostProcessBlendWeight.self_
         FollowCamera.value >> Set_PostProcessBlendWeight_1.self_
+        GetAudioTimeSeconds_Dash.ReturnValue >> Add_DoubleDouble_3.A
+        SlowMoDuration.value >> Add_DoubleDouble_3.B
+        Add_DoubleDouble_3.result >> Set_SlowMoEndTime.SlowMoEndTime
+        SlowMoActive.value >> Branch_20.condition
+        GetAudioTimeSeconds_Tick.ReturnValue >> Greater_DoubleDouble_3.A
+        SlowMoEndTime.value >> Greater_DoubleDouble_3.B
+        Greater_DoubleDouble_3.result >> Branch_21.condition
+        GetAudioTimeSeconds_Air.ReturnValue >> Add_DoubleDouble_4.A
+        SlowMoDuration.value >> Add_DoubleDouble_4.B
+        Add_DoubleDouble_4.result >> Set_SlowMoEndTime_1.SlowMoEndTime
 
         # Exec flow
         EnhancedInputAction["Started"] >> Sequence_JumpStarted.exec
@@ -349,6 +393,7 @@ def register(bp):
         Branch_11.false_ >> StopMovementImmediately.exec
         StopMovementImmediately.then >> Set_FaceCameraPulseElapsed_1.exec
         Set_FaceCameraPulseElapsed_1.then >> Set_FaceCameraPulseActive_1.exec
+        Set_FaceCameraPulseActive_1.then >> Branch_22.exec
 
         EnhancedInputAction_5["Triggered"] >> Sequence_SprintTriggered.exec
         Sequence_SprintTriggered["then_0"] >> PrintString_SprintTriggered.exec
@@ -381,8 +426,21 @@ def register(bp):
         K2_SetActorLocation.then >> Set_DashBlurElapsed.exec
         Set_DashBlurElapsed.then >> Set_DashBlurActive.exec
         Set_DashBlurActive.then >> Set_PostProcessBlendWeight.exec
+        Set_PostProcessBlendWeight.then >> Set_SlowMoDuration.exec
+        Set_SlowMoDuration.then >> SetGlobalTimeDilation.exec
+        SetGlobalTimeDilation.then >> Set_SlowMoEndTime.exec
+        Set_SlowMoEndTime.then >> Set_SlowMoActive.exec
 
         Branch_18.true_ >> Set_DashBlurElapsed_1.exec
         Set_DashBlurElapsed_1.then >> Branch_19.exec
         Branch_19.true_ >> Set_PostProcessBlendWeight_1.exec
         Set_PostProcessBlendWeight_1.then >> Set_DashBlurActive_1.exec
+        Sequence_0["then_3"] >> Branch_20.exec
+        Branch_20.true_ >> Branch_21.exec
+        Branch_21.true_ >> SetGlobalTimeDilation_1.exec
+        SetGlobalTimeDilation_1.then >> Set_SlowMoActive_1.exec
+        IsFalling.result >> Branch_22.condition
+        Branch_22.true_ >> Set_SlowMoDuration_1.exec
+        Set_SlowMoDuration_1.then >> SetGlobalTimeDilation_2.exec
+        SetGlobalTimeDilation_2.then >> Set_SlowMoEndTime_1.exec
+        Set_SlowMoEndTime_1.then >> Set_SlowMoActive_2.exec

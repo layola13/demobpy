@@ -33,6 +33,9 @@ bp.var("WalkHeld", "bool", container="single", default="False")
 bp.var("MoveForwardAxis", "real/double", container="single", default="0.000000")
 bp.var("DashBlurActive", "bool", container="single", default="False")
 bp.var("DashBlurElapsed", "real/double", container="single", default="0.000000")
+bp.var("SlowMoActive", "bool", container="single", default="False")
+bp.var("SlowMoEndTime", "real/double", container="single", default="0.000000")
+bp.var("SlowMoDuration", "real/double", container="single", default="0.000000")
 
 # ── Class Defaults ──────────────────────────────────────
 bp.default("JumpMaxCount", 2)
@@ -45,7 +48,7 @@ bp.inherited_component("CharacterMesh0", properties={"AnimClass": "/Game/Charact
 
 # ── Components ──────────────────────────────────────────
 bp.component("CameraBoom", class_name="SpringArmComponent", parent="CollisionCylinder", properties={"TargetArmLength": 400.0, "bUsePawnControlRotation": True, "RelativeLocation": "(X=0.000000,Y=0.000000,Z=8.492264)"})
-bp.component("FollowCamera", class_name="CameraComponent", parent="CameraBoom", attach_to_name="SpringEndpoint", properties={"OrthoWidth": 512.0, "bAutoCalculateOrthoPlanes": False, "OrthoNearClipPlane": 0.0, "PostProcessBlendWeight": 0.0, "PostProcessSettings": "(bOverride_MotionBlurAmount=True,MotionBlurAmount=0.850000,bOverride_MotionBlurMax=True,MotionBlurMax=8.000000)"})
+bp.component("FollowCamera", class_name="CameraComponent", parent="CameraBoom", attach_to_name="SpringEndpoint", properties={"OrthoWidth": 512.0, "bAutoCalculateOrthoPlanes": False, "OrthoNearClipPlane": 0.0, "PostProcessBlendWeight": 0.0, "PostProcessSettings": "(bOverride_MotionBlurAmount=True,MotionBlurAmount=1.000000,bOverride_MotionBlurMax=True,MotionBlurMax=32.000000,bOverride_MotionBlurTargetFPS=True,MotionBlurTargetFPS=15)"})
 
 # ── Interfaces ──────────────────────────────────────────
 bp.interface("/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C")
