@@ -27,12 +27,12 @@ def register(bp):
         GetForwardVector = g.call("KismetMathLibrary::GetForwardVector")
         GetForwardVector.pin("self", "/Script/Engine.Default__KismetMathLibrary")
         GetForwardVector.pin("InRot", "0, 0, 0")
-        GetForwardVector.pin("InRot_Roll", 0)
-        GetForwardVector.pin("InRot_Pitch", 0)
+        GetForwardVector.pin("InRot_Roll", 0.0)
+        GetForwardVector.pin("InRot_Pitch", 0.0)
         GetRightVector = g.call("KismetMathLibrary::GetRightVector")
         GetRightVector.pin("self", "/Script/Engine.Default__KismetMathLibrary")
         GetRightVector.pin("InRot", "0, 0, 0")
-        GetRightVector.pin("InRot_Pitch", 0)
+        GetRightVector.pin("InRot_Pitch", 0.0)
         GetControlRotation_1 = g.call("GetControlRotation")
 
         # Data flow

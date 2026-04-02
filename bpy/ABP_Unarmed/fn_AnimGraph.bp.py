@@ -18,24 +18,28 @@ def register(bp):
     with bp.function("AnimGraph") as g:
 
         # Nodes
-        AnimGraphNode_Root = g.node(type="AnimGraphNode_Root")
-        AnimGraphNode_StateMachine = g.node(type="AnimGraphNode_StateMachine")
-        AnimGraphNode_SaveCachedPose = g.node(type="AnimGraphNode_SaveCachedPose")
-        AnimGraphNode_StateMachine_1 = g.node(type="AnimGraphNode_StateMachine")
-        AnimGraphNode_Slot = g.node(type="AnimGraphNode_Slot")
-        IsFalling = g.get_var("IsFalling")
-        Not_PreBool = g.call("KismetMathLibrary::Not_PreBool")
+        AnimGraphNode_Root = g.node(type="AnimGraphNode_Root", pos=(32, 80))
+        AnimGraphNode_MotionMatching = g.node(type="AnimGraphNode_MotionMatching", pos=(-992, 64))
+        LocomotionDatabase = g.get_var("LocomotionDatabase", pos=(-1216, 32))
+        AnimGraphNode_PoseSearchHistoryCollector = g.node(type="AnimGraphNode_PoseSearchHistoryCollector", pos=(-736, 112))
+        AnimGraphNode_PoseSearchHistoryCollector.set_extra_prop("Node", "(bGenerateTrajectory=True)")
+        AnimGraphNode_Slot = g.node(type="AnimGraphNode_Slot", pos=(-480, 128))
+        AnimGraphNode_Slot.set_extra_prop("Node", "(SlotName=\"DefaultSlot\")")
+        IsFalling = g.get_var("IsFalling", pos=(-224, 336))
+        Not_PreBool = g.call("KismetMathLibrary::Not_PreBool", pos=(-224, 288))
         Not_PreBool.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        AnimGraphNode_ControlRig = g.node(type="AnimGraphNode_ControlRig")
+        AnimGraphNode_ControlRig = g.node(type="AnimGraphNode_ControlRig", pos=(-224, 144))
         AnimGraphNode_ControlRig.pin("Alpha", 1.000000)
         AnimGraphNode_ControlRig.pin("bAlphaBoolEnabled", True)
         AnimGraphNode_ControlRig.pin("AlphaCurveName", "None")
+        AnimGraphNode_ControlRig.set_extra_prop("Node", "(ControlRigClass=\"/Script/ControlRig.ControlRigBlueprintGeneratedClass'/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C'\")")
+        AnimGraphNode_ControlRig.set_extra_prop("CustomPinProperties", "((PropertyName=\"ShouldDoIKTrace\",bShowPin=True,bCanToggleVisibility=True,bIsOverrideEnabled=False))")
 
         # Data flow
-        AnimGraphNode_StateMachine.Pose >> AnimGraphNode_SaveCachedPose.Pose
-        AnimGraphNode_StateMachine_1.Pose >> AnimGraphNode_Slot.Source
+        LocomotionDatabase.value >> AnimGraphNode_MotionMatching.Database
+        AnimGraphNode_MotionMatching.Pose >> AnimGraphNode_PoseSearchHistoryCollector.Source
+        AnimGraphNode_PoseSearchHistoryCollector.Pose >> AnimGraphNode_Slot.Source
         AnimGraphNode_Slot.Pose >> AnimGraphNode_ControlRig.Source
         IsFalling.value >> Not_PreBool.A
         Not_PreBool.result >> AnimGraphNode_ControlRig.ShouldDoIKTrace
         AnimGraphNode_ControlRig.Pose >> AnimGraphNode_Root.Result
-

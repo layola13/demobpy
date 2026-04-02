@@ -26,8 +26,10 @@ bp = Blueprint(
 # ── Variables ───────────────────────────────────────────
 
 # ── Class Defaults ──────────────────────────────────────
-bp.default("DefaultPawnClass", "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.BP_ThirdPersonCharacter_clone2_C")
 bp.default("PlayerControllerClass", "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C")
+bp.default("DefaultPawnClass", "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.BP_ThirdPersonCharacter_clone2_C")
+
+# ── Inherited Component Defaults ────────────────────────
 
 # ── Components ──────────────────────────────────────────
 bp.component("DefaultSceneRoot", class_name="SceneComponent", parent="")
@@ -39,3 +41,4 @@ bp.component("DefaultSceneRoot", class_name="SceneComponent", parent="")
 bp.build()
 for _graph_module in _GRAPH_MODULES:
     _graph_module.register(bp)
+

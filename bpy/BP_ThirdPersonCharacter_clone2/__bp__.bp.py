@@ -34,8 +34,10 @@ bp.var("MoveForwardAxis", "real/double", container="single", default="0.000000")
 bp.var("DashBlurActive", "bool", container="single", default="False")
 bp.var("DashBlurElapsed", "real/double", container="single", default="0.000000")
 bp.var("SlowMoActive", "bool", container="single", default="False")
-bp.var("SlowMoEndTime", "real/double", container="single", default="0.000000")
+bp.var("SlowMoElapsed", "real/double", container="single", default="0.000000")
 bp.var("SlowMoDuration", "real/double", container="single", default="0.000000")
+bp.var("SlowMoTickScale", "real/double", container="single", default="1.000000")
+bp.var("SlowMoEndTime", "real/double", container="single", default="0.000000")
 
 # ── Class Defaults ──────────────────────────────────────
 bp.default("JumpMaxCount", 2)
@@ -43,12 +45,12 @@ bp.default("bUseControllerRotationYaw", False)
 
 # ── Inherited Component Defaults ────────────────────────
 bp.inherited_component("CollisionCylinder", properties={"CapsuleHalfHeight": 90.0, "CapsuleRadius": 35.0, "bUseSystemDefaultObstacleAreaClass": False, "AreaClassOverride": "/Script/NavigationSystem.NavArea_Obstacle"})
-bp.inherited_component("CharMoveComp", properties={"JumpZVelocity": 500.0, "MaxAcceleration": 1500.0, "MinAnalogWalkSpeed": 20.0, "BrakingFrictionFactor": 1.0, "BrakingDecelerationWalking": 2000.0, "BrakingDecelerationFalling": 1500.0, "AirControl": 0.35, "PerchRadiusThreshold": 15.0, "RotationRate": "(Pitch=0.000000,Yaw=500.000000,Roll=0.000000)", "bUseSeparateBrakingFriction": True, "bOrientRotationToMovement": True, "NavMovementProperties": "(FixedPathBrakingDistance=200.000000,bUseAccelerationForPaths=True,bUseFixedBrakingDistanceForPaths=True)", "NavAgentProps": "(AgentRadius=42.000000,AgentHeight=192.000000)"})
-bp.inherited_component("CharacterMesh0", properties={"AnimClass": "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed_C", "ClothingSimulationFactory": "/Script/ClothingSystemRuntimeNv.ClothingSimulationFactoryNv", "SkeletalMesh": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "SkinnedAsset": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "BodyInstance": "(MassInKgOverride=85.812500)", "RelativeLocation": "(X=0.000000,Y=0.000000,Z=-89.000000)", "RelativeRotation": "(Pitch=0.000000,Yaw=270.000000,Roll=-0.000000)"})
+bp.inherited_component("CharMoveComp", properties={"JumpZVelocity": 500.0, "MaxAcceleration": 1500.0, "MinAnalogWalkSpeed": 20.0, "BrakingFrictionFactor": 1.0, "BrakingDecelerationWalking": 2000.0, "BrakingDecelerationFalling": 1500.0, "AirControl": 0.35, "PerchRadiusThreshold": 15.0, "RotationRate": "(Pitch=0.000000,Yaw=500.000000,Roll=0.000000)", "bUseSeparateBrakingFriction": True, "bOrientRotationToMovement": True, "FixedPathBrakingDistance": 200.0, "bUseAccelerationForPaths": True, "bUseFixedBrakingDistanceForPaths": True, "NavMovementProperties": "(FixedPathBrakingDistance=200.000000,bUseAccelerationForPaths=True,bUseFixedBrakingDistanceForPaths=True)", "NavAgentProps": "(AgentRadius=42.000000,AgentHeight=192.000000)"})
+bp.inherited_component("CharacterMesh0", properties={"AnimClass": "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed_C", "ClothingSimulationFactory": "/Script/ClothingSystemRuntimeNv.ClothingSimulationFactoryNv", "SkeletalMesh": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "SkinnedAsset": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "BodyInstance": "(MassInKgOverride=85.812500)", "RelativeLocation": "(X=0.000000,Y=0.000000,Z=-97.000000)", "RelativeRotation": "(Pitch=0.000000,Yaw=-92.000000,Roll=0.000000)"})
 
 # ── Components ──────────────────────────────────────────
-bp.component("CameraBoom", class_name="SpringArmComponent", parent="CollisionCylinder", properties={"TargetArmLength": 400.0, "bUsePawnControlRotation": True, "RelativeLocation": "(X=0.000000,Y=0.000000,Z=8.492264)"})
-bp.component("FollowCamera", class_name="CameraComponent", parent="CameraBoom", attach_to_name="SpringEndpoint", properties={"OrthoWidth": 512.0, "bAutoCalculateOrthoPlanes": False, "OrthoNearClipPlane": 0.0, "PostProcessBlendWeight": 0.0, "PostProcessSettings": "(bOverride_MotionBlurAmount=True,MotionBlurAmount=1.000000,bOverride_MotionBlurMax=True,MotionBlurMax=32.000000,bOverride_MotionBlurTargetFPS=True,MotionBlurTargetFPS=15)"})
+bp.component("CameraBoom", class_name="SpringArmComponent", parent="CollisionCylinder", properties={"TargetArmLength": 400.0, "bUsePawnControlRotation": True})
+bp.component("FollowCamera", class_name="CameraComponent", parent="CameraBoom", attach_to_name="SpringEndpoint", properties={"OrthoWidth": 512.0, "bAutoCalculateOrthoPlanes": False, "OrthoNearClipPlane": 0.0, "PostProcessBlendWeight": 0.0, "PostProcessSettings": "(bOverride_MotionBlurAmount=True,bOverride_MotionBlurMax=True,bOverride_MotionBlurTargetFPS=True,MotionBlurAmount=1.000000,MotionBlurMax=32.000000,MotionBlurTargetFPS=15)"})
 
 # ── Interfaces ──────────────────────────────────────────
 bp.interface("/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C")
@@ -58,3 +60,4 @@ bp.interface("/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C")
 bp.build()
 for _graph_module in _GRAPH_MODULES:
     _graph_module.register(bp)
+

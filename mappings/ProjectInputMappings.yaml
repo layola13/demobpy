@@ -487,6 +487,186 @@
               name: "PlayerMappableKeySettings"
               cpp_type: "TObjectPtr<UPlayerMappableKeySettings>"
               value: "None"
+        -
+          index: 13
+          serialized: "(Triggers=,Modifiers=,Action=\"/Script/EnhancedInput.InputAction'/Game/Input/IA_Sprint.IA_Sprint'\",Key=LeftShift,SettingBehavior=InheritSettingsFromAction,PlayerMappableKeySettings=None)"
+          properties:
+            -
+              name: "Triggers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Modifiers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Action"
+              cpp_type: "TObjectPtr<UInputAction>"
+              value: "/Script/EnhancedInput.InputAction'/Game/Input/IA_Sprint.IA_Sprint'"
+            -
+              name: "Key"
+              cpp_type: "FKey"
+              value: "LeftShift"
+            -
+              name: "bShouldBeIgnored"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "bHasAlwaysTickTrigger"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "SettingBehavior"
+              cpp_type: "EPlayerMappableKeySettingBehaviors"
+              value: "InheritSettingsFromAction"
+            -
+              name: "PlayerMappableKeySettings"
+              cpp_type: "TObjectPtr<UPlayerMappableKeySettings>"
+              value: "None"
+        -
+          index: 14
+          serialized: "(Triggers=,Modifiers=,Action=\"/Script/EnhancedInput.InputAction'/Game/Input/IA_Sprint.IA_Sprint'\",Key=RightShift,SettingBehavior=InheritSettingsFromAction,PlayerMappableKeySettings=None)"
+          properties:
+            -
+              name: "Triggers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Modifiers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Action"
+              cpp_type: "TObjectPtr<UInputAction>"
+              value: "/Script/EnhancedInput.InputAction'/Game/Input/IA_Sprint.IA_Sprint'"
+            -
+              name: "Key"
+              cpp_type: "FKey"
+              value: "RightShift"
+            -
+              name: "bShouldBeIgnored"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "bHasAlwaysTickTrigger"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "SettingBehavior"
+              cpp_type: "EPlayerMappableKeySettingBehaviors"
+              value: "InheritSettingsFromAction"
+            -
+              name: "PlayerMappableKeySettings"
+              cpp_type: "TObjectPtr<UPlayerMappableKeySettings>"
+              value: "None"
+        -
+          index: 15
+          serialized: "(Triggers=,Modifiers=,Action=\"/Script/EnhancedInput.InputAction'/Game/Input/IA_Walk.IA_Walk'\",Key=LeftControl,SettingBehavior=InheritSettingsFromAction,PlayerMappableKeySettings=None)"
+          properties:
+            -
+              name: "Triggers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Modifiers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Action"
+              cpp_type: "TObjectPtr<UInputAction>"
+              value: "/Script/EnhancedInput.InputAction'/Game/Input/IA_Walk.IA_Walk'"
+            -
+              name: "Key"
+              cpp_type: "FKey"
+              value: "LeftControl"
+            -
+              name: "bShouldBeIgnored"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "bHasAlwaysTickTrigger"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "SettingBehavior"
+              cpp_type: "EPlayerMappableKeySettingBehaviors"
+              value: "InheritSettingsFromAction"
+            -
+              name: "PlayerMappableKeySettings"
+              cpp_type: "TObjectPtr<UPlayerMappableKeySettings>"
+              value: "None"
+        -
+          index: 16
+          serialized: "(Triggers=,Modifiers=,Action=\"/Script/EnhancedInput.InputAction'/Game/Input/IA_Walk.IA_Walk'\",Key=RightControl,SettingBehavior=InheritSettingsFromAction,PlayerMappableKeySettings=None)"
+          properties:
+            -
+              name: "Triggers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Modifiers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Action"
+              cpp_type: "TObjectPtr<UInputAction>"
+              value: "/Script/EnhancedInput.InputAction'/Game/Input/IA_Walk.IA_Walk'"
+            -
+              name: "Key"
+              cpp_type: "FKey"
+              value: "RightControl"
+            -
+              name: "bShouldBeIgnored"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "bHasAlwaysTickTrigger"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "SettingBehavior"
+              cpp_type: "EPlayerMappableKeySettingBehaviors"
+              value: "InheritSettingsFromAction"
+            -
+              name: "PlayerMappableKeySettings"
+              cpp_type: "TObjectPtr<UPlayerMappableKeySettings>"
+              value: "None"
+        -
+          index: 17
+          serialized: "(Triggers=,Modifiers=,Action=\"/Script/EnhancedInput.InputAction'/Game/Input/IA_Dash.IA_Dash'\",Key=C,SettingBehavior=InheritSettingsFromAction,PlayerMappableKeySettings=None)"
+          properties:
+            -
+              name: "Triggers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Modifiers"
+              cpp_type: "TArray"
+              value: ""
+            -
+              name: "Action"
+              cpp_type: "TObjectPtr<UInputAction>"
+              value: "/Script/EnhancedInput.InputAction'/Game/Input/IA_Dash.IA_Dash'"
+            -
+              name: "Key"
+              cpp_type: "FKey"
+              value: "C"
+            -
+              name: "bShouldBeIgnored"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "bHasAlwaysTickTrigger"
+              cpp_type: "uint8"
+              value: "False"
+            -
+              name: "SettingBehavior"
+              cpp_type: "EPlayerMappableKeySettingBehaviors"
+              value: "InheritSettingsFromAction"
+            -
+              name: "PlayerMappableKeySettings"
+              cpp_type: "TObjectPtr<UPlayerMappableKeySettings>"
+              value: "None"
     -
       name: "IMC_MouseLook"
       asset_path: "/Game/Input/IMC_MouseLook.IMC_MouseLook"

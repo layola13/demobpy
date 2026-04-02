@@ -14,30 +14,31 @@ def _load_meta():
 
 META = _load_meta()
 
-
-def _make_print(g, message, pos, color="(R=1.000000,G=1.000000,B=0.000000,A=1.000000)", duration=2.0):
-    node = g.call("KismetSystemLibrary::PrintString", pos=pos)
-    node.pin("self", "/Script/Engine.Default__KismetSystemLibrary")
-    node.pin("InString", message)
-    node.pin("bPrintToScreen", True)
-    node.pin("bPrintToLog", True)
-    node.pin("TextColor", color)
-    node.pin("Duration", duration)
-    node.pin("Key", "None")
-    return node
-
-
 def register(bp):
     with bp.event_graph("EventGraph") as g:
 
         # Nodes
         ReceiveBeginPlay = g.event("ReceiveBeginPlay")
-        Sequence_BeginPlayLog = g.sequence()
-        PrintString_BeginPlay = _make_print(g, "PC BeginPlay", (-848, -416), color="(R=1.000000,G=1.000000,B=1.000000,A=1.000000)")
-        Branch_0 = g.branch()
         Sequence_0 = g.sequence()
-        Sequence_AddDefaultLog = g.sequence()
-        PrintString_AddDefault = _make_print(g, "PC Add IMC_Default", (352, -416), color="(R=1.000000,G=0.750000,B=0.250000,A=1.000000)")
+        PrintString = g.call("KismetSystemLibrary::PrintString")
+        PrintString.pin("self", "/Script/Engine.Default__KismetSystemLibrary")
+        PrintString.pin("InString", "PC BeginPlay")
+        PrintString.pin("bPrintToScreen", True)
+        PrintString.pin("bPrintToLog", True)
+        PrintString.pin("TextColor", "(R=1.000000,G=1.000000,B=1.000000,A=1.000000)")
+        PrintString.pin("Duration", 2.000000)
+        PrintString.pin("Key", "None")
+        Branch_0 = g.branch()
+        Sequence_1 = g.sequence()
+        Sequence_2 = g.sequence()
+        PrintString_1 = g.call("KismetSystemLibrary::PrintString")
+        PrintString_1.pin("self", "/Script/Engine.Default__KismetSystemLibrary")
+        PrintString_1.pin("InString", "PC Add IMC_Default")
+        PrintString_1.pin("bPrintToScreen", True)
+        PrintString_1.pin("bPrintToLog", True)
+        PrintString_1.pin("TextColor", "(R=1.000000,G=0.750000,B=0.250000,A=1.000000)")
+        PrintString_1.pin("Duration", 2.000000)
+        PrintString_1.pin("Key", "None")
         AddMappingContext = g.call("EnhancedInputSubsystemInterface::AddMappingContext")
         AddMappingContext.pin("MappingContext", "/Game/Input/IMC_Default.IMC_Default")
         AddMappingContext.pin("Priority", 0)
@@ -48,8 +49,15 @@ def register(bp):
         CreateWidget = g.node(type="CreateWidget")
         AddToPlayerScreen = g.call("UserWidget::AddToPlayerScreen")
         AddToPlayerScreen.pin("ZOrder", 0)
-        Sequence_AddMouseLookLog = g.sequence()
-        PrintString_AddMouseLook = _make_print(g, "PC Add IMC_MouseLook", (848, 640), color="(R=0.500000,G=0.850000,B=1.000000,A=1.000000)")
+        Sequence_3 = g.sequence()
+        PrintString_2 = g.call("KismetSystemLibrary::PrintString")
+        PrintString_2.pin("self", "/Script/Engine.Default__KismetSystemLibrary")
+        PrintString_2.pin("InString", "PC Add IMC_MouseLook")
+        PrintString_2.pin("bPrintToScreen", True)
+        PrintString_2.pin("bPrintToLog", True)
+        PrintString_2.pin("TextColor", "(R=0.500000,G=0.850000,B=1.000000,A=1.000000)")
+        PrintString_2.pin("Duration", 2.000000)
+        PrintString_2.pin("Key", "None")
         AddMappingContext_1 = g.call("EnhancedInputSubsystemInterface::AddMappingContext")
         AddMappingContext_1.pin("MappingContext", "/Game/Input/IMC_MouseLook.IMC_MouseLook")
         AddMappingContext_1.pin("Priority", 0)
@@ -69,16 +77,17 @@ def register(bp):
         Should_Use_Touch_Controls["Use Mobile Controls"] >> Branch_1.condition
 
         # Exec flow
-        ReceiveBeginPlay.then >> Sequence_BeginPlayLog.exec
-        Sequence_BeginPlayLog["then_0"] >> PrintString_BeginPlay.exec
-        Sequence_BeginPlayLog["then_1"] >> Branch_0.exec
-        Branch_0.true_ >> Sequence_0.exec
-        Sequence_0["then_0"] >> Sequence_AddDefaultLog.exec
-        Sequence_AddDefaultLog["then_0"] >> PrintString_AddDefault.exec
-        Sequence_AddDefaultLog["then_1"] >> AddMappingContext.exec
-        Sequence_0["then_1"] >> Branch_1.exec
+        ReceiveBeginPlay.then >> Sequence_0.exec
+        Sequence_0["then_0"] >> PrintString.exec
+        Sequence_0["then_1"] >> Branch_0.exec
+        Branch_0.true_ >> Sequence_1.exec
+        Sequence_1["then_0"] >> Sequence_2.exec
+        Sequence_1["then_1"] >> Branch_1.exec
+        Sequence_2["then_0"] >> PrintString_1.exec
+        Sequence_2["then_1"] >> AddMappingContext.exec
         Branch_1.true_ >> CreateWidget.exec
-        Branch_1.false_ >> Sequence_AddMouseLookLog.exec
-        Sequence_AddMouseLookLog["then_0"] >> PrintString_AddMouseLook.exec
-        Sequence_AddMouseLookLog["then_1"] >> AddMappingContext_1.exec
+        Branch_1.false_ >> Sequence_3.exec
         CreateWidget.then >> AddToPlayerScreen.exec
+        Sequence_3["then_0"] >> PrintString_2.exec
+        Sequence_3["then_1"] >> AddMappingContext_1.exec
+

@@ -1,0 +1,2 @@
+﻿flowchart TD
+  node_66B790B842B4A7A2FC4900B45768BC2B["Construction Script<br/>class=K2Node_FunctionEntry<br/>semantic=FunctionEntry<br/>id=node_66B790B842B4A7A2FC4900B45768BC2B<br/>pin.Output.then: category=exec, container=None [links=0]<br/>prop.FunctionReference=(MemberParent=&quot;/Script/CoreUObject.Class'/Script/Engine.Actor'&quot;,MemberScope=&quot;&quot;,MemberName=&quot;UserConstructionScript&quot;,MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)<br/>prop.NodeGuid=66B790B842B4A7A2FC4900B45768BC2B"]

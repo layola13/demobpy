@@ -18,60 +18,76 @@ def register(bp):
     with bp.event_graph("EventGraph") as g:
 
         # Nodes
-        BlueprintUpdateAnimation = g.event("BlueprintUpdateAnimation")
-        BlueprintInitializeAnimation = g.event("BlueprintInitializeAnimation")
-        Character = g.get_var("Character")
-        GetOwningActor = g.call("GetOwningActor")
-        DynamicCast_0 = g.cast("/Script/Engine.Character")
-        CharacterMovement = g.get_var("CharacterMovement")
-        Set_Character = g.set_var("Character")
-        Set_MovementComponent = g.set_var("MovementComponent")
-        Sequence_0 = g.sequence()
-        Set_Velocity = g.set_var("Velocity")
-        MovementComponent = g.get_var("MovementComponent")
-        Velocity = g.get_var("Velocity")
-        VSizeXY = g.call("KismetMathLibrary::VSizeXY")
+        BlueprintUpdateAnimation = g.event("BlueprintUpdateAnimation", pos=(-1264, -112))
+        BlueprintInitializeAnimation = g.event("BlueprintInitializeAnimation", pos=(-1264, -640))
+        Character = g.get_var("Character", pos=(-880, -112))
+        Character.set_extra_prop("VariableGetIsPure", "false")
+        GetOwningActor = g.call("GetOwningActor", pos=(-1216, -576))
+        DynamicCast_0 = g.cast("/Script/MoverExamples.MoverExamplesCharacter", pos=(-912, -640))
+        GetMoverComponent = g.call("MoverExamplesCharacter::GetMoverComponent", pos=(-432, -560))
+        Set_Character = g.set_var("Character", pos=(-656, -624))
+        Set_MovementComponent = g.set_var("MovementComponent", pos=(-144, -624))
+        LocomotionChooser = g.get_var("LocomotionChooser", pos=(-704, -944))
+        EvaluateChooser = g.call("ChooserFunctionLibrary::EvaluateChooser", pos=(-432, -864))
+        EvaluateChooser.pin("ObjectClass", "/Script/CoreUObject.Object")
+        Set_LocomotionDatabase_Fallback = g.set_var("LocomotionDatabase", pos=(-48, -768))
+        Set_LocomotionDatabase_Fallback.pin("LocomotionDatabase", "/Game/Characters/Mannequins/Animations/PSD_Locomotion.PSD_Locomotion")
+        DynamicCast_1 = g.cast("/Script/PoseSearch.PoseSearchDatabase", pos=(192, -848))
+        Set_LocomotionDatabase = g.set_var("LocomotionDatabase", pos=(448, -848))
+        Sequence_0 = g.sequence(pos=(-528, -112))
+        Set_Velocity = g.set_var("Velocity", pos=(144, -224))
+        MovementComponent = g.get_var("MovementComponent", pos=(-240, -176))
+        GetVelocity = g.call("MoverComponent::GetVelocity", pos=(-48, -176))
+        VSizeXY = g.call("KismetMathLibrary::VSizeXY", pos=(320, -192))
         VSizeXY.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        Set_GroundSpeed = g.set_var("GroundSpeed")
-        Set_ShouldMove = g.set_var("ShouldMove")
-        GroundSpeed = g.get_var("GroundSpeed")
-        Greater_DoubleDouble = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Set_GroundSpeed = g.set_var("GroundSpeed", pos=(528, -224))
+        Set_ShouldMove = g.set_var("ShouldMove", pos=(768, 16))
+        GroundSpeed = g.get_var("GroundSpeed", pos=(240, 64))
+        Greater_DoubleDouble = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(384, 64))
         Greater_DoubleDouble.pin("B", 0.010000)
-        BooleanAND = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator")
+        BooleanAND = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(576, 112))
         BooleanAND.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        MovementComponent_1 = g.get_var("MovementComponent")
-        GetCurrentAcceleration = g.call("CharacterMovementComponent::GetCurrentAcceleration")
-        NotEqual_VectorVector = g.call("KismetMathLibrary::NotEqual_VectorVector", node_class="K2Node_PromotableOperator")
-        Set_IsFalling = g.set_var("IsFalling")
-        MovementComponent_2 = g.get_var("MovementComponent")
-        IsFalling = g.call("NavMovementComponent::IsFalling")
-        Set_Direction = g.set_var("Direction")
-        CalculateDirection = g.call("CalculateDirection")
-        Velocity_1 = g.get_var("Velocity")
-        Character_1 = g.get_var("Character")
-        K2_GetActorRotation = g.call("Actor::K2_GetActorRotation")
-        FClamp = g.call("KismetMathLibrary::FClamp")
+        MovementComponent_1 = g.get_var("MovementComponent", pos=(-256, 144))
+        GetMovementIntent = g.call("MoverComponent::GetMovementIntent", pos=(-64, 144))
+        NotEqual_VectorVector = g.call("KismetMathLibrary::NotEqual_VectorVector", node_class="K2Node_PromotableOperator", pos=(256, 144))
+        Set_IsFalling = g.set_var("IsFalling", pos=(272, 368))
+        MovementComponent_2 = g.get_var("MovementComponent", pos=(-240, 464))
+        IsFalling = g.call("CharacterMoverComponent::IsFalling", pos=(-32, 416))
+        Set_Direction = g.set_var("Direction", pos=(2176, -224))
+        CalculateDirection = g.call("CalculateDirection", pos=(1408, -176))
+        Velocity_1 = g.get_var("Velocity", pos=(1248, -128))
+        Character_1 = g.get_var("Character", pos=(1040, -32))
+        K2_GetActorRotation = g.call("Actor::K2_GetActorRotation", pos=(1184, -80))
+        FClamp = g.call("KismetMathLibrary::FClamp", pos=(1680, -96))
         FClamp.pin("self", "/Script/Engine.Default__KismetMathLibrary")
         FClamp.pin("Min", -45.000000)
         FClamp.pin("Max", 45.000000)
-        MovementComponent_3 = g.get_var("MovementComponent")
-        bOrientRotationToMovement = g.get_var("bOrientRotationToMovement")
-        Select_0 = g.select()
+        Character_2 = g.get_var("Character", pos=(1409, 56))
+        bOrientRotationToMovement = g.get_var("bOrientRotationToMovement", pos=(1617, 56))
+        bOrientRotationToMovement.set_extra_prop("VariableKind", "Member")
+        bOrientRotationToMovement.set_extra_prop("VariableOwnerClass", "/Script/MoverExamples.MoverExamplesCharacter")
+        bOrientRotationToMovement.set_extra_prop("VariableScope", "External")
+        bOrientRotationToMovement.set_extra_prop("VariableType", "bool")
+        Select_0 = g.select(pos=(1936, -160))
 
         # Data flow
         GetOwningActor.result >> DynamicCast_0.Object
-        DynamicCast_0.AsCharacter >> Set_Character.Character
-        CharacterMovement.value >> Set_MovementComponent.MovementComponent
-        Set_Character.Output_Get >> CharacterMovement.self_
+        DynamicCast_0["AsMover Examples Character"] >> Set_Character.Character
+        Set_Character.Output_Get >> GetMoverComponent.self_
+        Set_Character.Output_Get >> EvaluateChooser.ContextObject
+        GetMoverComponent.result >> Set_MovementComponent.MovementComponent
+        LocomotionChooser.value >> EvaluateChooser.ChooserTable
+        EvaluateChooser.result >> DynamicCast_1.Object
+        DynamicCast_1["AsPose Search Database"] >> Set_LocomotionDatabase.LocomotionDatabase
+        MovementComponent.value >> GetVelocity.self_
+        GetVelocity.result >> Set_Velocity.Velocity
         Set_Velocity.Output_Get >> VSizeXY.A
-        MovementComponent.value >> Velocity.self_
-        Velocity.value >> Set_Velocity.Velocity
         VSizeXY.result >> Set_GroundSpeed.GroundSpeed
         GroundSpeed.value >> Greater_DoubleDouble.A
         Greater_DoubleDouble.result >> BooleanAND.A
         BooleanAND.result >> Set_ShouldMove.ShouldMove
-        MovementComponent_1.value >> GetCurrentAcceleration.self_
-        GetCurrentAcceleration.result >> NotEqual_VectorVector.A
+        MovementComponent_1.value >> GetMovementIntent.self_
+        GetMovementIntent.result >> NotEqual_VectorVector.A
         NotEqual_VectorVector.result >> BooleanAND.B
         MovementComponent_2.value >> IsFalling.self_
         IsFalling.result >> Set_IsFalling.IsFalling
@@ -81,7 +97,7 @@ def register(bp):
         Character_1.value >> K2_GetActorRotation.self_
         K2_GetActorRotation.result >> CalculateDirection.BaseRotation
         FClamp.result >> Select_0["Option 1"]
-        MovementComponent_3.value >> bOrientRotationToMovement.self_
+        Character_2.value >> bOrientRotationToMovement.self_
         bOrientRotationToMovement.value >> Select_0.index
         Select_0.result >> Set_Direction.Direction
 
@@ -91,9 +107,11 @@ def register(bp):
         Character.then >> Sequence_0.exec
         DynamicCast_0.then >> Set_Character.exec
         Set_Character.then >> Set_MovementComponent.exec
+        Set_MovementComponent.then >> Set_LocomotionDatabase_Fallback.exec
+        Set_LocomotionDatabase_Fallback.then >> DynamicCast_1.exec
+        DynamicCast_1.then >> Set_LocomotionDatabase.exec
         Sequence_0["then_0"] >> Set_Velocity.exec
         Sequence_0["then_1"] >> Set_ShouldMove.exec
         Sequence_0["then_2"] >> Set_IsFalling.exec
         Set_Velocity.then >> Set_GroundSpeed.exec
         Set_GroundSpeed.then >> Set_Direction.exec
-

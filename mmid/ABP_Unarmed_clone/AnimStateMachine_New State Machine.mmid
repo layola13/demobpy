@@ -1,0 +1,2 @@
+﻿flowchart TD
+  node_4CFAC67D4F565DAAE891C2A4A679C169["New State Machine<br/>class=AnimStateEntryNode<br/>semantic=AnimStateEntryNode<br/>id=node_4CFAC67D4F565DAAE891C2A4A679C169<br/>pin.Output.Entry: category=exec, container=None [links=0]<br/>prop.NodeGuid=4CFAC67D4F565DAAE891C2A4A679C169"]

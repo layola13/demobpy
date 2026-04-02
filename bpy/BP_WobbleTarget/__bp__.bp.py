@@ -25,11 +25,15 @@ bp = Blueprint(
 
 # ── Variables ───────────────────────────────────────────
 
+# ── Class Defaults ──────────────────────────────────────
+
+# ── Inherited Component Defaults ────────────────────────
+
 # ── Components ──────────────────────────────────────────
-bp.component("DefaultSceneRoot", class_name="SceneComponent", parent="")
-bp.component("Dummy", class_name="StaticMeshComponent", parent="")
-bp.component("PhysicsConstraint", class_name="PhysicsConstraintComponent", parent="")
-bp.component("BasePlate", class_name="StaticMeshComponent", parent="")
+bp.component("DefaultSceneRoot", class_name="SceneComponent", parent="", properties={"Mobility": "Static"})
+bp.component("Dummy", class_name="StaticMeshComponent", parent="DefaultSceneRoot", properties={"StaticMesh": "/Game/LevelPrototyping/Interactable/Target/Assets/SM_TargetBaseMesh.SM_TargetBaseMesh", "BodyInstance": "(ObjectType=ECC_PhysicsBody,CollisionProfileName=\"PhysicsActor\",bSimulatePhysics=True)", "RelativeLocation": "(X=-0.000000,Y=0.000000,Z=13.692373)"})
+bp.component("PhysicsConstraint", class_name="PhysicsConstraintComponent", parent="DefaultSceneRoot", properties={"ConstraintInstance": "(ProfileInstance=(ConeLimit=(Swing1Motion=ACM_Limited,Swing2Motion=ACM_Limited),TwistLimit=(TwistMotion=ACM_Limited),AngularDrive=(TwistDrive=(Stiffness=100.000000),SwingDrive=(Stiffness=100.000000),SlerpDrive=(Stiffness=100.000000,bEnablePositionDrive=True))))"})
+bp.component("BasePlate", class_name="StaticMeshComponent", parent="DefaultSceneRoot", properties={"StaticMesh": "/Game/LevelPrototyping/Meshes/SM_Cylinder.SM_Cylinder", "BodyInstance": "(LinearDamping=16.000000,AngularDamping=1.000000)", "RelativeLocation": "(X=-0.000001,Y=0.000000,Z=0.000000)", "RelativeScale3D": "(X=1.000000,Y=1.000000,Z=0.100000)"})
 
 # ── Interfaces ──────────────────────────────────────────
 

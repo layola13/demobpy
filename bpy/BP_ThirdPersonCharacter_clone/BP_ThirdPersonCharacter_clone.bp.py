@@ -1158,7 +1158,7 @@ bp = json.loads(r'''{
 						"SlotNodeName": "DefaultSlot",
 						"BlendInTime": "0.250000",
 						"BlendOutTime": "0.250000",
-						"InPlayRate": "1.0",
+						"InPlayRate": "1.000000",
 						"LoopCount": "1",
 						"BlendOutTriggerTime": "-1.000000",
 						"InTimeToStartMontageAt": "0.000000"

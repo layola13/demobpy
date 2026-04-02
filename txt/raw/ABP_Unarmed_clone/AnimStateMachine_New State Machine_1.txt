@@ -1,0 +1,4 @@
+﻿Begin Object Class=/Script/AnimGraph.AnimStateEntryNode Name="AnimStateEntryNode_0" ExportPath="/Script/AnimGraph.AnimStateEntryNode'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimGraph.AnimGraphNode_StateMachine_3.New State Machine_1.AnimStateEntryNode_0'"
+   NodeGuid=86AEFDAD4D4695A1CBD9D68210311C74
+   CustomProperties Pin (PinId=CE024F814C31B8D23D1589B0D994EF24,PinName="Entry",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PinType.bSerializeAsSinglePrecisionFloat=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object

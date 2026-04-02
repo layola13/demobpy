@@ -28,13 +28,17 @@ bp.var("Velocity", "struct/Vector", container="single", default="0.000000,0.0000
 bp.var("Color Target", "struct/LinearColor", container="single", default="(R=1.000000,G=1.000000,B=1.000000,A=1.000000)")
 bp.var("Exclusion Tag", "name", container="single", default="Dead")
 
+# ── Class Defaults ──────────────────────────────────────
+
+# ── Inherited Component Defaults ────────────────────────
+
 # ── Components ──────────────────────────────────────────
 bp.component("DefaultSceneRoot", class_name="SceneComponent", parent="")
-bp.component("Cylinder", class_name="StaticMeshComponent", parent="")
-bp.component("Sphere", class_name="SphereComponent", parent="")
-bp.component("NS_JumpDemo", class_name="NiagaraComponent", parent="")
-bp.component("PointLight", class_name="PointLightComponent", parent="")
-bp.component("Cylinder1", class_name="StaticMeshComponent", parent="")
+bp.component("Cylinder", class_name="StaticMeshComponent", parent="DefaultSceneRoot", properties={"StaticMesh": "/Game/LevelPrototyping/Meshes/SM_Cylinder.SM_Cylinder", "RelativeScale3D": "(X=1.755000,Y=1.755000,Z=0.025000)"})
+bp.component("Sphere", class_name="SphereComponent", parent="DefaultSceneRoot", properties={"SphereRadius": 77.437134})
+bp.component("NS_JumpDemo", class_name="NiagaraComponent", parent="DefaultSceneRoot", properties={"Asset": "/Game/LevelPrototyping/Interactable/JumpPad/Assets/NS_JumpPad.NS_JumpPad", "OverrideParameters": "(UserParameterRedirects=(((Name=\"Color\",TypeDefHandle=(RegisteredTypeIndex=102)), (Name=\"User.Color\",TypeDefHandle=(RegisteredTypeIndex=102)))),SortedParameterOffsets=((Offset=0,Name=\"User.Color\",TypeDefHandle=(RegisteredTypeIndex=102))),ParameterData=(0,0,0,0,206,197,191,61,176,170,30,63,0,0,0,64))", "RelativeLocation": "(X=0.000000,Y=0.000000,Z=6.492067)"})
+bp.component("PointLight", class_name="PointLightComponent", parent="DefaultSceneRoot", properties={"SourceRadius": 72.0, "AttenuationRadius": 322.276154, "Intensity": 300.0, "CastShadows": False, "RelativeLocation": "(X=0.000000,Y=-0.000000,Z=44.909447)"})
+bp.component("Cylinder1", class_name="StaticMeshComponent", parent="DefaultSceneRoot", properties={"StaticMesh": "/Game/LevelPrototyping/Meshes/SM_Cylinder.SM_Cylinder", "RelativeLocation": "(X=0.000001,Y=0.000000,Z=-0.757644)", "RelativeScale3D": "(X=1.300000,Y=1.300000,Z=0.064667)"})
 
 # ── Interfaces ──────────────────────────────────────────
 

@@ -1,0 +1,52 @@
+﻿# BP_ChooserCall_Test Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BP_ChooserCall_Test"
+  parent_class: "Actor"
+  generated_class: "/Game/Blueprints/BP_ChooserCall_Test.BP_ChooserCall_Test_C"
+  asset_path: "/Game/Blueprints/BP_ChooserCall_Test.BP_ChooserCall_Test"
+components:
+  -
+    name: "DefaultSceneRoot"
+    cpp_type: "USceneComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USceneComponent> DefaultSceneRoot = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USceneComponent>(TEXT(\"DefaultSceneRoot\"));"
+    attachment: "RootComponent"
+variables:
+  []
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/Blueprints/BP_ChooserCall_Test.Default__BP_ChooserCall_Test_C"
+  generated_class_properties:
+    -
+      name: "DefaultSceneRoot"
+      cpp_type: "USceneComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/Blueprints/BP_ChooserCall_Test.BP_ChooserCall_Test_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  -
+    function: "ReceiveActorBeginOverlap"
+    cpp_equivalent: "ReceiveActorBeginOverlap()"
+  -
+    function: "ReceiveBeginPlay"
+    cpp_equivalent: "BeginPlay()"
+  -
+    function: "ReceiveTick"
+    cpp_equivalent: "Tick(float DeltaSeconds)"

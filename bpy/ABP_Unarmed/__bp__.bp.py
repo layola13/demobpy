@@ -24,15 +24,19 @@ bp = Blueprint(
 )
 
 # ── Variables ───────────────────────────────────────────
-bp.var("Character", "object/Character", container="single", default="None")
-bp.var("MovementComponent", "object/CharacterMovementComponent", container="single", default="None")
+bp.var("Character", "object/MoverExamplesCharacter", container="single", default="None")
+bp.var("MovementComponent", "object/CharacterMoverComponent", container="single", default="None")
 bp.var("Velocity", "struct/Vector", container="single", default="0.000000,0.000000,0.000000")
 bp.var("GroundSpeed", "real/double", container="single", default="0.000000")
 bp.var("Direction", "real/double", container="single", default="0.000000")
 bp.var("ShouldMove", "bool", container="single", default="False")
 bp.var("IsFalling", "bool", container="single", default="False")
+bp.var("LocomotionDatabase", "object/PoseSearchDatabase", container="single", default="None")
+bp.var("LocomotionChooser", "object/ChooserTable", container="single", default="None")
 
 # ── Class Defaults ──────────────────────────────────────
+bp.default("TargetSkeleton", "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin")
+bp.default("PreviewSkeletalMesh", "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple")
 
 # ── Inherited Component Defaults ────────────────────────
 
@@ -45,4 +49,3 @@ bp.var("IsFalling", "bool", container="single", default="False")
 bp.build()
 for _graph_module in _GRAPH_MODULES:
     _graph_module.register(bp)
-

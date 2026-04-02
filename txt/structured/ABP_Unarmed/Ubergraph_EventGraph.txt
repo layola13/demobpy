@@ -5,7 +5,7 @@
   outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed"
   kind: "Ubergraph"
   schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
-  node_count: 42
+  node_count: 44
 graph_reflected_properties:
   -
     name: "bEditable"
@@ -34,7 +34,7 @@ graph_reflected_properties:
     owner: "/Script/Engine.EdGraph"
     property_flags: "None, raw=0x114000800000200"
     array_dim: 1
-    value: ""
+    value: "(\"/Script/BlendStackEditor.AnimationBlendStackGraph'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0'\")"
   -
     name: "GraphGuid"
     cpp_type: "FGuid"
@@ -4252,7 +4252,7 @@ nodes:
         orphaned: false
       -
         name: "ErrorTolerance"
-        pin_id: "33297B50-4C69-BB46-74B0-87AF6707252D"
+        pin_id: "AD333FC9-4BCC-FB1F-65D5-EAB773A46CFD"
         direction: "Input"
         type: "category=None, container=None"
         tool_tip: ""
@@ -9235,6 +9235,1305 @@ nodes:
         property_flags: "None, raw=0x18001040000200"
         array_dim: 1
         value: "DAA123E34EE8FE97E7ECE1A035FBDB63"
+  -
+    id: "node_253D1DB240002A7832CA478576D31EFE"
+    node_guid: "253D1DB2-4000-2A78-32CA-478576D31EFE"
+    name: "AnimGraphNode_PoseSearchHistoryCollector_0"
+    class: "/Script/PoseSearchEditor.AnimGraphNode_PoseSearchHistoryCollector"
+    semantic_type: "AnimGraphNode_PoseSearchHistoryCollector"
+    title: "Pose History"
+    comment: ""
+    outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph"
+    enabled_state: "Enabled"
+    advanced_pin_display: 0
+    node_pos_x: -1000
+    node_pos_y: 0
+    pin_count: 3
+    anim_graph_node:
+      blueprint_usage: "NoProperties"
+      tag: "None"
+      initial_update_function:
+        name: "None"
+        guid: "None"
+        parent_class: "None"
+        parent_package: "None"
+        scope_name: ""
+        self_context: false
+        local_scope: false
+        deprecated: false
+      become_relevant_function:
+        name: "None"
+        guid: "None"
+        parent_class: "None"
+        parent_package: "None"
+        scope_name: ""
+        self_context: false
+        local_scope: false
+        deprecated: false
+      update_function:
+        name: "None"
+        guid: "None"
+        parent_class: "None"
+        parent_package: "None"
+        scope_name: ""
+        self_context: false
+        local_scope: false
+        deprecated: false
+      always_dynamic_properties:
+        []
+      optional_pins:
+        -
+          property_name: "Source"
+          friendly_name: "Source"
+          tooltip: ""
+          category_name: "Links"
+          show_pin: true
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "PoseCount"
+          friendly_name: "Pose Count"
+          tooltip: "The maximum amount of poses that can be stored"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "SamplingInterval"
+          friendly_name: "Sampling Interval"
+          tooltip: "how often in seconds poses are collected (if 0, it will collect every update)"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "CollectedBones"
+          friendly_name: "Collected Bones"
+          tooltip: ""
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "CollectedCurves"
+          friendly_name: "Collected Curves"
+          tooltip: ""
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bResetOnBecomingRelevant"
+          friendly_name: "Reset on Becoming Relevant"
+          tooltip: "Reset the pose history if it has become relevant to the graph after not being updated on previous frames."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bStoreScales"
+          friendly_name: "Store Scales"
+          tooltip: "if true pose scales will be cached, otherwise implied to be unitary scales"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "RootBoneRecoveryTime"
+          friendly_name: "Root Bone Recovery Time"
+          tooltip: "time in seconds to recover to the reference skeleton root bone transform by RootBoneTranslationRecoveryRatio and RootBoneRotationRecoveryRatio\nfrom any eventual root bone modification. if zero the behaviour will be disabled\nExperimental, this feature might be removed without warning, not for production use"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "RootBoneTranslationRecoveryRatio"
+          friendly_name: "Root Bone Translation Recovery Ratio"
+          tooltip: "ratio to recover to the reference skeleton root bone translation from any eventual root bone modification. zero for no recovery, 1 for full recovery"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "RootBoneRotationRecoveryRatio"
+          friendly_name: "Root Bone Rotation Recovery Ratio"
+          tooltip: "ratio to recover to the reference skeleton root bone rotation from any eventual root bone modification. zero for no recovery, 1 for full recovery"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "DebugColor"
+          friendly_name: "Debug Color"
+          tooltip: ""
+          category_name: "Debug"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bGenerateTrajectory"
+          friendly_name: "Generate Trajectory"
+          tooltip: "if true Trajectory the pose history node will generate the trajectory using the TrajectoryData parameters instead of relying on the input Trajectory\nExperimental, this feature might be removed without warning, not for production use"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "TransformTrajectory"
+          friendly_name: "Trajectory"
+          tooltip: "Input Trajectory samples for pose search queries in Motion Matching. These are expected to be in the world space of the SkeletalMeshComponent.\nthe trajectory sample with AccumulatedSeconds equals to zero (Trajectory.Samples[i].AccumulatedSeconds) is the sample of the previous frame of simulation (since MM works by matching the previous character pose)"
+          category_name: "Settings"
+          show_pin: true
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "TrajectorySpeedMultiplier"
+          friendly_name: "Trajectory Speed Multiplier"
+          tooltip: "Input Trajectory velocity will be multiplied by TrajectorySpeedMultiplier: values below 1 will result in selecting animation slower than requested from the original Trajectory"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "TrajectoryHistoryCount"
+          friendly_name: "Trajectory History Count"
+          tooltip: "if bGenerateTrajectory is true, this is the number of trajectory past (collected) samples"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "TrajectoryPredictionCount"
+          friendly_name: "Trajectory Prediction Count"
+          tooltip: "if bGenerateTrajectory is true, this is the number of trajectory future (prediction) samples"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "PredictionSamplingInterval"
+          friendly_name: "Prediction Sampling Interval"
+          tooltip: "if bGenerateTrajectory is true, this is the sampling interval between trajectory future (prediction) samples"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "TrajectoryData"
+          friendly_name: "Trajectory Data"
+          tooltip: "if bGenerateTrajectory is true, TrajectoryData contains the tuning parameters to generate the trajectory"
+          category_name: "Experimental"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+    sub_graphs:
+      []
+    pins:
+      -
+        name: "Source"
+        pin_id: "DD25520F-4483-6BBB-663D-8FB7A9507DD5"
+        direction: "Input"
+        type: "category=struct, subcategory_object=/Script/Engine.PoseLink, container=None"
+        tool_tip: "Source\nPose Link Structure"
+        default_value: "(LinkID=-1,SourceLinkID=-1)"
+        autogenerated_default_value: "(LinkID=-1,SourceLinkID=-1)"
+        default_object: "None"
+        default_text_value: ""
+        source_index: -1
+        is_exec: false
+        has_parent_pin: false
+        reference_passthrough: false
+        friendly_name: "Source"
+        persistent_guid: "None"
+        hidden: false
+        not_connectable: false
+        advanced_view: false
+        default_value_read_only: false
+        default_value_ignored: false
+        orphaned: false
+      -
+        name: "TransformTrajectory"
+        pin_id: "A73A59E4-4527-26FC-242A-A48AEEABD431"
+        direction: "Input"
+        type: "category=struct, subcategory_object=/Script/Engine.TransformTrajectory, container=None"
+        tool_tip: "Trajectory\nTransform Trajectory Structure\n\nInput Trajectory samples for pose search queries in Motion Matching. These are expected to be in the world space of the SkeletalMeshComponent.\nthe trajectory sample with AccumulatedSeconds equals to zero (Trajectory.Samples[i].AccumulatedSeconds) is the sample of the previous frame of simulation (since MM works by matching the previous character pose)"
+        default_value: "(Samples=)"
+        autogenerated_default_value: "(Samples=)"
+        default_object: "None"
+        default_text_value: ""
+        source_index: -1
+        is_exec: false
+        has_parent_pin: false
+        reference_passthrough: false
+        friendly_name: "Trajectory"
+        persistent_guid: "None"
+        hidden: false
+        not_connectable: false
+        advanced_view: false
+        default_value_read_only: false
+        default_value_ignored: false
+        orphaned: false
+      -
+        name: "Pose"
+        pin_id: "E0F0FF96-4CC6-040E-B2CD-CF921A2327E4"
+        direction: "Output"
+        type: "category=struct, subcategory_object=/Script/Engine.PoseLink, container=None"
+        tool_tip: ""
+        default_value: ""
+        autogenerated_default_value: ""
+        default_object: "None"
+        default_text_value: ""
+        source_index: -1
+        is_exec: false
+        has_parent_pin: false
+        reference_passthrough: false
+        friendly_name: ""
+        persistent_guid: "None"
+        hidden: false
+        not_connectable: false
+        advanced_view: false
+        default_value_read_only: false
+        default_value_ignored: false
+        orphaned: false
+    reflected_properties:
+      -
+        name: "Node"
+        cpp_type: "FAnimNode_PoseSearchHistoryCollector"
+        owner: "/Script/PoseSearchEditor.AnimGraphNode_PoseSearchHistoryCollector"
+        property_flags: "Edit, raw=0x40000000000001"
+        array_dim: 1
+        value: "(Source=(LinkID=-1,SourceLinkID=-1),PoseCount=2,SamplingInterval=0.040000,CollectedBones=,CollectedCurves=,bResetOnBecomingRelevant=True,bStoreScales=False,RootBoneRecoveryTime=0.000000,RootBoneTranslationRecoveryRatio=1.000000,RootBoneRotationRecoveryRatio=1.000000,DebugColor=(R=1.000000,G=0.000000,B=0.000000,A=1.000000),bGenerateTrajectory=False,TrajectorySpeedMultiplier=1.000000,TrajectoryHistoryCount=10,TrajectoryPredictionCount=8,PredictionSamplingInterval=0.400000,TrajectoryData=(RotateTowardsMovementSpeed=10.000000,MaxControllerYawRate=70.000000,BendVelocityTowardsAcceleration=0.000000,bUseSpeedRemappingCurve=False,SpeedRemappingCurve=(EditorCurveData=(Keys=,DefaultValue=340282346638528859811704183484516925440.000000,PreInfinityExtrap=RCCE_Constant,PostInfinityExtrap=RCCE_Constant),ExternalCurve=None),bUseAccelerationRemappingCurve=False,AccelerationRemappingCurve=(EditorCurveData=(Keys=,DefaultValue=340282346638528859811704183484516925440.000000,PreInfinityExtrap=RCCE_Constant,PostInfinityExtrap=RCCE_Constant),ExternalCurve=None)),InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
+      -
+        name: "ShowPinForProperties"
+        cpp_type: "TArray"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x10000000000241"
+        array_dim: 1
+        value: "((PropertyName=\"Source\",PropertyFriendlyName=\"Source\",CategoryName=\"Links\",bShowPin=True),(PropertyName=\"PoseCount\",PropertyFriendlyName=\"Pose Count\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:PoseCount\", \"The maximum amount of poses that can be stored\"),CategoryName=\"Settings\"),(PropertyName=\"SamplingInterval\",PropertyFriendlyName=\"Sampling Interval\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:SamplingInterval\", \"how often in seconds poses are collected (if 0, it will collect every update)\"),CategoryName=\"Settings\"),(PropertyName=\"CollectedBones\",PropertyFriendlyName=\"Collected Bones\",CategoryName=\"Settings\"),(PropertyName=\"CollectedCurves\",PropertyFriendlyName=\"Collected Curves\",CategoryName=\"Settings\"),(PropertyName=\"bResetOnBecomingRelevant\",PropertyFriendlyName=\"Reset on Becoming Relevant\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:bResetOnBecomingRelevant\", \"Reset the pose history if it has become relevant to the graph after not being updated on previous frames.\"),CategoryName=\"Settings\"),(PropertyName=\"bStoreScales\",PropertyFriendlyName=\"Store Scales\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:bStoreScales\", \"if true pose scales will be cached, otherwise implied to be unitary scales\"),CategoryName=\"Settings\"),(PropertyName=\"RootBoneRecoveryTime\",PropertyFriendlyName=\"Root Bone Recovery Time\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:RootBoneRecoveryTime\", \"time in seconds to recover to the reference skeleton root bone transform by RootBoneTranslationRecoveryRatio and RootBoneRotationRecoveryRatio\nfrom any eventual root bone modification. if zero the behaviour will be disabled\nExperimental, this feature might be removed without warning, not for production use\"),CategoryName=\"Experimental\"),(PropertyName=\"RootBoneTranslationRecoveryRatio\",PropertyFriendlyName=\"Root Bone Translation Recovery Ratio\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:RootBoneTranslationRecoveryRatio\", \"ratio to recover to the reference skeleton root bone translation from any eventual root bone modification. zero for no recovery, 1 for full recovery\"),CategoryName=\"Experimental\"),(PropertyName=\"RootBoneRotationRecoveryRatio\",PropertyFriendlyName=\"Root Bone Rotation Recovery Ratio\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:RootBoneRotationRecoveryRatio\", \"ratio to recover to the reference skeleton root bone rotation from any eventual root bone modification. zero for no recovery, 1 for full recovery\"),CategoryName=\"Experimental\"),(PropertyName=\"DebugColor\",PropertyFriendlyName=\"Debug Color\",CategoryName=\"Debug\"),(PropertyName=\"bGenerateTrajectory\",PropertyFriendlyName=\"Generate Trajectory\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:bGenerateTrajectory\", \"if true Trajectory the pose history node will generate the trajectory using the TrajectoryData parameters instead of relying on the input Trajectory\nExperimental, this feature might be removed without warning, not for production use\"),CategoryName=\"Experimental\"),(PropertyName=\"TransformTrajectory\",PropertyFriendlyName=\"Trajectory\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:TransformTrajectory\", \"Input Trajectory samples for pose search queries in Motion Matching. These are expected to be in the world space of the SkeletalMeshComponent.\nthe trajectory sample with AccumulatedSeconds equals to zero (Trajectory.Samples[i].AccumulatedSeconds) is the sample of the previous frame of simulation (since MM works by matching the previous character pose)\"),CategoryName=\"Settings\",bShowPin=True,bCanToggleVisibility=True),(PropertyName=\"TrajectorySpeedMultiplier\",PropertyFriendlyName=\"Trajectory Speed Multiplier\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:TrajectorySpeedMultiplier\", \"Input Trajectory velocity will be multiplied by TrajectorySpeedMultiplier: values below 1 will result in selecting animation slower than requested from the original Trajectory\"),CategoryName=\"Experimental\",bCanToggleVisibility=True),(PropertyName=\"TrajectoryHistoryCount\",PropertyFriendlyName=\"Trajectory History Count\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:TrajectoryHistoryCount\", \"if bGenerateTrajectory is true, this is the number of trajectory past (collected) samples\"),CategoryName=\"Experimental\"),(PropertyName=\"TrajectoryPredictionCount\",PropertyFriendlyName=\"Trajectory Prediction Count\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:TrajectoryPredictionCount\", \"if bGenerateTrajectory is true, this is the number of trajectory future (prediction) samples\"),CategoryName=\"Experimental\"),(PropertyName=\"PredictionSamplingInterval\",PropertyFriendlyName=\"Prediction Sampling Interval\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:PredictionSamplingInterval\", \"if bGenerateTrajectory is true, this is the sampling interval between trajectory future (prediction) samples\"),CategoryName=\"Experimental\"),(PropertyName=\"TrajectoryData\",PropertyFriendlyName=\"Trajectory Data\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_PoseSearchHistoryCollector_Base:TrajectoryData\", \"if bGenerateTrajectory is true, TrajectoryData contains the tuning parameters to generate the trajectory\"),CategoryName=\"Experimental\"))"
+      -
+        name: "PropertyBindings"
+        cpp_type: "TMap"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "None, raw=0x10000020000000"
+        array_dim: 1
+        value: "()"
+      -
+        name: "AlwaysDynamicProperties"
+        cpp_type: "TSet"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "None, raw=0x10000000000200"
+        array_dim: 1
+        value: "()"
+      -
+        name: "BlueprintUsage"
+        cpp_type: "EBlueprintUsage"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Transient, raw=0x18001040002200"
+        array_dim: 1
+        value: "NoProperties"
+      -
+        name: "InitialUpdateFunction"
+        cpp_type: "FMemberReference"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x10000000000001"
+        array_dim: 1
+        value: "(MemberParent=None,MemberScope=\"\",MemberName=\"\",MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)"
+      -
+        name: "BecomeRelevantFunction"
+        cpp_type: "FMemberReference"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x10000000000001"
+        array_dim: 1
+        value: "(MemberParent=None,MemberScope=\"\",MemberName=\"\",MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)"
+      -
+        name: "UpdateFunction"
+        cpp_type: "FMemberReference"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x10000000000001"
+        array_dim: 1
+        value: "(MemberParent=None,MemberScope=\"\",MemberName=\"\",MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)"
+      -
+        name: "Binding"
+        cpp_type: "TObjectPtr<UAnimGraphNodeBinding>"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, InstancedReference, raw=0x14E001000080209"
+        array_dim: 1
+        value: "/Script/AnimGraph.AnimGraphNodeBinding_Base'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_PoseSearchHistoryCollector_0.AnimGraphNodeBinding_Base_0'"
+      -
+        name: "Tag"
+        cpp_type: "FName"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x48001040000201"
+        array_dim: 1
+        value: "None"
+      -
+        name: "DeprecatedPins"
+        cpp_type: "TArray"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x114000000000200"
+        array_dim: 1
+        value: ""
+      -
+        name: "NodeWidth"
+        cpp_type: "int32"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001040000200"
+        array_dim: 1
+        value: "0"
+      -
+        name: "NodeHeight"
+        cpp_type: "int32"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001040000200"
+        array_dim: 1
+        value: "0"
+      -
+        name: "EnabledState"
+        cpp_type: "ENodeEnabledState"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001040000200"
+        array_dim: 1
+        value: "Enabled"
+      -
+        name: "bDisplayAsDisabled"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001000000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bUserSetEnabledState"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001000000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bIsNodeEnabled"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001820000000"
+        array_dim: 1
+        value: "True"
+      -
+        name: "bCanResizeNode"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001800000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bIsIntermediateNode"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001000000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bHasCompilerMessage"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001000000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bCommentBubbleMakeVisible"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "Transient, raw=0x18001800002000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bCanRenameNode"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001800000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "NodeGuid"
+        cpp_type: "FGuid"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001040000200"
+        array_dim: 1
+        value: "253D1DB240002A7832CA478576D31EFE"
+  -
+    id: "node_CAA9338B4046DCB5667F11BBDA8EACA0"
+    node_guid: "CAA9338B-4046-DCB5-667F-11BBDA8EACA0"
+    name: "AnimGraphNode_MotionMatching_0"
+    class: "/Script/PoseSearchEditor.AnimGraphNode_MotionMatching"
+    semantic_type: "AnimGraphNode_MotionMatching"
+    title: "Motion Matching"
+    comment: ""
+    outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph"
+    enabled_state: "Enabled"
+    advanced_pin_display: 0
+    node_pos_x: -700
+    node_pos_y: 0
+    pin_count: 2
+    anim_graph_node:
+      blueprint_usage: "NoProperties"
+      tag: "None"
+      initial_update_function:
+        name: "None"
+        guid: "None"
+        parent_class: "None"
+        parent_package: "None"
+        scope_name: ""
+        self_context: false
+        local_scope: false
+        deprecated: false
+      become_relevant_function:
+        name: "None"
+        guid: "None"
+        parent_class: "None"
+        parent_package: "None"
+        scope_name: ""
+        self_context: false
+        local_scope: false
+        deprecated: false
+      update_function:
+        name: "None"
+        guid: "None"
+        parent_class: "None"
+        parent_package: "None"
+        scope_name: ""
+        self_context: false
+        local_scope: false
+        deprecated: false
+      always_dynamic_properties:
+        []
+      optional_pins:
+        -
+          property_name: "BlendWeight"
+          friendly_name: "Blend Weight"
+          tooltip: "Last encountered blendweight for this node"
+          category_name: "DoNotEdit"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "InternalTimeAccumulator"
+          friendly_name: "Internal Time Accumulator"
+          tooltip: "Accumulated time used to reference the asset in this node"
+          category_name: "DoNotEdit"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bShouldFilterNotifies"
+          friendly_name: "Should Filter Notifies"
+          tooltip: "Flag that determines if any notifies from originating from an anim player samples should be filtered or not."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "StitchDatabase"
+          friendly_name: "Stitch Database"
+          tooltip: "database used to search for an animation stitch to use as blend"
+          category_name: "Stitch|Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "StitchBlendTime"
+          friendly_name: "Stitch Blend Time"
+          tooltip: "blend time in seconds used to blend into and out from a stitch animation"
+          category_name: "Stitch|Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "StitchBlendMaxCost"
+          friendly_name: "Stitch Blend Max Cost"
+          tooltip: "if the cost from searching StitchDatabase is above StitchBlendMaxCost, blend stack will perform a regular blend,\nand not using the returned stitch animation as blend"
+          category_name: "Stitch|Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "MaxActiveBlends"
+          friendly_name: "Max Active Blends"
+          tooltip: "Number of max active blending animation in the blend stack. If MaxActiveBlends is zero then blend stack is disabled"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bStoreBlendedPose"
+          friendly_name: "Store Blended Pose"
+          tooltip: "if the number of requested blends is higher than MaxActiveBlends, blend stack will blend and accumulate\ninto a stored pose all the overflowing animations. if bStoreBlendedPose is false, the memory to store the pose will be saved,\nbut once reached the MaxActiveBlends, blendstack will start discarding animations, potentially resulting in animation pops"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "NotifyRecencyTimeOut"
+          friendly_name: "Notify Recency Time Out"
+          tooltip: "Window of time after firing a notify that any instance of the same notify will be filtered out."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "MaxBlendInTimeToOverrideAnimation"
+          friendly_name: "Max Blend in Time to Override Animation"
+          tooltip: "if the most relevant (recently added) animation is within MaxBlendInTimeToOverrideAnimation, the new requested blend will take its spot\notherwise a new blended will be added to the stack"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "PlayerDepthBlendInTimeMultiplier"
+          friendly_name: "Player Depth Blend in Time Multiplier"
+          tooltip: "AnimPlayers blend in timer will be incremented PlayerDepthBlendInTimeMultiplier times faster on a deeper blend"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "BlendParameters"
+          friendly_name: "Blend Parameters"
+          tooltip: "requested blend space blend parameters (if AnimationAsset is a blend space)"
+          category_name: "Blendspace"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "BlendParametersDeltaThreshold"
+          friendly_name: "Blend Parameters Delta Threshold"
+          tooltip: "Use this to define a threshold to trigger a new blend when blendspace xy input pins change.\nBy default, any delta will trigger a blend."
+          category_name: "Blendspace"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "GroupName"
+          friendly_name: "Group Name"
+          tooltip: "The group name that we synchronize with (NAME_None if it is not part of any group). Note that\nthis is the name of the group used to sync the output of this node - it will not force\nsyncing of animations contained by it."
+          category_name: "Sync"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "GroupRole"
+          friendly_name: "Group Role"
+          tooltip: "The role this node can assume within the group (ignored if GroupName is not set). Note\nthat this is the role of the output of this node, not of animations contained by it."
+          category_name: "Sync"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bOverridePositionWhenJoiningSyncGroupAsLeader"
+          friendly_name: "Override Position when Joining Sync Group as Leader"
+          tooltip: "When enabled, acting as the leader, and using marker-based sync, this asset player will not sync to the previous leader's sync position when joining a sync group and before becoming the leader but instead force everyone else to match its position."
+          category_name: "Sync"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "BlendspaceUpdateMode"
+          friendly_name: "Blendspace Update Mode"
+          tooltip: "How we should update individual blend space parameters. See dropdown options tooltips."
+          category_name: "Blendspace"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "Method"
+          friendly_name: "Method"
+          tooltip: "How this node will synchronize with other animations. Note that this determines how the output\nof this node is used for synchronization, not of animations contained by it."
+          category_name: "Sync"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bIgnoreForRelevancyTest"
+          friendly_name: "Ignore for Relevancy Test"
+          tooltip: "If true, \"Relevant anim\" nodes that look for the highest weighted animation in a state will ignore this node"
+          category_name: "Relevancy"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "Database"
+          friendly_name: "Database"
+          tooltip: "The database to search. This can be overridden by Anim Node Functions such as \"On Become Relevant\" and \"On Update\" via SetDatabaseToSearch/SetDatabasesToSearch."
+          category_name: "Settings"
+          show_pin: true
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "BlendTime"
+          friendly_name: "Blend Time"
+          tooltip: "Time in seconds to blend out to the new pose. Uses either inertial blending, requiring an Inertialization node after this node, or the internal blend stack, if MaxActiveBlends is greater than zero."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "BlendProfile"
+          friendly_name: "Blend Profile"
+          tooltip: "Set Blend Profiles (editable in the skeleton) to determine how the blending is distributed among your character's bones. It could be used to differentiate between upper body and lower body to blend timing."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "BlendOption"
+          friendly_name: "Blend Option"
+          tooltip: "How the blend is applied over time to the bones. Common selections are linear, ease in, ease out, and ease in and out."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "PoseJumpThresholdTime"
+          friendly_name: "Pose Jump Threshold Time"
+          tooltip: "Don't jump to poses of the same segment that are within the interval this many seconds away from the continuing pose."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "PoseReselectHistory"
+          friendly_name: "Pose Reselect History"
+          tooltip: "Prevent re-selection of poses that have been selected previously within this much time (in seconds) in the past. This is across all animation segments that have been selected within this time range."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "SearchThrottleTime"
+          friendly_name: "Search Throttle Time"
+          tooltip: "Minimum amount of time to wait between searching for a new pose segment. It allows users to define how often the system searches, default for locomotion is searching every update, but you may only want to search once for other situations, like jump."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "PlayRate"
+          friendly_name: "Play Rate"
+          tooltip: "Effective range of play rate that can be applied to the animations to account for discrepancies in estimated velocity between the movement model and the animation."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "PlayRateMultiplier"
+          friendly_name: "Play Rate Multiplier"
+          tooltip: "Experimental: Multiplier applied to the play rate of the selected animation after Motion Matching State has been updated."
+          category_name: "Settings | Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bUseInertialBlend"
+          friendly_name: "Use Inertial Blend"
+          tooltip: ""
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bResetOnBecomingRelevant"
+          friendly_name: "Reset on Becoming Relevant"
+          tooltip: "Reset the motion matching selection state if it has become relevant to the graph after not being updated on previous frames."
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: false
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bShouldSearch"
+          friendly_name: "Should Search"
+          tooltip: "If set to false, the motion matching node will perform a search only if the continuing pose is invalid. This is useful if you want to stagger searches of different nodes for performance reasons"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bShouldUseCachedChannelData"
+          friendly_name: "Should Use Cached Channel Data"
+          tooltip: "If set to true, the search of multiple databases with different schemas will try to share pose features data calculated during query build\nthe idea is to be able to share as much as possible the continuing pose features vector across different schemas (and potentially improve performances)\ndefaulted to false to preserve behavior backward compatibility"
+          category_name: "Settings"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "EventToSearch"
+          friendly_name: "Event to Search"
+          tooltip: "Experimental, this feature might be removed without warning, not for production use"
+          category_name: "Settings | Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "Availabilities"
+          friendly_name: "Availabilities"
+          tooltip: "Experimental, this feature might be removed without warning, not for production use"
+          category_name: "Interaction | Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bValidateResultAgainstAvailabilities"
+          friendly_name: "Validate Result Against Availabilities"
+          tooltip: "Experimental, this feature might be removed without warning, not for production use"
+          category_name: "Interaction | Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bKeepInteractionAlive"
+          friendly_name: "Keep Interaction Alive"
+          tooltip: "Experimental, this feature might be removed without warning, not for production use"
+          category_name: "Interaction | Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "bWarpUsingRootBone"
+          friendly_name: "Warp Using Root Bone"
+          tooltip: "Experimental, this feature might be removed without warning, not for production use\nif bWarpUsingRootBone is true, warping will be calculated using the interacting actors previous frame root bone transforms (effective for setups with OffsetRootBone node allowing root bone drifting from capsule)\nif bWarpUsingRootBone is true, warping will be calculated using the previous frame root transforms (effective root motion driven for setups)"
+          category_name: "Interaction | Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "WarpingTranslationRatio"
+          friendly_name: "Warping Translation Ratio"
+          tooltip: "Experimental, this feature might be removed without warning, not for production use\namount or translation warping to apply"
+          category_name: "Interaction | Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+        -
+          property_name: "WarpingRotationRatio"
+          friendly_name: "Warping Rotation Ratio"
+          tooltip: "Experimental, this feature might be removed without warning, not for production use\namount or rotation warping to apply"
+          category_name: "Interaction | Experimental"
+          show_pin: false
+          can_toggle_visibility: true
+          property_is_customized: false
+          has_override_pin: false
+          marked_for_advanced_display: false
+          override_enabled: true
+          set_value_pin_visible: true
+          override_pin_visible: true
+    sub_graphs:
+      -
+        name: "AnimationBlendStackGraph_0"
+        path: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0"
+        class: "/Script/BlendStackEditor.AnimationBlendStackGraph"
+    pins:
+      -
+        name: "Database"
+        pin_id: "94DBBBD6-47C1-6C96-1691-DBBF40C7D204"
+        direction: "Input"
+        type: "category=object, subcategory_object=/Script/PoseSearch.PoseSearchDatabase, container=None, uobject_wrapper"
+        tool_tip: "Database\nPose Search Database Object Reference\n\nThe database to search. This can be overridden by Anim Node Functions such as \"On Become Relevant\" and \"On Update\" via SetDatabaseToSearch/SetDatabasesToSearch."
+        default_value: ""
+        autogenerated_default_value: "None"
+        default_object: "None"
+        default_text_value: ""
+        source_index: -1
+        is_exec: false
+        has_parent_pin: false
+        reference_passthrough: false
+        friendly_name: "Database"
+        persistent_guid: "None"
+        hidden: false
+        not_connectable: false
+        advanced_view: false
+        default_value_read_only: false
+        default_value_ignored: false
+        orphaned: false
+      -
+        name: "Pose"
+        pin_id: "D7176CBF-4364-2871-21C6-F7B387FAEF95"
+        direction: "Output"
+        type: "category=struct, subcategory_object=/Script/Engine.PoseLink, container=None"
+        tool_tip: ""
+        default_value: ""
+        autogenerated_default_value: ""
+        default_object: "None"
+        default_text_value: ""
+        source_index: -1
+        is_exec: false
+        has_parent_pin: false
+        reference_passthrough: false
+        friendly_name: ""
+        persistent_guid: "None"
+        hidden: false
+        not_connectable: false
+        advanced_view: false
+        default_value_read_only: false
+        default_value_ignored: false
+        orphaned: false
+    reflected_properties:
+      -
+        name: "Node"
+        cpp_type: "FAnimNode_MotionMatching"
+        owner: "/Script/PoseSearchEditor.AnimGraphNode_MotionMatching"
+        property_flags: "Edit, raw=0x40000000000001"
+        array_dim: 1
+        value: "(BlendParameters=(X=0.000000,Y=0.000000,Z=0.000000),BlendParametersDeltaThreshold=0.000000,GroupName=\"\",GroupRole=ExclusiveAlwaysLeader,bOverridePositionWhenJoiningSyncGroupAsLeader=True,BlendspaceUpdateMode=InitialOnly,Method=DoNotSync,bIgnoreForRelevancyTest=False,Database=\"/Script/PoseSearch.PoseSearchDatabase'/Game/Characters/Mannequins/Animations/PSD_Locomotion.PSD_Locomotion'\",BlendTime=0.200000,BlendProfile=None,BlendOption=Linear,PoseJumpThresholdTime=(Min=0.000000,Max=0.000000),PoseReselectHistory=0.300000,SearchThrottleTime=0.000000,PlayRate=(Min=1.000000,Max=1.000000),PlayRateMultiplier=1.000000,bUseInertialBlend=False,bResetOnBecomingRelevant=True,bShouldSearch=True,bShouldUseCachedChannelData=False,EventToSearch=(EventTag=(TagName=\"\"),TimeToEvent=0.000000,bEnablePoseFilters=False,bUsePlayRateRangeOverride=True,PlayRateRangeOverride=(Min=1.000000,Max=1.000000)),Availabilities=,bValidateResultAgainstAvailabilities=True,bKeepInteractionAlive=False,bWarpUsingRootBone=True,WarpingTranslationRatio=1.000000,WarpingRotationRatio=1.000000,OnMotionMatchingStateUpdated=(ClassName=\"\",FunctionName=\"\"),PerSampleGraphPoseLinks=,bShouldFilterNotifies=False,StitchDatabase=None,StitchBlendTime=0.100000,StitchBlendMaxCost=100.000000,MaxActiveBlends=4,bStoreBlendedPose=True,NotifyRecencyTimeOut=0.200000,MaxBlendInTimeToOverrideAnimation=0.000000,PlayerDepthBlendInTimeMultiplier=1.000000,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
+      -
+        name: "OnMotionMatchingStateUpdatedFunction"
+        cpp_type: "FMemberReference"
+        owner: "/Script/PoseSearchEditor.AnimGraphNode_MotionMatching"
+        property_flags: "Edit, raw=0x40000000000001"
+        array_dim: 1
+        value: "(MemberParent=None,MemberScope=\"\",MemberName=\"\",MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)"
+      -
+        name: "BoundGraph"
+        cpp_type: "TObjectPtr<UEdGraph>"
+        owner: "/Script/BlendStackEditor.AnimGraphNode_BlendStack_Base"
+        property_flags: "None, raw=0x14C001000000200"
+        array_dim: 1
+        value: "/Script/BlendStackEditor.AnimationBlendStackGraph'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0'"
+      -
+        name: "SyncGroup"
+        cpp_type: "FAnimationGroupReference"
+        owner: "/Script/AnimGraph.AnimGraphNode_AssetPlayerBase"
+        property_flags: "None, raw=0x10001020000000"
+        array_dim: 1
+        value: "(Method=DoNotSync,GroupName=\"\",GroupRole=CanBeLeader)"
+      -
+        name: "ShowPinForProperties"
+        cpp_type: "TArray"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x10000000000241"
+        array_dim: 1
+        value: "((PropertyName=\"BlendWeight\",PropertyFriendlyName=\"Blend Weight\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_AssetPlayerBase:BlendWeight\", \"Last encountered blendweight for this node\"),CategoryName=\"DoNotEdit\"),(PropertyName=\"InternalTimeAccumulator\",PropertyFriendlyName=\"Internal Time Accumulator\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_AssetPlayerBase:InternalTimeAccumulator\", \"Accumulated time used to reference the asset in this node\"),CategoryName=\"DoNotEdit\"),(PropertyName=\"bShouldFilterNotifies\",PropertyFriendlyName=\"Should Filter Notifies\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:bShouldFilterNotifies\", \"Flag that determines if any notifies from originating from an anim player samples should be filtered or not.\"),CategoryName=\"Settings\"),(PropertyName=\"StitchDatabase\",PropertyFriendlyName=\"Stitch Database\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:StitchDatabase\", \"database used to search for an animation stitch to use as blend\"),CategoryName=\"Stitch|Experimental\",bCanToggleVisibility=True),(PropertyName=\"StitchBlendTime\",PropertyFriendlyName=\"Stitch Blend Time\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:StitchBlendTime\", \"blend time in seconds used to blend into and out from a stitch animation\"),CategoryName=\"Stitch|Experimental\",bCanToggleVisibility=True),(PropertyName=\"StitchBlendMaxCost\",PropertyFriendlyName=\"Stitch Blend Max Cost\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:StitchBlendMaxCost\", \"if the cost from searching StitchDatabase is above StitchBlendMaxCost, blend stack will perform a regular blend,\nand not using the returned stitch animation as blend\"),CategoryName=\"Stitch|Experimental\",bCanToggleVisibility=True),(PropertyName=\"MaxActiveBlends\",PropertyFriendlyName=\"Max Active Blends\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:MaxActiveBlends\", \"Number of max active blending animation in the blend stack. If MaxActiveBlends is zero then blend stack is disabled\"),CategoryName=\"Settings\"),(PropertyName=\"bStoreBlendedPose\",PropertyFriendlyName=\"Store Blended Pose\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:bStoreBlendedPose\", \"if the number of requested blends is higher than MaxActiveBlends, blend stack will blend and accumulate\ninto a stored pose all the overflowing animations. if bStoreBlendedPose is false, the memory to store the pose will be saved,\nbut once reached the MaxActiveBlends, blendstack will start discarding animations, potentially resulting in animation pops\"),CategoryName=\"Settings\"),(PropertyName=\"NotifyRecencyTimeOut\",PropertyFriendlyName=\"Notify Recency Time Out\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:NotifyRecencyTimeOut\", \"Window of time after firing a notify that any instance of the same notify will be filtered out.\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"MaxBlendInTimeToOverrideAnimation\",PropertyFriendlyName=\"Max Blend in Time to Override Animation\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:MaxBlendInTimeToOverrideAnimation\", \"if the most relevant (recently added) animation is within MaxBlendInTimeToOverrideAnimation, the new requested blend will take its spot\notherwise a new blended will be added to the stack\"),CategoryName=\"Settings\"),(PropertyName=\"PlayerDepthBlendInTimeMultiplier\",PropertyFriendlyName=\"Player Depth Blend in Time Multiplier\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_BlendStack_Standalone:PlayerDepthBlendInTimeMultiplier\", \"AnimPlayers blend in timer will be incremented PlayerDepthBlendInTimeMultiplier times faster on a deeper blend\"),CategoryName=\"Settings\"),(PropertyName=\"BlendParameters\",PropertyFriendlyName=\"Blend Parameters\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:BlendParameters\", \"requested blend space blend parameters (if AnimationAsset is a blend space)\"),CategoryName=\"Blendspace\",bCanToggleVisibility=True),(PropertyName=\"BlendParametersDeltaThreshold\",PropertyFriendlyName=\"Blend Parameters Delta Threshold\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:BlendParametersDeltaThreshold\", \"Use this to define a threshold to trigger a new blend when blendspace xy input pins change.\nBy default, any delta will trigger a blend.\"),CategoryName=\"Blendspace\"),(PropertyName=\"GroupName\",PropertyFriendlyName=\"Group Name\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:GroupName\", \"The group name that we synchronize with (NAME_None if it is not part of any group). Note that\nthis is the name of the group used to sync the output of this node - it will not force\nsyncing of animations contained by it.\"),CategoryName=\"Sync\"),(PropertyName=\"GroupRole\",PropertyFriendlyName=\"Group Role\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:GroupRole\", \"The role this node can assume within the group (ignored if GroupName is not set). Note\nthat this is the role of the output of this node, not of animations contained by it.\"),CategoryName=\"Sync\"),(PropertyName=\"bOverridePositionWhenJoiningSyncGroupAsLeader\",PropertyFriendlyName=\"Override Position when Joining Sync Group as Leader\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:bOverridePositionWhenJoiningSyncGroupAsLeader\", \"When enabled, acting as the leader, and using marker-based sync, this asset player will not sync to the previous leader\'s sync position when joining a sync group and before becoming the leader but instead force everyone else to match its position.\"),CategoryName=\"Sync\"),(PropertyName=\"BlendspaceUpdateMode\",PropertyFriendlyName=\"Blendspace Update Mode\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:BlendspaceUpdateMode\", \"How we should update individual blend space parameters. See dropdown options tooltips.\"),CategoryName=\"Blendspace\"),(PropertyName=\"Method\",PropertyFriendlyName=\"Method\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:Method\", \"How this node will synchronize with other animations. Note that this determines how the output\nof this node is used for synchronization, not of animations contained by it.\"),CategoryName=\"Sync\"),(PropertyName=\"bIgnoreForRelevancyTest\",PropertyFriendlyName=\"Ignore for Relevancy Test\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:bIgnoreForRelevancyTest\", \"If true, \\"Relevant anim\\" nodes that look for the highest weighted animation in a state will ignore this node\"),CategoryName=\"Relevancy\",bCanToggleVisibility=True),(PropertyName=\"Database\",PropertyFriendlyName=\"Database\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:Database\", \"The database to search. This can be overridden by Anim Node Functions such as \\"On Become Relevant\\" and \\"On Update\\" via SetDatabaseToSearch/SetDatabasesToSearch.\"),CategoryName=\"Settings\",bShowPin=True,bCanToggleVisibility=True),(PropertyName=\"BlendTime\",PropertyFriendlyName=\"Blend Time\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:BlendTime\", \"Time in seconds to blend out to the new pose. Uses either inertial blending, requiring an Inertialization node after this node, or the internal blend stack, if MaxActiveBlends is greater than zero.\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"BlendProfile\",PropertyFriendlyName=\"Blend Profile\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:BlendProfile\", \"Set Blend Profiles (editable in the skeleton) to determine how the blending is distributed among your character\'s bones. It could be used to differentiate between upper body and lower body to blend timing.\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"BlendOption\",PropertyFriendlyName=\"Blend Option\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:BlendOption\", \"How the blend is applied over time to the bones. Common selections are linear, ease in, ease out, and ease in and out.\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"PoseJumpThresholdTime\",PropertyFriendlyName=\"Pose Jump Threshold Time\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:PoseJumpThresholdTime\", \"Don\'t jump to poses of the same segment that are within the interval this many seconds away from the continuing pose.\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"PoseReselectHistory\",PropertyFriendlyName=\"Pose Reselect History\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:PoseReselectHistory\", \"Prevent re-selection of poses that have been selected previously within this much time (in seconds) in the past. This is across all animation segments that have been selected within this time range.\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"SearchThrottleTime\",PropertyFriendlyName=\"Search Throttle Time\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:SearchThrottleTime\", \"Minimum amount of time to wait between searching for a new pose segment. It allows users to define how often the system searches, default for locomotion is searching every update, but you may only want to search once for other situations, like jump.\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"PlayRate\",PropertyFriendlyName=\"Play Rate\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:PlayRate\", \"Effective range of play rate that can be applied to the animations to account for discrepancies in estimated velocity between the movement model and the animation.\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"PlayRateMultiplier\",PropertyFriendlyName=\"Play Rate Multiplier\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:PlayRateMultiplier\", \"Experimental: Multiplier applied to the play rate of the selected animation after Motion Matching State has been updated.\"),CategoryName=\"Settings | Experimental\",bCanToggleVisibility=True),(PropertyName=\"bUseInertialBlend\",PropertyFriendlyName=\"Use Inertial Blend\",CategoryName=\"Settings\"),(PropertyName=\"bResetOnBecomingRelevant\",PropertyFriendlyName=\"Reset on Becoming Relevant\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:bResetOnBecomingRelevant\", \"Reset the motion matching selection state if it has become relevant to the graph after not being updated on previous frames.\"),CategoryName=\"Settings\"),(PropertyName=\"bShouldSearch\",PropertyFriendlyName=\"Should Search\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:bShouldSearch\", \"If set to false, the motion matching node will perform a search only if the continuing pose is invalid. This is useful if you want to stagger searches of different nodes for performance reasons\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"bShouldUseCachedChannelData\",PropertyFriendlyName=\"Should Use Cached Channel Data\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:bShouldUseCachedChannelData\", \"If set to true, the search of multiple databases with different schemas will try to share pose features data calculated during query build\nthe idea is to be able to share as much as possible the continuing pose features vector across different schemas (and potentially improve performances)\ndefaulted to false to preserve behavior backward compatibility\"),CategoryName=\"Settings\",bCanToggleVisibility=True),(PropertyName=\"EventToSearch\",PropertyFriendlyName=\"Event to Search\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:EventToSearch\", \"Experimental, this feature might be removed without warning, not for production use\"),CategoryName=\"Settings | Experimental\",bCanToggleVisibility=True),(PropertyName=\"Availabilities\",PropertyFriendlyName=\"Availabilities\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:Availabilities\", \"Experimental, this feature might be removed without warning, not for production use\"),CategoryName=\"Interaction | Experimental\",bCanToggleVisibility=True),(PropertyName=\"bValidateResultAgainstAvailabilities\",PropertyFriendlyName=\"Validate Result Against Availabilities\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:bValidateResultAgainstAvailabilities\", \"Experimental, this feature might be removed without warning, not for production use\"),CategoryName=\"Interaction | Experimental\",bCanToggleVisibility=True),(PropertyName=\"bKeepInteractionAlive\",PropertyFriendlyName=\"Keep Interaction Alive\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:bKeepInteractionAlive\", \"Experimental, this feature might be removed without warning, not for production use\"),CategoryName=\"Interaction | Experimental\",bCanToggleVisibility=True),(PropertyName=\"bWarpUsingRootBone\",PropertyFriendlyName=\"Warp Using Root Bone\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:bWarpUsingRootBone\", \"Experimental, this feature might be removed without warning, not for production use\nif bWarpUsingRootBone is true, warping will be calculated using the interacting actors previous frame root bone transforms (effective for setups with OffsetRootBone node allowing root bone drifting from capsule)\nif bWarpUsingRootBone is true, warping will be calculated using the previous frame root transforms (effective root motion driven for setups)\"),CategoryName=\"Interaction | Experimental\",bCanToggleVisibility=True),(PropertyName=\"WarpingTranslationRatio\",PropertyFriendlyName=\"Warping Translation Ratio\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:WarpingTranslationRatio\", \"Experimental, this feature might be removed without warning, not for production use\namount or translation warping to apply\"),CategoryName=\"Interaction | Experimental\",bCanToggleVisibility=True),(PropertyName=\"WarpingRotationRatio\",PropertyFriendlyName=\"Warping Rotation Ratio\",PropertyTooltip=NSLOCTEXT(\"UObjectToolTips\", \"AnimNode_MotionMatching:WarpingRotationRatio\", \"Experimental, this feature might be removed without warning, not for production use\namount or rotation warping to apply\"),CategoryName=\"Interaction | Experimental\",bCanToggleVisibility=True))"
+      -
+        name: "PropertyBindings"
+        cpp_type: "TMap"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "None, raw=0x10000020000000"
+        array_dim: 1
+        value: "()"
+      -
+        name: "AlwaysDynamicProperties"
+        cpp_type: "TSet"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "None, raw=0x10000000000200"
+        array_dim: 1
+        value: "()"
+      -
+        name: "BlueprintUsage"
+        cpp_type: "EBlueprintUsage"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Transient, raw=0x18001040002200"
+        array_dim: 1
+        value: "NoProperties"
+      -
+        name: "InitialUpdateFunction"
+        cpp_type: "FMemberReference"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x10000000000001"
+        array_dim: 1
+        value: "(MemberParent=None,MemberScope=\"\",MemberName=\"\",MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)"
+      -
+        name: "BecomeRelevantFunction"
+        cpp_type: "FMemberReference"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x10000000000001"
+        array_dim: 1
+        value: "(MemberParent=None,MemberScope=\"\",MemberName=\"\",MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)"
+      -
+        name: "UpdateFunction"
+        cpp_type: "FMemberReference"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x10000000000001"
+        array_dim: 1
+        value: "(MemberParent=None,MemberScope=\"\",MemberName=\"\",MemberGuid=00000000000000000000000000000000,bSelfContext=False,bWasDeprecated=False)"
+      -
+        name: "Binding"
+        cpp_type: "TObjectPtr<UAnimGraphNodeBinding>"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, InstancedReference, raw=0x14E001000080209"
+        array_dim: 1
+        value: "/Script/AnimGraph.AnimGraphNodeBinding_Base'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimGraphNodeBinding_Base_0'"
+      -
+        name: "Tag"
+        cpp_type: "FName"
+        owner: "/Script/AnimGraph.AnimGraphNode_Base"
+        property_flags: "Edit, raw=0x48001040000201"
+        array_dim: 1
+        value: "None"
+      -
+        name: "DeprecatedPins"
+        cpp_type: "TArray"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x114000000000200"
+        array_dim: 1
+        value: ""
+      -
+        name: "NodeWidth"
+        cpp_type: "int32"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001040000200"
+        array_dim: 1
+        value: "0"
+      -
+        name: "NodeHeight"
+        cpp_type: "int32"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001040000200"
+        array_dim: 1
+        value: "0"
+      -
+        name: "EnabledState"
+        cpp_type: "ENodeEnabledState"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001040000200"
+        array_dim: 1
+        value: "Enabled"
+      -
+        name: "bDisplayAsDisabled"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001000000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bUserSetEnabledState"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001000000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bIsNodeEnabled"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001820000000"
+        array_dim: 1
+        value: "True"
+      -
+        name: "bCanResizeNode"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001800000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bIsIntermediateNode"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x48001000000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bHasCompilerMessage"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001000000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bCommentBubbleMakeVisible"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "Transient, raw=0x18001800002000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "bCanRenameNode"
+        cpp_type: "uint8"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001800000000"
+        array_dim: 1
+        value: "False"
+      -
+        name: "NodeGuid"
+        cpp_type: "FGuid"
+        owner: "/Script/Engine.EdGraphNode"
+        property_flags: "None, raw=0x18001040000200"
+        array_dim: 1
+        value: "CAA9338B4046DCB5667F11BBDA8EACA0"
 links:
   -
     source_node: "node_98D0BB544E19DCF9AD0DAAA0C832F6D0"

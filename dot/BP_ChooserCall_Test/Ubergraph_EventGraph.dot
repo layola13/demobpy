@@ -1,0 +1,7 @@
+﻿digraph "EventGraph" {
+  label="BP_ChooserCall_Test::EventGraph";
+  node_7C7129F440E6CAC0CF5C45B935FBFE4E [label="Event BeginPlay"];
+  node_1EF54BA64D1504D9F460D1B724CE6D32 [label="Event ActorBeginOverlap"];
+  node_893608E34A2BCDE8230874AD558AF983 [label="Event Tick"];
+  node_3AF318014D97BBB149939D8148231DA8 [label="Evaluate Chooser"];
+}

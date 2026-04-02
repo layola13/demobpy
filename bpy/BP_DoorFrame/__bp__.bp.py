@@ -38,9 +38,13 @@ bp.var("Add Door", "bool", container="single", default="True")
 bp.var("Door2", "object/StaticMeshComponent", container="single", default="None")
 bp.var("Closed Position_0", "struct/Vector", container="single", default="0.000000,0.000000,0.000000")
 
+# ── Class Defaults ──────────────────────────────────────
+
+# ── Inherited Component Defaults ────────────────────────
+
 # ── Components ──────────────────────────────────────────
 bp.component("DefaultSceneRoot", class_name="SceneComponent", parent="")
-bp.component("Box", class_name="BoxComponent", parent="")
+bp.component("Box", class_name="BoxComponent", parent="DefaultSceneRoot", properties={"BodyInstance": "(CollisionProfileName=\"Custom\",CollisionResponses=(ResponseArray=((Channel=\"WorldStatic\",Response=ECR_Ignore),(Channel=\"WorldDynamic\",Response=ECR_Ignore),(Channel=\"Pawn\",Response=ECR_Overlap),(Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"PhysicsBody\",Response=ECR_Ignore),(Channel=\"Vehicle\",Response=ECR_Ignore),(Channel=\"Destructible\",Response=ECR_Ignore))))"})
 
 # ── Interfaces ──────────────────────────────────────────
 

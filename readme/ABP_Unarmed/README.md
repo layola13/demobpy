@@ -16,6 +16,7 @@ This README is generated for AI-assisted Blueprint to C++ conversion.
 - Project Input: `mappings/ProjectInputMappings.yaml`
 
 ## Graph Files
+- `AnimationBlendStackGraph_0`: raw=`ABP_Unarmed/Other_AnimationBlendStackGraph_0.txt`, structured=`ABP_Unarmed/Other_AnimationBlendStackGraph_0.txt`, dot=`ABP_Unarmed/Other_AnimationBlendStackGraph_0.dot`, mmid=`ABP_Unarmed/Other_AnimationBlendStackGraph_0.mmid`
 - `AnimationTransitionGraph_0`: raw=`ABP_Unarmed/AnimTransition_AnimationTransitionGraph_0.txt`, structured=`ABP_Unarmed/AnimTransition_AnimationTransitionGraph_0.txt`, dot=`ABP_Unarmed/AnimTransition_AnimationTransitionGraph_0.dot`, mmid=`ABP_Unarmed/AnimTransition_AnimationTransitionGraph_0.mmid`
 - `AnimGraph`: raw=`ABP_Unarmed/Function_AnimGraph.txt`, structured=`ABP_Unarmed/Function_AnimGraph.txt`, dot=`ABP_Unarmed/Function_AnimGraph.dot`, mmid=`ABP_Unarmed/Function_AnimGraph.mmid`
 - `EventGraph`: raw=`ABP_Unarmed/Ubergraph_EventGraph.txt`, structured=`ABP_Unarmed/Ubergraph_EventGraph.txt`, dot=`ABP_Unarmed/Ubergraph_EventGraph.dot`, mmid=`ABP_Unarmed/Ubergraph_EventGraph.mmid`

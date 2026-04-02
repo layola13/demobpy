@@ -1,0 +1,1404 @@
+﻿blueprint:
+  name: "BP_ThirdPersonCharacter_clone2_moverbaseline"
+  asset_path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+  class: "/Script/Engine.Blueprint"
+  blueprint_type: "BPTYPE_Normal"
+  parent_class: "/Script/MoverExamples.MoverExamplesCharacter"
+  generated_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+  skeleton_generated_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.SKEL_BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+class_hierarchy:
+  -
+    class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    name: "BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+    native_class: false
+  -
+    class: "/Script/MoverExamples.MoverExamplesCharacter"
+    name: "MoverExamplesCharacter"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/Engine.Pawn"
+    name: "Pawn"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/Engine.Actor"
+    name: "Actor"
+    owner_blueprint: "None"
+    native_class: true
+  -
+    class: "/Script/CoreUObject.Object"
+    name: "Object"
+    owner_blueprint: "None"
+    native_class: true
+blueprint_reflected_properties:
+  -
+    name: "BlueprintType"
+    cpp_type: "TEnumAsByte<EBlueprintType>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x18011040000200"
+    array_dim: 1
+    value: "BPTYPE_Normal"
+  -
+    name: "bRecompileOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Config, raw=0x18001000004000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bHasBeenRegenerated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bIsRegeneratingOnLoad"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001000002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bBeingCompiled"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bIsNewlyCreated"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bForceFullEditor"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bQueuedForCompilation"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bRunConstructionScriptOnDrag"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bRunConstructionScriptInSequencer"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18001800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateConstClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bGenerateAbstractClass"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDisplayCompilePIEWarning"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001800002000"
+    array_dim: 1
+    value: "True"
+  -
+    name: "bDeprecate"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041800000001"
+    array_dim: 1
+    value: "False"
+  -
+    name: "bDuplicatingReadOnly"
+    cpp_type: "uint8"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001800000000"
+    array_dim: 1
+    value: "False"
+  -
+    name: "ShouldCookPropertyGuidsValue"
+    cpp_type: "EShouldCookBlueprintPropertyGuids"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Inherit"
+  -
+    name: "CompileMode"
+    cpp_type: "EBlueprintCompileMode"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AdvancedDisplay, raw=0x18041840000201"
+    array_dim: 1
+    value: "Default"
+  -
+    name: "Status"
+    cpp_type: "TEnumAsByte<EBlueprintStatus>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840002200"
+    array_dim: 1
+    value: "BS_UpToDate"
+  -
+    name: "BlueprintDisplayName"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintDescription"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800200201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintNamespace"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, AssetRegistrySearchable, raw=0x18010800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintCategory"
+    cpp_type: "FString"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x18000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "HideCategories"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, raw=0x10000800000201"
+    array_dim: 1
+    value: ""
+  -
+    name: "BlueprintSystemVersion"
+    cpp_type: "int32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "2"
+  -
+    name: "IntermediateGeneratedGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "EventGraphs"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x114000800202200"
+    array_dim: 1
+    value: ""
+  -
+    name: "PRIVATE_CachedMacroInfo"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "ComponentClassOverrides"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000000000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "GeneratedVariables"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "CategorySorting"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ImportedNamespaces"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "AssetRegistrySearchable, raw=0x10010800000200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Bookmarks"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "BookmarkNodes"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "Breakpoints"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "WatchedPins"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000820000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "DeprecatedPinWatches"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ComponentTemplateNameIndex"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x10000800000000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OldToNewComponentTemplateNames"
+    cpp_type: "TMap"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x10000800002000"
+    array_dim: 1
+    value: "()"
+  -
+    name: "Extensions"
+    cpp_type: "TArray"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "None, raw=0x114000800000200"
+    array_dim: 1
+    value: ""
+  -
+    name: "ThumbnailInfo"
+    cpp_type: "TObjectPtr<UThumbnailInfo>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Edit, InstancedReference, raw=0x11E0018000A0209"
+    array_dim: 1
+    value: "None"
+  -
+    name: "CrcLastCompiledCDO"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "1354696967"
+  -
+    name: "CrcLastCompiledSignature"
+    cpp_type: "uint32"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "385342277"
+  -
+    name: "bCachedDependenciesUpToDate"
+    cpp_type: "bool"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x18001840202200"
+    array_dim: 1
+    value: "True"
+  -
+    name: "CachedDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedDependents"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "CachedUDSDependencies"
+    cpp_type: "TSet"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x14000800202200"
+    array_dim: 1
+    value: "()"
+  -
+    name: "OriginalClass"
+    cpp_type: "TObjectPtr<UClass>"
+    owner: "/Script/Engine.Blueprint"
+    property_flags: "Transient, raw=0x11C001800202200"
+    array_dim: 1
+    value: "None"
+  -
+    name: "bLegacyNeedToPurgeSkelRefs"
+    cpp_type: "bool"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x18001040000200"
+    array_dim: 1
+    value: "False"
+  -
+    name: "BlueprintGuid"
+    cpp_type: "FGuid"
+    owner: "/Script/Engine.BlueprintCore"
+    property_flags: "None, raw=0x48001040000200"
+    array_dim: 1
+    value: "C7494DCB4F7B142FD1416BBF4C210A2C"
+implemented_interfaces:
+  []
+member_variables:
+  -
+    name: "InputMappingContextsApplied"
+    guid: "4BEC3FEE-4432-C17E-9530-F680C412BB57"
+    friendly_name: "Input Mapping Contexts Applied"
+    category: "Default"
+    pin_type: "category=object, subcategory_object=/Script/EnhancedInput.InputMappingContext, container=Array"
+    declared_default: ""
+    generated_default: "(\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_Default.IMC_Default'\",\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_MouseLook.IMC_MouseLook'\")"
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "TArray"
+    generated_property_name: "InputMappingContextsApplied"
+    metadata:
+      []
+generated_class_properties:
+  -
+    name: "DefaultCharacterMoverComponent"
+    cpp_type: "UDefaultCharacterMoverComponent_C*"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+  -
+    name: "FollowCamera"
+    cpp_type: "UCameraComponent*"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+  -
+    name: "CameraBoom"
+    cpp_type: "USpringArmComponent*"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+  -
+    name: "SK_Mannequin"
+    cpp_type: "USkeletalMeshComponent*"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+  -
+    name: "Capsule"
+    cpp_type: "UCapsuleComponent*"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    declared_member_variable: false
+    property_flags: "BlueprintVisible, InstancedReference, raw=0x8001400080204"
+    default_value: "None"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+  -
+    name: "InputMappingContextsApplied"
+    cpp_type: "TArray"
+    owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    declared_member_variable: true
+    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    default_value: "(\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_Default.IMC_Default'\",\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_MouseLook.IMC_MouseLook'\")"
+    owner_blueprint: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+inherited_blueprint_generated_properties:
+  []
+simple_construction_script:
+  path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C:SimpleConstructionScript_0"
+  owner_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+  parent_class: "/Script/MoverExamples.MoverExamplesCharacter"
+  all_node_count: 5
+  root_nodes:
+    -
+      variable_name: "Capsule"
+      variable_guid: "74C41B7B-4BE2-8180-4C45-8FBC81639111"
+      is_default_scene_root: false
+      is_root_node: true
+      component_class: "/Script/Engine.CapsuleComponent"
+      component_template: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C:Capsule_GEN_VARIABLE"
+      attach_to_name: "None"
+      parent_component_or_variable_name: "None"
+      parent_component_owner_class_name: "None"
+      parent_component_native: false
+      category_name: "Default"
+      resolved_parent_component_template: "None"
+      metadata:
+        []
+      component_template_properties:
+        -
+          name: "CapsuleHalfHeight"
+          cpp_type: "float"
+          owner: "/Script/Engine.CapsuleComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x2808104000021D"
+          array_dim: 1
+          value: "90.000000"
+        -
+          name: "CapsuleRadius"
+          cpp_type: "float"
+          owner: "/Script/Engine.CapsuleComponent"
+          property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x2808104000021D"
+          array_dim: 1
+          value: "35.000000"
+        -
+          name: "CapsuleHeight"
+          cpp_type: "float"
+          owner: "/Script/Engine.CapsuleComponent"
+          property_flags: "None, raw=0x28081860000200"
+          array_dim: 1
+          value: "0.000000"
+      children:
+        -
+          variable_name: "SK_Mannequin"
+          variable_guid: "C12ABF02-46FE-CD84-C82B-9C83C93F2946"
+          is_default_scene_root: false
+          is_root_node: false
+          component_class: "/Script/Engine.SkeletalMeshComponent"
+          component_template: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C:SK_Mannequin_GEN_VARIABLE"
+          attach_to_name: "None"
+          parent_component_or_variable_name: "None"
+          parent_component_owner_class_name: "None"
+          parent_component_native: false
+          category_name: "Default"
+          resolved_parent_component_template: "None"
+          metadata:
+            []
+          component_template_properties:
+            -
+              name: "AnimationData"
+              cpp_type: "FSingleAnimationPlayData"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x10001000000005"
+              array_dim: 1
+              value: "(AnimToPlay=None,bSavedLooping=True,bSavedPlaying=True,SavedPosition=0.000000,SavedPlayRate=1.000000)"
+            -
+              name: "RootBoneTranslation"
+              cpp_type: "FVector"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x18001040002200"
+              array_dim: 1
+              value: "(X=0.000000,Y=0.000000,Z=0.000000)"
+            -
+              name: "LineCheckBoundsScale"
+              cpp_type: "FVector"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x18001040000200"
+              array_dim: 1
+              value: "(X=1.000000,Y=1.000000,Z=1.000000)"
+            -
+              name: "GlobalAnimRateScale"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "1.000000"
+            -
+              name: "KinematicBonesUpdateType"
+              cpp_type: "TEnumAsByte<EKinematicBonesUpdateToPhysics::Type>"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "SkipSimulatingBones"
+            -
+              name: "PhysicsTransformUpdateMode"
+              cpp_type: "TEnumAsByte<EPhysicsTransformUpdateMode::Type>"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "SimulationUpatesComponentTransform"
+            -
+              name: "ClothTeleportMode"
+              cpp_type: "EClothingTeleportMode"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, Transient, Interp, raw=0x18001240022215"
+              array_dim: 1
+              value: "None"
+            -
+              name: "AnimationMode"
+              cpp_type: "TEnumAsByte<EAnimationMode::Type>"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, raw=0x28081040000215"
+              array_dim: 1
+              value: "AnimationBlueprint"
+            -
+              name: "bDisablePostProcessBlueprint"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x48001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bUpdateOverlapsOnAnimationFinalize"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, AdvancedDisplay, raw=0x18041000000001"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bHasValidBodies"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bBlendPhysics"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEnablePhysicsOnDedicatedServer"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bUpdateMeshWhenKinematic"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bUpdateJointsFromAnimation"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bAllowClothActors"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bDisableClothSimulation"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDisableRigidBodyAnimNode"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, raw=0x48001000000001"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bAllowAnimCurveEvaluation"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, AdvancedDisplay, raw=0x48041000000001"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bDisableAnimCurves"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x48001820000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bCollideWithEnvironment"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bCollideWithAttachedChildren"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bForceCollisionUpdate"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "ClothVelocityScale"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "1.000000"
+            -
+              name: "bResetAfterTeleport"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bDeferKinematicBoneUpdate"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bNoSkeletonUpdate"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bPauseAnims"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEnableAnimation"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bUseRefPoseOnInitAnim"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, AdvancedDisplay, raw=0x18041000000001"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEnablePerPolyCollision"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, BlueprintReadOnly, AdvancedDisplay, raw=0x18041000000015"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bForceRefpose"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x18001000000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOnlyAllowAutonomousTickPose"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bIsAutonomousTickPose"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOldForceRefPose"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x18001000000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bShowPrePhysBones"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x18001000000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bRequiredBonesUpToDate"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bAnimTreeInitialised"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x18001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEnableLineCheckWithBounds"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x18001000000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bPropagateCurvesToFollowers"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bSkipKinematicUpdateWhenInterpolating"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bSkipBoundsUpdateWhenInterpolating"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bUpdateAnimationInEditor"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, DisableEditOnTemplate, Transient, AdvancedDisplay, raw=0x280C1800002801"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bUpdateClothInEditor"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, DisableEditOnTemplate, Transient, AdvancedDisplay, raw=0x280C1800002801"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bOverrideDefaultAnimatingRig"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, AdvancedDisplay, raw=0x280C1800000001"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bNeedsQueuedAnimEventsDispatched"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x48001000002000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "CachedAnimCurveUidVersion"
+              cpp_type: "uint16"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x18001040002200"
+              array_dim: 1
+              value: "0"
+            -
+              name: "ClothBlendWeight"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+              array_dim: 1
+              value: "1.000000"
+            -
+              name: "bWaitForParallelClothTask"
+              cpp_type: "bool"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bFilteredAnimCurvesIsAllowList"
+              cpp_type: "bool"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x48001040002200"
+              array_dim: 1
+              value: "False"
+            -
+              name: "CachedMeshCurveMetaDataVersion"
+              cpp_type: "uint16"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x48001040002200"
+              array_dim: 1
+              value: "0"
+            -
+              name: "ClothMaxDistanceScale"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+              array_dim: 1
+              value: "1.000000"
+            -
+              name: "ClothGeometryScale"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+              array_dim: 1
+              value: "1.000000"
+            -
+              name: "PostProcessAnimBPLODThreshold"
+              cpp_type: "int32"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x48041040000205"
+              array_dim: 1
+              value: "-1"
+            -
+              name: "OnConstraintBroken"
+              cpp_type: "FConstraintBrokenSignature"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "InstancedReference, raw=0x10000010080200"
+              array_dim: 1
+              value: "()"
+            -
+              name: "OnPlasticDeformation"
+              cpp_type: "FPlasticDeformationEventSignature"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "InstancedReference, raw=0x10000010080200"
+              array_dim: 1
+              value: "()"
+            -
+              name: "TeleportDistanceThreshold"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x48001040000205"
+              array_dim: 1
+              value: "300.000000"
+            -
+              name: "TeleportRotationThreshold"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x48001040000205"
+              array_dim: 1
+              value: "0.000000"
+            -
+              name: "OnAnimInitialized"
+              cpp_type: "FOnAnimInitialized"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "InstancedReference, raw=0x10000010080200"
+              array_dim: 1
+              value: "()"
+            -
+              name: "bDefaultLooping"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x48001820000000"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bDefaultPlaying"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x48001820000000"
+              array_dim: 1
+              value: "True"
+            -
+              name: "DefaultPosition"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x48001860000200"
+              array_dim: 1
+              value: "0.000000"
+            -
+              name: "DefaultPlayRate"
+              cpp_type: "float"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "None, raw=0x48001860000200"
+              array_dim: 1
+              value: "1.000000"
+            -
+              name: "LastPoseTickFrame"
+              cpp_type: "uint32"
+              owner: "/Script/Engine.SkeletalMeshComponent"
+              property_flags: "Transient, raw=0x48001040002200"
+              array_dim: 1
+              value: "0"
+          children:
+            []
+        -
+          variable_name: "CameraBoom"
+          variable_guid: "F6C9BAB6-4C1A-B542-ABA8-199DCDE0EDC9"
+          is_default_scene_root: false
+          is_root_node: false
+          component_class: "/Script/Engine.SpringArmComponent"
+          component_template: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C:CameraBoom_GEN_VARIABLE"
+          attach_to_name: "None"
+          parent_component_or_variable_name: "None"
+          parent_component_owner_class_name: "None"
+          parent_component_native: false
+          category_name: "Default"
+          resolved_parent_component_template: "None"
+          metadata:
+            []
+          component_template_properties:
+            -
+              name: "TargetArmLength"
+              cpp_type: "float"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "400.000000"
+            -
+              name: "SocketOffset"
+              cpp_type: "FVector"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "(X=0.000000,Y=0.000000,Z=0.000000)"
+            -
+              name: "TargetOffset"
+              cpp_type: "FVector"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "(X=0.000000,Y=0.000000,Z=0.000000)"
+            -
+              name: "ProbeSize"
+              cpp_type: "float"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "12.000000"
+            -
+              name: "ProbeChannel"
+              cpp_type: "TEnumAsByte<ECollisionChannel>"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "ECC_Camera"
+            -
+              name: "bDoCollisionTest"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bUsePawnControlRotation"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bInheritPitch"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bInheritYaw"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bInheritRoll"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bEnableCameraLag"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bEnableCameraRotationLag"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "bUseCameraLagSubstepping"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041000000005"
+              array_dim: 1
+              value: "True"
+            -
+              name: "bDrawDebugLagMarkers"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+            -
+              name: "CameraLagSpeed"
+              cpp_type: "float"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "10.000000"
+            -
+              name: "CameraRotationLagSpeed"
+              cpp_type: "float"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "10.000000"
+            -
+              name: "CameraLagMaxTimeStep"
+              cpp_type: "float"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, AdvancedDisplay, raw=0x18041040000205"
+              array_dim: 1
+              value: "0.016667"
+            -
+              name: "CameraLagMaxDistance"
+              cpp_type: "float"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001040000205"
+              array_dim: 1
+              value: "0.000000"
+            -
+              name: "bClampToMaxPhysicsDeltaTime"
+              cpp_type: "uint8"
+              owner: "/Script/Engine.SpringArmComponent"
+              property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+              array_dim: 1
+              value: "False"
+          children:
+            -
+              variable_name: "FollowCamera"
+              variable_guid: "95C289C7-4105-2054-9526-17B10B3423FE"
+              is_default_scene_root: false
+              is_root_node: false
+              component_class: "/Script/Engine.CameraComponent"
+              component_template: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C:FollowCamera_GEN_VARIABLE"
+              attach_to_name: "SpringEndpoint"
+              parent_component_or_variable_name: "None"
+              parent_component_owner_class_name: "None"
+              parent_component_native: false
+              category_name: "Default"
+              resolved_parent_component_template: "None"
+              metadata:
+                []
+              component_template_properties:
+                -
+                  name: "FieldOfView"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "90.000000"
+                -
+                  name: "FirstPersonFieldOfView"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "90.000000"
+                -
+                  name: "FirstPersonScale"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "1.000000"
+                -
+                  name: "OrthoWidth"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "512.000000"
+                -
+                  name: "bAutoCalculateOrthoPlanes"
+                  cpp_type: "bool"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "False"
+                -
+                  name: "AutoPlaneShift"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "0.000000"
+                -
+                  name: "OrthoNearClipPlane"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "0.000000"
+                -
+                  name: "OrthoFarClipPlane"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "2097152.000000"
+                -
+                  name: "bUpdateOrthoPlanes"
+                  cpp_type: "bool"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "True"
+                -
+                  name: "bUseCameraHeightAsViewTarget"
+                  cpp_type: "bool"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "True"
+                -
+                  name: "AspectRatio"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "1.777778"
+                -
+                  name: "AspectRatioAxisConstraint"
+                  cpp_type: "TEnumAsByte<EAspectRatioAxisConstraint>"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "AspectRatio_MaintainXFOV"
+                -
+                  name: "bConstrainAspectRatio"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001200000005"
+                  array_dim: 1
+                  value: "False"
+                -
+                  name: "bOverrideAspectRatioAxisConstraint"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001200000005"
+                  array_dim: 1
+                  value: "False"
+                -
+                  name: "bUseFieldOfViewForLOD"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, AdvancedDisplay, raw=0x18041200000005"
+                  array_dim: 1
+                  value: "True"
+                -
+                  name: "Overscan"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "0.000000"
+                -
+                  name: "AsymmetricOverscan"
+                  cpp_type: "FVector4f"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "None, raw=0x18001040000200"
+                  array_dim: 1
+                  value: "(X=0.000000,Y=0.000000,Z=0.000000,W=0.000000)"
+                -
+                  name: "bScaleResolutionWithOverscan"
+                  cpp_type: "bool"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "False"
+                -
+                  name: "bCropOverscan"
+                  cpp_type: "bool"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "False"
+                -
+                  name: "bDrawFrustumAllowed"
+                  cpp_type: "bool"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, raw=0x18001840000205"
+                  array_dim: 1
+                  value: "True"
+                -
+                  name: "bCameraMeshHiddenInGame"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, raw=0x18001800000005"
+                  array_dim: 1
+                  value: "True"
+                -
+                  name: "bLockToHmd"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+                  array_dim: 1
+                  value: "True"
+                -
+                  name: "bUsePawnControlRotation"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+                  array_dim: 1
+                  value: "False"
+                -
+                  name: "bEnableFirstPersonFieldOfView"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+                  array_dim: 1
+                  value: "False"
+                -
+                  name: "bEnableFirstPersonScale"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, raw=0x18001000000005"
+                  array_dim: 1
+                  value: "False"
+                -
+                  name: "ProjectionMode"
+                  cpp_type: "TEnumAsByte<ECameraProjectionMode::Type>"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "Perspective"
+                -
+                  name: "PostProcessBlendWeight"
+                  cpp_type: "float"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x18001240000205"
+                  array_dim: 1
+                  value: "0.000000"
+                -
+                  name: "PostProcessSettings"
+                  cpp_type: "FPostProcessSettings"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "Edit, BlueprintVisible, Interp, raw=0x10000200000005"
+                  array_dim: 1
+                  value: "(bOverride_TemperatureType=False,bOverride_WhiteTemp=False,bOverride_WhiteTint=False,bOverride_ColorSaturation=False,bOverride_ColorContrast=False,bOverride_ColorGamma=False,bOverride_ColorGain=False,bOverride_ColorOffset=False,bOverride_ColorSaturationShadows=False,bOverride_ColorContrastShadows=False,bOverride_ColorGammaShadows=False,bOverride_ColorGainShadows=False,bOverride_ColorOffsetShadows=False,bOverride_ColorSaturationMidtones=False,bOverride_ColorContrastMidtones=False,bOverride_ColorGammaMidtones=False,bOverride_ColorGainMidtones=False,bOverride_ColorOffsetMidtones=False,bOverride_ColorSaturationHighlights=False,bOverride_ColorContrastHighlights=False,bOverride_ColorGammaHighlights=False,bOverride_ColorGainHighlights=False,bOverride_ColorOffsetHighlights=False,bOverride_ColorCorrectionShadowsMax=False,bOverride_ColorCorrectionHighlightsMin=False,bOverride_ColorCorrectionHighlightsMax=False,bOverride_BlueCorrection=False,bOverride_ExpandGamut=False,bOverride_ToneCurveAmount=False,bOverride_FilmSlope=False,bOverride_FilmToe=False,bOverride_FilmShoulder=False,bOverride_FilmBlackClip=False,bOverride_FilmWhiteClip=False,bOverride_SceneColorTint=False,bOverride_SceneFringeIntensity=False,bOverride_ChromaticAberrationStartOffset=False,bOverride_bMegaLights=False,bOverride_AmbientCubemapTint=False,bOverride_AmbientCubemapIntensity=False,bOverride_BloomMethod=False,bOverride_BloomIntensity=False,bOverride_BloomGaussianIntensity=False,bOverride_BloomThreshold=False,bOverride_Bloom1Tint=False,bOverride_Bloom1Size=False,bOverride_Bloom2Size=False,bOverride_Bloom2Tint=False,bOverride_Bloom3Tint=False,bOverride_Bloom3Size=False,bOverride_Bloom4Tint=False,bOverride_Bloom4Size=False,bOverride_Bloom5Tint=False,bOverride_Bloom5Size=False,bOverride_Bloom6Tint=False,bOverride_Bloom6Size=False,bOverride_BloomSizeScale=False,bOverride_BloomConvolutionIntensity=False,bOverride_BloomConvolutionTexture=False,bOverride_BloomConvolutionScatterDispersion=False,bOverride_BloomConvolutionSize=False,bOverride_BloomConvolutionCenterUV=False,bOverride_BloomConvolutionPreFilterMin=False,bOverride_BloomConvolutionPreFilterMax=False,bOverride_BloomConvolutionPreFilterMult=False,bOverride_BloomConvolutionBufferScale=False,bOverride_BloomDirtMaskIntensity=False,bOverride_BloomDirtMaskTint=False,bOverride_BloomDirtMask=False,bOverride_CameraShutterSpeed=False,bOverride_CameraISO=False,bOverride_AutoExposureMethod=False,bOverride_AutoExposureLowPercent=False,bOverride_AutoExposureHighPercent=False,bOverride_AutoExposureMinBrightness=False,bOverride_AutoExposureMaxBrightness=False,bOverride_AutoExposureSpeedUp=False,bOverride_AutoExposureSpeedDown=False,bOverride_AutoExposureBias=False,bOverride_AutoExposureBiasCurve=False,bOverride_AutoExposureMeterMask=False,bOverride_AutoExposureApplyPhysicalCameraExposure=False,bOverride_HistogramLogMin=False,bOverride_HistogramLogMax=False,bOverride_LocalExposureMethod=False,bOverride_LocalExposureHighlightContrastScale=False,bOverride_LocalExposureShadowContrastScale=False,bOverride_LocalExposureHighlightContrastCurve=False,bOverride_LocalExposureShadowContrastCurve=False,bOverride_LocalExposureHighlightThreshold=False,bOverride_LocalExposureShadowThreshold=False,bOverride_LocalExposureDetailStrength=False,bOverride_LocalExposureBlurredLuminanceBlend=False,bOverride_LocalExposureBlurredLuminanceKernelSizePercent=False,bOverride_LocalExposureHighlightThresholdStrength=False,bOverride_LocalExposureShadowThresholdStrength=False,bOverride_LocalExposureMiddleGreyBias=False,bOverride_LensFlareIntensity=False,bOverride_LensFlareTint=False,bOverride_LensFlareTints=False,bOverride_LensFlareBokehSize=False,bOverride_LensFlareBokehShape=False,bOverride_LensFlareThreshold=False,bOverride_VignetteIntensity=False,bOverride_Sharpen=False,bOverride_FilmGrainIntensity=False,bOverride_FilmGrainIntensityShadows=False,bOverride_FilmGrainIntensityMidtones=False,bOverride_FilmGrainIntensityHighlights=False,bOverride_FilmGrainShadowsMax=False,bOverride_FilmGrainHighlightsMin=False,bOverride_FilmGrainHighlightsMax=False,bOverride_FilmGrainTexelSize=False,bOverride_FilmGrainTexture=False,bOverride_AmbientOcclusionIntensity=False,bOverride_AmbientOcclusionStaticFraction=False,bOverride_AmbientOcclusionRadius=False,bOverride_AmbientOcclusionFadeDistance=False,bOverride_AmbientOcclusionFadeRadius=False,bOverride_AmbientOcclusionRadiusInWS=False,bOverride_AmbientOcclusionPower=False,bOverride_AmbientOcclusionBias=False,bOverride_AmbientOcclusionQuality=False,bOverride_AmbientOcclusionMipBlend=False,bOverride_AmbientOcclusionMipScale=False,bOverride_AmbientOcclusionMipThreshold=False,bOverride_AmbientOcclusionTemporalBlendWeight=False,bOverride_RayTracingAO=False,bOverride_RayTracingAOSamplesPerPixel=False,bOverride_RayTracingAOIntensity=False,bOverride_RayTracingAORadius=False,bOverride_IndirectLightingColor=False,bOverride_IndirectLightingIntensity=False,bOverride_ColorGradingIntensity=False,bOverride_ColorGradingLUT=False,bOverride_DepthOfFieldFocalDistance=False,bOverride_DepthOfFieldFstop=False,bOverride_DepthOfFieldMinFstop=False,bOverride_DepthOfFieldBladeCount=False,bOverride_DepthOfFieldSensorWidth=False,bOverride_DepthOfFieldSqueezeFactor=False,bOverride_DepthOfFieldDepthBlurRadius=False,bOverride_DepthOfFieldUseHairDepth=False,bOverride_DepthOfFieldPetzvalBokeh=False,bOverride_DepthOfFieldPetzvalBokehFalloff=False,bOverride_DepthOfFieldPetzvalExclusionBoxExtents=False,bOverride_DepthOfFieldPetzvalExclusionBoxRadius=False,bOverride_DepthOfFieldAspectRatioScalar=False,bOverride_DepthOfFieldMatteBoxFlags=False,bOverride_DepthOfFieldBarrelRadius=False,bOverride_DepthOfFieldBarrelLength=False,bOverride_DepthOfFieldDepthBlurAmount=False,bOverride_DepthOfFieldFocalRegion=False,bOverride_DepthOfFieldNearTransitionRegion=False,bOverride_DepthOfFieldFarTransitionRegion=False,bOverride_DepthOfFieldScale=False,bOverride_DepthOfFieldNearBlurSize=False,bOverride_DepthOfFieldFarBlurSize=False,bOverride_MobileHQGaussian=False,bOverride_DepthOfFieldOcclusion=False,bOverride_DepthOfFieldSkyFocusDistance=False,bOverride_DepthOfFieldVignetteSize=False,bOverride_MotionBlurAmount=False,bOverride_MotionBlurMax=False,bOverride_MotionBlurTargetFPS=False,bOverride_MotionBlurPerObjectSize=False,bOverride_ReflectionMethod=False,bOverride_LumenReflectionQuality=False,bOverride_ScreenSpaceReflectionIntensity=False,bOverride_ScreenSpaceReflectionQuality=False,bOverride_ScreenSpaceReflectionMaxRoughness=False,bOverride_ScreenSpaceReflectionRoughnessScale=False,bOverride_UserFlags=False,bOverride_RayTracingReflectionsMaxRoughness=False,bOverride_RayTracingReflectionsMaxBounces=False,bOverride_RayTracingReflectionsSamplesPerPixel=False,bOverride_RayTracingReflectionsShadows=False,bOverride_RayTracingReflectionsTranslucency=False,bOverride_TranslucencyType=False,bOverride_RayTracingTranslucencyMaxRoughness=False,bOverride_RayTracingTranslucencyRefractionRays=False,bOverride_RayTracingTranslucencySamplesPerPixel=False,bOverride_RayTracingTranslucencyShadows=False,bOverride_RayTracingTranslucencyRefraction=False,bOverride_RayTracingTranslucencyMaxPrimaryHitEvents=False,bOverride_RayTracingTranslucencyMaxSecondaryHitEvents=False,bOverride_RayTracingTranslucencyUseRayTracedRefraction=False,bOverride_DynamicGlobalIlluminationMethod=False,bOverride_LumenSceneLightingQuality=False,bOverride_LumenSceneDetail=False,bOverride_LumenSceneViewDistance=False,bOverride_LumenSceneLightingUpdateSpeed=False,bOverride_LumenFinalGatherQuality=False,bOverride_LumenFinalGatherLightingUpdateSpeed=False,bOverride_LumenFinalGatherScreenTraces=False,bOverride_LumenMaxTraceDistance=False,bOverride_LumenDiffuseColorBoost=False,bOverride_LumenSkylightLeaking=False,bOverride_LumenSkylightLeakingTint=False,bOverride_LumenFullSkylightLeakingDistance=False,bOverride_LumenRayLightingMode=False,bOverride_LumenReflectionsScreenTraces=False,bOverride_LumenFrontLayerTranslucencyReflections=False,bOverride_LumenMaxRoughnessToTraceReflections=False,bOverride_LumenMaxReflectionBounces=False,bOverride_LumenMaxRefractionBounces=False,bOverride_LumenSurfaceCacheResolution=False,bOverride_RayTracingGI=False,bOverride_RayTracingGIMaxBounces=False,bOverride_RayTracingGISamplesPerPixel=False,bOverride_PathTracingMaxBounces=False,bOverride_PathTracingSamplesPerPixel=False,bOverride_PathTracingMaxPathIntensity=False,bOverride_PathTracingEnableEmissiveMaterials=False,bOverride_PathTracingEnableReferenceDOF=False,bOverride_PathTracingEnableReferenceAtmosphere=False,bOverride_PathTracingEnableDenoiser=False,bOverride_PathTracingIncludeEmissive=False,bOverride_PathTracingIncludeDiffuse=False,bOverride_PathTracingIncludeIndirectDiffuse=False,bOverride_PathTracingIncludeSpecular=False,bOverride_PathTracingIncludeIndirectSpecular=False,bOverride_PathTracingIncludeVolume=False,bOverride_PathTracingIncludeIndirectVolume=False,bMobileHQGaussian=False,BloomMethod=BM_SOG,AutoExposureMethod=AEM_Histogram,TemperatureType=TEMP_WhiteBalance,WhiteTemp=6500.000000,WhiteTint=0.000000,ColorSaturation=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorContrast=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorGamma=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorGain=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorOffset=(X=0.000000,Y=0.000000,Z=0.000000,W=0.000000),ColorSaturationShadows=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorContrastShadows=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorGammaShadows=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorGainShadows=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorOffsetShadows=(X=0.000000,Y=0.000000,Z=0.000000,W=0.000000),ColorSaturationMidtones=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorContrastMidtones=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorGammaMidtones=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorGainMidtones=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorOffsetMidtones=(X=0.000000,Y=0.000000,Z=0.000000,W=0.000000),ColorSaturationHighlights=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorContrastHighlights=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorGammaHighlights=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorGainHighlights=(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000),ColorOffsetHighlights=(X=0.000000,Y=0.000000,Z=0.000000,W=0.000000),ColorCorrectionHighlightsMin=0.500000,ColorCorrectionHighlightsMax=1.000000,ColorCorrectionShadowsMax=0.090000,BlueCorrection=0.600000,ExpandGamut=1.000000,ToneCurveAmount=1.000000,FilmSlope=0.880000,FilmToe=0.550000,FilmShoulder=0.260000,FilmBlackClip=0.000000,FilmWhiteClip=0.040000,SceneColorTint=(R=1.000000,G=1.000000,B=1.000000,A=1.000000),SceneFringeIntensity=0.000000,ChromaticAberrationStartOffset=0.000000,BloomIntensity=0.675000,BloomGaussianIntensity=1.000000,BloomThreshold=-1.000000,BloomSizeScale=4.000000,Bloom1Size=0.300000,Bloom2Size=1.000000,Bloom3Size=2.000000,Bloom4Size=10.000000,Bloom5Size=30.000000,Bloom6Size=64.000000,Bloom1Tint=(R=0.346500,G=0.346500,B=0.346500,A=1.000000),Bloom2Tint=(R=0.138000,G=0.138000,B=0.138000,A=1.000000),Bloom3Tint=(R=0.117600,G=0.117600,B=0.117600,A=1.000000),Bloom4Tint=(R=0.066000,G=0.066000,B=0.066000,A=1.000000),Bloom5Tint=(R=0.066000,G=0.066000,B=0.066000,A=1.000000),Bloom6Tint=(R=0.061000,G=0.061000,B=0.061000,A=1.000000),BloomConvolutionIntensity=1.000000,BloomConvolutionScatterDispersion=1.000000,BloomConvolutionSize=1.000000,BloomConvolutionTexture=None,BloomConvolutionCenterUV=(X=0.500000,Y=0.500000),BloomConvolutionPreFilterMin=7.000000,BloomConvolutionPreFilterMax=15000.000000,BloomConvolutionPreFilterMult=15.000000,BloomConvolutionBufferScale=0.133000,BloomDirtMask=None,BloomDirtMaskIntensity=0.000000,BloomDirtMaskTint=(R=0.500000,G=0.500000,B=0.500000,A=1.000000),DynamicGlobalIlluminationMethod=Lumen,IndirectLightingColor=(R=1.000000,G=1.000000,B=1.000000,A=1.000000),IndirectLightingIntensity=1.000000,LumenRayLightingMode=Default,LumenSceneLightingQuality=1.000000,LumenSceneDetail=1.000000,LumenSceneViewDistance=20000.000000,LumenSceneLightingUpdateSpeed=1.000000,LumenFinalGatherQuality=1.000000,LumenFinalGatherLightingUpdateSpeed=1.000000,LumenFinalGatherScreenTraces=True,LumenMaxTraceDistance=20000.000000,LumenDiffuseColorBoost=1.000000,LumenSkylightLeaking=0.000000,LumenSkylightLeakingTint=(R=1.000000,G=1.000000,B=1.000000,A=1.000000),LumenFullSkylightLeakingDistance=1000.000000,LumenSurfaceCacheResolution=1.000000,ReflectionMethod=Lumen,LumenReflectionQuality=1.000000,LumenReflectionsScreenTraces=True,LumenFrontLayerTranslucencyReflections=False,LumenMaxRoughnessToTraceReflections=0.400000,LumenMaxReflectionBounces=1,LumenMaxRefractionBounces=0,ScreenSpaceReflectionIntensity=100.000000,ScreenSpaceReflectionQuality=50.000000,ScreenSpaceReflectionMaxRoughness=0.600000,bMegaLights=True,AmbientCubemapTint=(R=1.000000,G=1.000000,B=1.000000,A=1.000000),AmbientCubemapIntensity=1.000000,AmbientCubemap=None,CameraShutterSpeed=60.000000,CameraISO=100.000000,DepthOfFieldFstop=4.000000,DepthOfFieldMinFstop=1.200000,DepthOfFieldBladeCount=5,AutoExposureBias=1.000000,AutoExposureBiasBackup=0.000000,bOverride_AutoExposureBiasBackup=False,AutoExposureApplyPhysicalCameraExposure=True,AutoExposureBiasCurve=None,AutoExposureMeterMask=None,AutoExposureLowPercent=10.000000,AutoExposureHighPercent=90.000000,AutoExposureMinBrightness=-10.000000,AutoExposureMaxBrightness=20.000000,AutoExposureSpeedUp=3.000000,AutoExposureSpeedDown=1.000000,HistogramLogMin=-10.000000,HistogramLogMax=20.000000,LocalExposureMethod=Bilateral,LocalExposureHighlightContrastScale=1.000000,LocalExposureShadowContrastScale=1.000000,LocalExposureHighlightContrastCurve=None,LocalExposureShadowContrastCurve=None,LocalExposureHighlightThreshold=0.000000,LocalExposureShadowThreshold=0.000000,LocalExposureDetailStrength=1.000000,LocalExposureBlurredLuminanceBlend=0.600000,LocalExposureBlurredLuminanceKernelSizePercent=50.000000,LocalExposureHighlightThresholdStrength=1.000000,LocalExposureShadowThresholdStrength=1.000000,LocalExposureMiddleGreyBias=0.000000,LensFlareIntensity=1.000000,LensFlareTint=(R=1.000000,G=1.000000,B=1.000000,A=1.000000),LensFlareBokehSize=3.000000,LensFlareThreshold=8.000000,LensFlareBokehShape=None,LensFlareTints[0]=(R=1.000000,G=0.800000,B=0.400000,A=0.600000),LensFlareTints[1]=(R=1.000000,G=1.000000,B=0.600000,A=0.530000),LensFlareTints[2]=(R=0.800000,G=0.800000,B=1.000000,A=0.460000),LensFlareTints[3]=(R=0.500000,G=1.000000,B=0.400000,A=0.390000),LensFlareTints[4]=(R=0.500000,G=0.800000,B=1.000000,A=0.310000),LensFlareTints[5]=(R=0.900000,G=1.000000,B=0.800000,A=0.270000),LensFlareTints[6]=(R=1.000000,G=0.800000,B=0.400000,A=0.220000),LensFlareTints[7]=(R=0.900000,G=0.700000,B=0.700000,A=0.150000),VignetteIntensity=0.400000,Sharpen=0.000000,FilmGrainIntensity=0.000000,FilmGrainIntensityShadows=1.000000,FilmGrainIntensityMidtones=1.000000,FilmGrainIntensityHighlights=1.000000,FilmGrainShadowsMax=0.090000,FilmGrainHighlightsMin=0.500000,FilmGrainHighlightsMax=1.000000,FilmGrainTexelSize=1.000000,FilmGrainTexture=None,AmbientOcclusionIntensity=0.500000,AmbientOcclusionStaticFraction=1.000000,AmbientOcclusionRadius=200.000000,AmbientOcclusionRadiusInWS=False,AmbientOcclusionFadeDistance=8000.000000,AmbientOcclusionFadeRadius=5000.000000,AmbientOcclusionPower=2.000000,AmbientOcclusionBias=3.000000,AmbientOcclusionQuality=50.000000,AmbientOcclusionMipBlend=0.600000,AmbientOcclusionMipScale=1.700000,AmbientOcclusionMipThreshold=0.010000,AmbientOcclusionTemporalBlendWeight=0.100000,RayTracingAO=False,RayTracingAOSamplesPerPixel=1,RayTracingAOIntensity=1.000000,RayTracingAORadius=200.000000,ColorGradingIntensity=1.000000,ColorGradingLUT=None,DepthOfFieldSensorWidth=24.576000,DepthOfFieldSqueezeFactor=1.000000,DepthOfFieldFocalDistance=0.000000,DepthOfFieldDepthBlurAmount=1.000000,DepthOfFieldDepthBlurRadius=0.000000,DepthOfFieldUseHairDepth=False,DepthOfFieldPetzvalBokeh=0.000000,DepthOfFieldPetzvalBokehFalloff=1.000000,DepthOfFieldPetzvalExclusionBoxExtents=(X=0.000000,Y=0.000000),DepthOfFieldPetzvalExclusionBoxRadius=0.000000,DepthOfFieldAspectRatioScalar=1.000000,DepthOfFieldBarrelRadius=5.000000,DepthOfFieldBarrelLength=0.000000,DepthOfFieldMatteBoxFlags[0]=(Pitch=0.000000,Roll=0.000000,Length=0.000000),DepthOfFieldMatteBoxFlags[1]=(Pitch=0.000000,Roll=0.000000,Length=0.000000),DepthOfFieldMatteBoxFlags[2]=(Pitch=0.000000,Roll=0.000000,Length=0.000000),DepthOfFieldFocalRegion=0.000000,DepthOfFieldNearTransitionRegion=300.000000,DepthOfFieldFarTransitionRegion=500.000000,DepthOfFieldScale=0.000000,DepthOfFieldNearBlurSize=15.000000,DepthOfFieldFarBlurSize=15.000000,DepthOfFieldOcclusion=0.400000,DepthOfFieldSkyFocusDistance=0.000000,DepthOfFieldVignetteSize=200.000000,MotionBlurAmount=0.500000,MotionBlurMax=5.000000,MotionBlurTargetFPS=30,MotionBlurPerObjectSize=0.000000,TranslucencyType=Raster,RayTracingTranslucencyMaxRoughness=0.600000,RayTracingTranslucencyRefractionRays=3,RayTracingTranslucencySamplesPerPixel=1,RayTracingTranslucencyMaxPrimaryHitEvents=4,RayTracingTranslucencyMaxSecondaryHitEvents=2,RayTracingTranslucencyShadows=Hard_shadows,RayTracingTranslucencyRefraction=True,RayTracingTranslucencyUseRayTracedRefraction=False,PathTracingMaxBounces=32,PathTracingSamplesPerPixel=2048,PathTracingMaxPathIntensity=24.000000,PathTracingEnableEmissiveMaterials=True,PathTracingEnableReferenceDOF=False,PathTracingEnableReferenceAtmosphere=False,PathTracingEnableDenoiser=True,PathTracingIncludeEmissive=True,PathTracingIncludeDiffuse=True,PathTracingIncludeIndirectDiffuse=True,PathTracingIncludeSpecular=True,PathTracingIncludeIndirectSpecular=True,PathTracingIncludeVolume=True,PathTracingIncludeIndirectVolume=True,UserFlags=0,WeightedBlendables=(Array=))"
+                -
+                  name: "bUseControllerViewRotation"
+                  cpp_type: "uint8"
+                  owner: "/Script/Engine.CameraComponent"
+                  property_flags: "None, raw=0x18001820000000"
+                  array_dim: 1
+                  value: "True"
+              children:
+                []
+    -
+      variable_name: "DefaultCharacterMoverComponent"
+      variable_guid: "1CF1C001-402E-F6AC-9F43-6FAFBB3DCB52"
+      is_default_scene_root: false
+      is_root_node: true
+      component_class: "/MoverExamples/Components/DefaultCharacterMoverComponent.DefaultCharacterMoverComponent_C"
+      component_template: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C:DefaultCharacterMoverComponent_GEN_VARIABLE"
+      attach_to_name: "None"
+      parent_component_or_variable_name: "None"
+      parent_component_owner_class_name: "None"
+      parent_component_native: false
+      category_name: "Default"
+      resolved_parent_component_template: "None"
+      metadata:
+        []
+      component_template_properties:
+        []
+      children:
+        []
+component_templates:
+  []
+inheritable_component_overrides:
+  []
+timelines:
+  []
+functions:
+  -
+    name: "UserConstructionScript"
+    graph: "UserConstructionScript"
+    kind: "Function"
+    generated_function: "/Script/Engine.Actor:UserConstructionScript"
+    function_flags: "Public, BlueprintEvent, Event, raw=0x8020802"
+    extra_flags: "None, raw=0x0"
+    tool_tip: ""
+    category: ""
+    keywords: ""
+    compact_node_title: ""
+    deprecation_message: ""
+    deprecated: false
+    call_in_editor: false
+    thread_safe: false
+    unsafe_during_actor_construction: false
+    enforce_const_correctness: true
+    parameters:
+      []
+    return_values:
+      []
+    local_variables:
+      []
+    metadata_map:
+      []
+generated_functions_by_class_hierarchy:
+  []
+graphs:
+  -
+    name: "UserConstructionScript"
+    path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline:UserConstructionScript"
+    class: "/Script/Engine.EdGraph"
+    kind: "Function"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 1
+    raw_file: "BP_ThirdPersonCharacter_clone2_moverbaseline/Function_UserConstructionScript.txt"
+    structured_file: "BP_ThirdPersonCharacter_clone2_moverbaseline/Function_UserConstructionScript.txt"
+    dot_file: "BP_ThirdPersonCharacter_clone2_moverbaseline/Function_UserConstructionScript.dot"
+    mmid_file: "BP_ThirdPersonCharacter_clone2_moverbaseline/Function_UserConstructionScript.mmid"
+  -
+    name: "EventGraph"
+    path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline:EventGraph"
+    class: "/Script/Engine.EdGraph"
+    kind: "Ubergraph"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 0
+    raw_file: "BP_ThirdPersonCharacter_clone2_moverbaseline/Ubergraph_EventGraph.txt"
+    structured_file: "BP_ThirdPersonCharacter_clone2_moverbaseline/Ubergraph_EventGraph.txt"
+    dot_file: "BP_ThirdPersonCharacter_clone2_moverbaseline/Ubergraph_EventGraph.dot"
+    mmid_file: "BP_ThirdPersonCharacter_clone2_moverbaseline/Ubergraph_EventGraph.mmid"

@@ -31,7 +31,7 @@ def register(bp):
         PlaySlotAnimationAsDynamicMontage.pin("SlotNodeName", "DefaultSlot")
         PlaySlotAnimationAsDynamicMontage.pin("BlendInTime", 0.250000)
         PlaySlotAnimationAsDynamicMontage.pin("BlendOutTime", 0.250000)
-        PlaySlotAnimationAsDynamicMontage.pin("InPlayRate", 1.0)
+        PlaySlotAnimationAsDynamicMontage.pin("InPlayRate", 1.000000)
         PlaySlotAnimationAsDynamicMontage.pin("LoopCount", 1)
         PlaySlotAnimationAsDynamicMontage.pin("BlendOutTriggerTime", -1.000000)
         PlaySlotAnimationAsDynamicMontage.pin("InTimeToStartMontageAt", 0.000000)

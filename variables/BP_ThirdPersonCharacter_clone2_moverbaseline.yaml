@@ -1,0 +1,109 @@
+﻿# BP_ThirdPersonCharacter_clone2_moverbaseline Variables
+# Auto-generated for AI BP -> C++ conversion
+class_info:
+  name: "BP_ThirdPersonCharacter_clone2_moverbaseline"
+  parent_class: "MoverExamplesCharacter"
+  generated_class: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+  asset_path: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline"
+components:
+  -
+    name: "CameraBoom"
+    cpp_type: "USpringArmComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USpringArmComponent> CameraBoom = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USpringArmComponent>(TEXT(\"CameraBoom\"));"
+    attachment: "Capsule"
+  -
+    name: "Capsule"
+    cpp_type: "UCapsuleComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UCapsuleComponent> Capsule = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UCapsuleComponent>(TEXT(\"Capsule\"));"
+    attachment: "RootComponent"
+  -
+    name: "DefaultCharacterMoverComponent"
+    cpp_type: "UDefaultCharacterMoverComponent_C*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UDefaultCharacterMoverComponent_C> DefaultCharacterMoverComponent = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UDefaultCharacterMoverComponent_C>(TEXT(\"DefaultCharacterMoverComponent\"));"
+    attachment: "RootComponent"
+  -
+    name: "FollowCamera"
+    cpp_type: "UCameraComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<UCameraComponent> FollowCamera = nullptr;"
+    cpp_init: "CreateDefaultSubobject<UCameraComponent>(TEXT(\"FollowCamera\"));"
+    attachment: "CameraBoom"
+  -
+    name: "SK_Mannequin"
+    cpp_type: "USkeletalMeshComponent*"
+    uproperty: "VisibleAnywhere, BlueprintReadOnly, Category=\"Components\""
+    cpp_decl: "UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=\"Components\") TObjectPtr<USkeletalMeshComponent> SK_Mannequin = nullptr;"
+    cpp_init: "CreateDefaultSubobject<USkeletalMeshComponent>(TEXT(\"SK_Mannequin\"));"
+    attachment: "Capsule"
+variables:
+  -
+    bp_name: "InputMappingContextsApplied"
+    cpp_name: "InputMappingContextsApplied"
+    bp_type: "category=object, subcategory_object=/Script/EnhancedInput.InputMappingContext, container=Array"
+    cpp_type: "TArray"
+    uproperty: "EditAnywhere, BlueprintReadWrite, Category=\"Default\""
+    default: "(\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_Default.IMC_Default'\",\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_MouseLook.IMC_MouseLook'\")"
+    cpp_decl: "UPROPERTY(EditAnywhere, BlueprintReadWrite, Category=\"Default\") TArray InputMappingContextsApplied;"
+assets:
+  []
+initialization_defaults:
+  cdo_object: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.Default__BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+  generated_class_properties:
+    -
+      name: "DefaultCharacterMoverComponent"
+      cpp_type: "UDefaultCharacterMoverComponent_C*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    -
+      name: "FollowCamera"
+      cpp_type: "UCameraComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    -
+      name: "CameraBoom"
+      cpp_type: "USpringArmComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    -
+      name: "SK_Mannequin"
+      cpp_type: "USkeletalMeshComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    -
+      name: "Capsule"
+      cpp_type: "UCapsuleComponent*"
+      default_value: "None"
+      declared_member_variable: false
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+    -
+      name: "InputMappingContextsApplied"
+      cpp_type: "TArray"
+      default_value: "(\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_Default.IMC_Default'\",\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_MouseLook.IMC_MouseLook'\")"
+      declared_member_variable: true
+      owner: "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C"
+  component_template_defaults:
+    []
+  inheritable_component_overrides_defaults:
+    []
+  timeline_defaults:
+    []
+  function_local_variable_defaults:
+    []
+enums:
+  []
+structs:
+  []
+blueprint_native_events:
+  []
+overrides:
+  []
