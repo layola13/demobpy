@@ -73,6 +73,8 @@ def register(bp):
         Add_DoubleDouble_AirJump = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(224, -464))
         Add_DoubleDouble_AirJump.pin("B", 1.0)
         Set_AirJumpCount = g.set_var("AirJumpCount", pos=(480, -464))
+        Set_FallLoopActive_Reset = g.set_var("FallLoopActive", pos=(-928, -520))
+        Set_FallLoopActive_Reset.pin("FallLoopActive", False)
 
         MakeVector_ZeroIntent = g.call("KismetMathLibrary::MakeVector", pos=(-1344, -736))
         MakeVector_ZeroIntent.pin("self", "/Script/Engine.Default__KismetMathLibrary")
@@ -222,6 +224,42 @@ def register(bp):
         Set_FaceCameraPulseActive_False = g.set_var("FaceCameraPulseActive", pos=(352, 1712))
         Set_FaceCameraPulseActive_False.pin("FaceCameraPulseActive", False)
 
+        DefaultCharacterMoverComponent_FallLoop = g.get_var("DefaultCharacterMoverComponent", pos=(-1184, 2112))
+        IsFalling_FallLoop = g.call("CharacterMoverComponent::IsFalling", pos=(-928, 2064))
+        GetVelocity_FallLoop = g.call("MoverComponent::GetVelocity", pos=(-928, 2192))
+        BreakVector_FallLoop = g.call("KismetMathLibrary::BreakVector", pos=(-704, 2192))
+        BreakVector_FallLoop.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Less_DoubleDouble_FallLoop = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-480, 2192))
+        Less_DoubleDouble_FallLoop.pin("B", 0.0)
+        BooleanAND_FallDescending = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(-256, 2128))
+        BooleanAND_FallDescending.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        FallLoopActive = g.get_var("FallLoopActive", pos=(-704, 2320))
+        Not_PreBool_FallLoopInactive = g.call("KismetMathLibrary::Not_PreBool", pos=(-480, 2320))
+        Not_PreBool_FallLoopInactive.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        BooleanAND_StartFallLoop = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(-32, 2192))
+        BooleanAND_StartFallLoop.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_StartFallLoop = g.branch(pos=(192, 2192))
+        PlaySlotAnimationAsDynamicMontage_FallLoop = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage", pos=(448, 2192))
+        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Fall_Loop.MM_Fall_Loop")
+        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("SlotNodeName", "DefaultSlot")
+        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("BlendInTime", 0.10)
+        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("BlendOutTime", 0.10)
+        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("InPlayRate", 1.0)
+        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("LoopCount", 9999)
+        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("BlendOutTriggerTime", -1.0)
+        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("InTimeToStartMontageAt", 0.0)
+        Set_FallLoopActive_True = g.set_var("FallLoopActive", pos=(704, 2192))
+        Set_FallLoopActive_True.pin("FallLoopActive", True)
+        Not_PreBool_IsFalling = g.call("KismetMathLibrary::Not_PreBool", pos=(-480, 2448))
+        Not_PreBool_IsFalling.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        BooleanAND_StopFallLoop = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(-32, 2448))
+        BooleanAND_StopFallLoop.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_StopFallLoop = g.branch(pos=(192, 2448))
+        Montage_Stop_FallLoop = g.call("AnimInstance::Montage_Stop", pos=(448, 2448))
+        Montage_Stop_FallLoop.pin("InBlendOutTime", 0.10)
+        Set_FallLoopActive_False = g.set_var("FallLoopActive", pos=(704, 2448))
+        Set_FallLoopActive_False.pin("FallLoopActive", False)
+
         EnhancedInputAction_Move.ActionValue_X >> Set_MoveForwardAxis.MoveForwardAxis
         EnhancedInputAction_MouseLook.ActionValue_X >> Aim["X Axis"]
         EnhancedInputAction_MouseLook.ActionValue_Y >> Aim["Y Axis"]
@@ -229,14 +267,30 @@ def register(bp):
         DefaultCharacterMoverComponent_Jump.value >> CanActorJump_Jump.self_
         DefaultCharacterMoverComponent_Jump.value >> Jump_Ground.self_
         DefaultCharacterMoverComponent_Jump.value >> Jump_Air.self_
+        DefaultCharacterMoverComponent_FallLoop.value >> IsFalling_FallLoop.self_
+        DefaultCharacterMoverComponent_FallLoop.value >> GetVelocity_FallLoop.self_
         SK_Mannequin.value >> GetAnimInstance.self_
         GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_Ground.self_
         GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage.self_
+        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_FallLoop.self_
+        GetAnimInstance.result >> Montage_Stop_FallLoop.self_
         CanActorJump_Jump.result >> Branch_GroundJump.condition
         AirJumpCount.value >> Less_DoubleDouble_AirJump.A
         Less_DoubleDouble_AirJump.result >> Branch_AirJumpAvailable.condition
         AirJumpCount.value >> Add_DoubleDouble_AirJump.A
         Add_DoubleDouble_AirJump.result >> Set_AirJumpCount.AirJumpCount
+        GetVelocity_FallLoop.result >> BreakVector_FallLoop.InVec
+        BreakVector_FallLoop.Z >> Less_DoubleDouble_FallLoop.A
+        IsFalling_FallLoop.result >> BooleanAND_FallDescending.A
+        Less_DoubleDouble_FallLoop.result >> BooleanAND_FallDescending.B
+        FallLoopActive.value >> Not_PreBool_FallLoopInactive.A
+        BooleanAND_FallDescending.result >> BooleanAND_StartFallLoop.A
+        Not_PreBool_FallLoopInactive.result >> BooleanAND_StartFallLoop.B
+        BooleanAND_StartFallLoop.result >> Branch_StartFallLoop.condition
+        IsFalling_FallLoop.result >> Not_PreBool_IsFalling.A
+        FallLoopActive.value >> BooleanAND_StopFallLoop.A
+        Not_PreBool_IsFalling.result >> BooleanAND_StopFallLoop.B
+        BooleanAND_StopFallLoop.result >> Branch_StopFallLoop.condition
 
         DefaultCharacterMoverComponent_Face.value >> IsFalling_FaceCamera.self_
         IsFalling_FaceCamera.result >> Branch_FaceCameraAir.condition
@@ -296,7 +350,8 @@ def register(bp):
         EnhancedInputAction_Move["Triggered"] >> Set_MoveForwardAxis.exec
         EnhancedInputAction_Move["Completed"] >> Set_MoveForwardAxis_Zero.exec
 
-        EnhancedInputAction_Jump["Started"] >> Branch_GroundJump.exec
+        EnhancedInputAction_Jump["Started"] >> Set_FallLoopActive_Reset.exec
+        Set_FallLoopActive_Reset.then >> Branch_GroundJump.exec
         Branch_GroundJump.true_ >> Set_AirJumpCount_Zero.exec
         Set_AirJumpCount_Zero.then >> PlaySlotAnimationAsDynamicMontage_Ground.exec
         PlaySlotAnimationAsDynamicMontage_Ground.then >> Jump_Ground.exec
@@ -331,6 +386,7 @@ def register(bp):
         Sequence_0["then_0"] >> Branch_18.exec
         Sequence_0["then_1"] >> Branch_22.exec
         Sequence_0["then_2"] >> Branch_FacePulseActive.exec
+        Sequence_0["then_3"] >> Branch_StartFallLoop.exec
 
         Branch_18.true_ >> Set_DashBlurElapsed_1.exec
         Branch_18.false_ >> Branch_20.exec
@@ -358,3 +414,9 @@ def register(bp):
         Set_FaceCameraPulseElapsed.then >> Branch_FacePulseContinue.exec
         Branch_FacePulseContinue.true_ >> SetControlRotation.exec
         Branch_FacePulseContinue.false_ >> Set_FaceCameraPulseActive_False.exec
+        Branch_StartFallLoop.true_ >> PlaySlotAnimationAsDynamicMontage_FallLoop.exec
+        Branch_StartFallLoop.false_ >> Branch_StopFallLoop.exec
+        PlaySlotAnimationAsDynamicMontage_FallLoop.then >> Set_FallLoopActive_True.exec
+        Set_FallLoopActive_True.then >> Branch_StopFallLoop.exec
+        Branch_StopFallLoop.true_ >> Montage_Stop_FallLoop.exec
+        Montage_Stop_FallLoop.then >> Set_FallLoopActive_False.exec
