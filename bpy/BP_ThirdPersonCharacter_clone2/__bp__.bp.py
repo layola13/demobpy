@@ -46,7 +46,7 @@ bp.default("bUseControllerRotationYaw", False)
 # ── Inherited Component Defaults ────────────────────────
 bp.inherited_component("CollisionCylinder", properties={"CapsuleHalfHeight": 90.0, "CapsuleRadius": 35.0, "bUseSystemDefaultObstacleAreaClass": False, "AreaClassOverride": "/Script/NavigationSystem.NavArea_Obstacle"})
 bp.inherited_component("CharMoveComp", properties={"JumpZVelocity": 500.0, "MaxAcceleration": 1500.0, "MinAnalogWalkSpeed": 20.0, "BrakingFrictionFactor": 1.0, "BrakingDecelerationWalking": 2000.0, "BrakingDecelerationFalling": 1500.0, "AirControl": 0.35, "PerchRadiusThreshold": 15.0, "RotationRate": "(Pitch=0.000000,Yaw=500.000000,Roll=0.000000)", "bUseSeparateBrakingFriction": True, "bOrientRotationToMovement": True, "FixedPathBrakingDistance": 200.0, "bUseAccelerationForPaths": True, "bUseFixedBrakingDistanceForPaths": True, "NavMovementProperties": "(FixedPathBrakingDistance=200.000000,bUseAccelerationForPaths=True,bUseFixedBrakingDistanceForPaths=True)", "NavAgentProps": "(AgentRadius=42.000000,AgentHeight=192.000000)"})
-bp.inherited_component("CharacterMesh0", properties={"AnimClass": "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed_C", "ClothingSimulationFactory": "/Script/ClothingSystemRuntimeNv.ClothingSimulationFactoryNv", "SkeletalMesh": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "SkinnedAsset": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "BodyInstance": "(MassInKgOverride=85.812500)", "RelativeLocation": "(X=0.000000,Y=0.000000,Z=-97.000000)", "RelativeRotation": "(Pitch=0.000000,Yaw=-92.000000,Roll=0.000000)"})
+bp.inherited_component("CharacterMesh0", properties={"AnimClass": "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C", "ClothingSimulationFactory": "/Script/ClothingSystemRuntimeNv.ClothingSimulationFactoryNv", "SkeletalMesh": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "SkinnedAsset": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "BodyInstance": "(MassInKgOverride=85.812500)", "RelativeLocation": "(X=0.000000,Y=0.000000,Z=-97.000000)", "RelativeRotation": "(Pitch=0.000000,Yaw=-92.000000,Roll=0.000000)"})
 
 # ── Components ──────────────────────────────────────────
 bp.component("CameraBoom", class_name="SpringArmComponent", parent="CollisionCylinder", properties={"TargetArmLength": 400.0, "bUsePawnControlRotation": True})
@@ -60,4 +60,3 @@ bp.interface("/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C")
 bp.build()
 for _graph_module in _GRAPH_MODULES:
     _graph_module.register(bp)
-

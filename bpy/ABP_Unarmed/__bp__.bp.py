@@ -31,12 +31,14 @@ bp.var("GroundSpeed", "real/double", container="single", default="0.000000")
 bp.var("Direction", "real/double", container="single", default="0.000000")
 bp.var("ShouldMove", "bool", container="single", default="False")
 bp.var("IsFalling", "bool", container="single", default="False")
-bp.var("LocomotionDatabase", "object/PoseSearchDatabase", container="single", default="None")
-bp.var("LocomotionChooser", "object/ChooserTable", container="single", default="None")
+bp.var("LocomotionDatabase", "object/PoseSearchDatabase", container="single", default="/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded")
+bp.var("LocomotionChooser", "object/ChooserTable", container="single", default="/Game/Characters/Mannequins/Animations/CT_Locomotion.CT_Locomotion")
 
 # ── Class Defaults ──────────────────────────────────────
 bp.default("TargetSkeleton", "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin")
 bp.default("PreviewSkeletalMesh", "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple")
+bp.default("LocomotionDatabase", "/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded")
+bp.default("LocomotionChooser", "/Game/Characters/Mannequins/Animations/CT_Locomotion.CT_Locomotion")
 
 # ── Inherited Component Defaults ────────────────────────
 

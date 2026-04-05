@@ -19,10 +19,10 @@ def register(bp):
 
         # Nodes
         AnimGraphNode_Root = g.node(type="AnimGraphNode_Root", pos=(32, 80))
-        AnimGraphNode_MotionMatching = g.node(type="AnimGraphNode_MotionMatching", pos=(-992, 64))
-        LocomotionDatabase = g.get_var("LocomotionDatabase", pos=(-1216, 32))
-        AnimGraphNode_PoseSearchHistoryCollector = g.node(type="AnimGraphNode_PoseSearchHistoryCollector", pos=(-736, 112))
-        AnimGraphNode_PoseSearchHistoryCollector.set_extra_prop("Node", "(bGenerateTrajectory=True)")
+        AnimGraphNode_BlendSpacePlayer = g.node(type="AnimGraphNode_BlendSpacePlayer", pos=(-992, 96))
+        AnimGraphNode_BlendSpacePlayer.set_extra_prop("Node", "(GroupName=\"Locomotion\",GroupRole=CanBeLeader,bOverridePositionWhenJoiningSyncGroupAsLeader=False,Method=SyncGroup,bIgnoreForRelevancyTest=False,X=0.000000,Y=0.000000,PlayRate=1.000000,bLoop=True,bResetPlayTimeWhenBlendSpaceChanges=True,StartPosition=0.000000,BlendSpace=\"/Script/Engine.BlendSpace'/Game/Characters/Mannequins/Anims/Unarmed/BS_Idle_Walk_Run.BS_Idle_Walk_Run'\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))")
+        GroundSpeed = g.get_var("GroundSpeed", pos=(-1248, 160))
+        Direction = g.get_var("Direction", pos=(-1248, 48))
         AnimGraphNode_Slot = g.node(type="AnimGraphNode_Slot", pos=(-480, 128))
         AnimGraphNode_Slot.set_extra_prop("Node", "(SlotName=\"DefaultSlot\")")
         IsFalling = g.get_var("IsFalling", pos=(-224, 336))
@@ -36,9 +36,9 @@ def register(bp):
         AnimGraphNode_ControlRig.set_extra_prop("CustomPinProperties", "((PropertyName=\"ShouldDoIKTrace\",bShowPin=True,bCanToggleVisibility=True,bIsOverrideEnabled=False))")
 
         # Data flow
-        LocomotionDatabase.value >> AnimGraphNode_MotionMatching.Database
-        AnimGraphNode_MotionMatching.Pose >> AnimGraphNode_PoseSearchHistoryCollector.Source
-        AnimGraphNode_PoseSearchHistoryCollector.Pose >> AnimGraphNode_Slot.Source
+        GroundSpeed.value >> AnimGraphNode_BlendSpacePlayer.Y
+        Direction.value >> AnimGraphNode_BlendSpacePlayer.X
+        AnimGraphNode_BlendSpacePlayer.Pose >> AnimGraphNode_Slot.Source
         AnimGraphNode_Slot.Pose >> AnimGraphNode_ControlRig.Source
         IsFalling.value >> Not_PreBool.A
         Not_PreBool.result >> AnimGraphNode_ControlRig.ShouldDoIKTrace

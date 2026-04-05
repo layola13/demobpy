@@ -31,9 +31,10 @@ def register(bp):
         EvaluateChooser = g.call("ChooserFunctionLibrary::EvaluateChooser", pos=(-432, -864))
         EvaluateChooser.pin("ObjectClass", "/Script/CoreUObject.Object")
         Set_LocomotionDatabase_Fallback = g.set_var("LocomotionDatabase", pos=(-48, -768))
-        Set_LocomotionDatabase_Fallback.pin("LocomotionDatabase", "/Game/Characters/Mannequins/Animations/PSD_Locomotion.PSD_Locomotion")
+        Set_LocomotionDatabase_Fallback.pin("LocomotionDatabase", "/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded")
         DynamicCast_1 = g.cast("/Script/PoseSearch.PoseSearchDatabase", pos=(192, -848))
         Set_LocomotionDatabase = g.set_var("LocomotionDatabase", pos=(448, -848))
+        IsValid = g.node(type="MacroInstance", name="IsValid", target_type="/Engine/EditorBlueprintResources/StandardMacros.StandardMacros:IsValid")
         Sequence_0 = g.sequence(pos=(-528, -112))
         Set_Velocity = g.set_var("Velocity", pos=(144, -224))
         MovementComponent = g.get_var("MovementComponent", pos=(-240, -176))
@@ -76,6 +77,7 @@ def register(bp):
         Set_Character.Output_Get >> GetMoverComponent.self_
         Set_Character.Output_Get >> EvaluateChooser.ContextObject
         GetMoverComponent.result >> Set_MovementComponent.MovementComponent
+        Set_MovementComponent.Output_Get >> IsValid.InputObject
         LocomotionChooser.value >> EvaluateChooser.ChooserTable
         EvaluateChooser.result >> DynamicCast_1.Object
         DynamicCast_1["AsPose Search Database"] >> Set_LocomotionDatabase.LocomotionDatabase
@@ -102,12 +104,12 @@ def register(bp):
         Select_0.result >> Set_Direction.Direction
 
         # Exec flow
-        BlueprintUpdateAnimation.then >> Character.exec
+        BlueprintUpdateAnimation.then >> DynamicCast_0.exec
         BlueprintInitializeAnimation.then >> DynamicCast_0.exec
-        Character.then >> Sequence_0.exec
         DynamicCast_0.then >> Set_Character.exec
         Set_Character.then >> Set_MovementComponent.exec
-        Set_MovementComponent.then >> Set_LocomotionDatabase_Fallback.exec
+        Set_MovementComponent.then >> IsValid.exec
+        IsValid["Is Valid"] >> Sequence_0.exec
         Set_LocomotionDatabase_Fallback.then >> DynamicCast_1.exec
         DynamicCast_1.then >> Set_LocomotionDatabase.exec
         Sequence_0["then_0"] >> Set_Velocity.exec
@@ -115,3 +117,4 @@ def register(bp):
         Sequence_0["then_2"] >> Set_IsFalling.exec
         Set_Velocity.then >> Set_GroundSpeed.exec
         Set_GroundSpeed.then >> Set_Direction.exec
+        Set_Direction.then >> Set_LocomotionDatabase_Fallback.exec
