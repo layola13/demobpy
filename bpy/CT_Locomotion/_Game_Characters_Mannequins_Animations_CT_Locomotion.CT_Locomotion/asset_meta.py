@@ -8,14 +8,22 @@ META = {
   "outer": "/Game/Characters/Mannequins/Animations/CT_Locomotion",
   "package": "/Game/Characters/Mannequins/Animations/CT_Locomotion",
   "properties": {
-    "FallbackResult": "/Script/Chooser.AssetChooser(Asset=\"/Script/PoseSearch.PoseSearchDatabase'/Game/Characters/Mannequins/Animations/PSD_Locomotion.PSD_Locomotion'\")",
-    "OutputObjectType": "/Script/CoreUObject.Class'/Script/PoseSearch.PoseSearchDatabase'"
+    "FallbackResult": "/Script/Chooser.AssetChooser(Asset=\"/Script/PoseSearch.PoseSearchDatabase'/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded'\")",
+    "ColumnsStructs": "(/Script/Chooser.BoolColumn(InputValue=/Script/Chooser.BoolContextProperty(Binding=(PropertyBindingChain=(\"GetMoverComponent\",\"IsFalling\"),ContextIndex=0,IsBoundToRoot=False,DisplayName=\"\")),DefaultRowValue=MatchAny,RowValuesWithAny=(MatchFalse,MatchTrue),bDisabled=False,EditorColumnWidth=200.000000))",
+    "OutputObjectType": "/Script/CoreUObject.Class'/Script/PoseSearch.PoseSearchDatabase'",
+    "ContextData": "(/Script/Chooser.ContextObjectTypeClass(Class=\"/Script/CoreUObject.Class'/Script/MoverExamples.MoverExamplesCharacter'\",Direction=ReadWrite))"
   },
   "subobjects": [],
   "chooser_result_type": "ObjectResult",
   "chooser_output_object_type": "/Script/PoseSearch.PoseSearchDatabase",
-  "chooser_fallback_asset": "/Game/Characters/Mannequins/Animations/PSD_Locomotion.PSD_Locomotion",
+  "chooser_fallback_asset": "/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded",
   "chooser_result_assets": [
-    "/Game/Characters/Mannequins/Animations/PSD_Locomotion.PSD_Locomotion"
-  ]
+    "/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded",
+    "/Game/Characters/Mannequins/Animations/PSD_Locomotion_Airborne.PSD_Locomotion_Airborne"
+  ],
+  "chooser_fallback_result_text": "/Script/Chooser.AssetChooser(Asset=\"/Script/PoseSearch.PoseSearchDatabase'/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded'\")",
+  "chooser_results_structs_text": "(/Script/Chooser.AssetChooser(Asset=\"/Script/PoseSearch.PoseSearchDatabase'/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded'\"),/Script/Chooser.AssetChooser(Asset=\"/Script/PoseSearch.PoseSearchDatabase'/Game/Characters/Mannequins/Animations/PSD_Locomotion_Airborne.PSD_Locomotion_Airborne'\"))",
+  "chooser_columns_structs_text": "(/Script/Chooser.BoolColumn(InputValue=/Script/Chooser.BoolContextProperty(Binding=(PropertyBindingChain=(\"GetMoverComponent\",\"IsFalling\"),ContextIndex=0,IsBoundToRoot=False,DisplayName=\"\")),DefaultRowValue=MatchAny,RowValuesWithAny=(MatchFalse,MatchTrue),bDisabled=False,EditorColumnWidth=200.000000))",
+  "chooser_disabled_rows_text": "(False,False)",
+  "chooser_structs_export_version": 1
 }

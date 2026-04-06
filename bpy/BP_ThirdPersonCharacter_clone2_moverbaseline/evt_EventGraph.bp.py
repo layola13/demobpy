@@ -37,6 +37,12 @@ def register(bp):
         Set_MoveForwardAxis = g.set_var("MoveForwardAxis", pos=(-1088, -304))
         Set_MoveForwardAxis_Zero = g.set_var("MoveForwardAxis", pos=(-1088, -160))
         Set_MoveForwardAxis_Zero.pin("MoveForwardAxis", 0.0)
+        LandingRecoveryActive_Move = g.get_var("LandingRecoveryActive", pos=(-896, -256))
+        Branch_InterruptLanding = g.branch(pos=(-704, -256))
+        Montage_Stop_Landing = g.call("AnimInstance::Montage_Stop", pos=(-480, -256))
+        Montage_Stop_Landing.pin("InBlendOutTime", 0.05)
+        Set_LandingRecoveryActive_False = g.set_var("LandingRecoveryActive", pos=(-224, -256))
+        Set_LandingRecoveryActive_False.pin("LandingRecoveryActive", False)
         Aim = g.call("Aim", pos=(-1088, -432))
 
         DefaultCharacterMoverComponent_Jump = g.get_var("DefaultCharacterMoverComponent", pos=(-1184, -576))
@@ -75,6 +81,8 @@ def register(bp):
         Set_AirJumpCount = g.set_var("AirJumpCount", pos=(480, -464))
         Set_FallLoopActive_Reset = g.set_var("FallLoopActive", pos=(-928, -520))
         Set_FallLoopActive_Reset.pin("FallLoopActive", False)
+        Set_LandingRecoveryActive_Reset = g.set_var("LandingRecoveryActive", pos=(-704, -520))
+        Set_LandingRecoveryActive_Reset.pin("LandingRecoveryActive", False)
 
         MakeVector_ZeroIntent = g.call("KismetMathLibrary::MakeVector", pos=(-1344, -736))
         MakeVector_ZeroIntent.pin("self", "/Script/Engine.Default__KismetMathLibrary")
@@ -259,6 +267,36 @@ def register(bp):
         Montage_Stop_FallLoop.pin("InBlendOutTime", 0.10)
         Set_FallLoopActive_False = g.set_var("FallLoopActive", pos=(704, 2448))
         Set_FallLoopActive_False.pin("FallLoopActive", False)
+        Sequence_Landed = g.sequence(pos=(-32, 2704))
+        WasFallingLastTick = g.get_var("WasFallingLastTick", pos=(-704, 2704))
+        BooleanAND_LandedEdge = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(-288, 2704))
+        BooleanAND_LandedEdge.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_PlayLand = g.branch(pos=(192, 2704))
+        PlaySlotAnimationAsDynamicMontage_Land = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage", pos=(448, 2704))
+        PlaySlotAnimationAsDynamicMontage_Land.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Land.MM_Land")
+        PlaySlotAnimationAsDynamicMontage_Land.pin("SlotNodeName", "DefaultSlot")
+        PlaySlotAnimationAsDynamicMontage_Land.pin("BlendInTime", 0.10)
+        PlaySlotAnimationAsDynamicMontage_Land.pin("BlendOutTime", 0.15)
+        PlaySlotAnimationAsDynamicMontage_Land.pin("InPlayRate", 1.0)
+        PlaySlotAnimationAsDynamicMontage_Land.pin("LoopCount", 1)
+        PlaySlotAnimationAsDynamicMontage_Land.pin("BlendOutTriggerTime", -1.0)
+        PlaySlotAnimationAsDynamicMontage_Land.pin("InTimeToStartMontageAt", 0.0)
+        Set_LandingRecoveryActive_True = g.set_var("LandingRecoveryActive", pos=(704, 2704))
+        Set_LandingRecoveryActive_True.pin("LandingRecoveryActive", True)
+        Set_WasFallingLastTick = g.set_var("WasFallingLastTick", pos=(448, 2832))
+        LandingRecoveryActive_Tick = g.get_var("LandingRecoveryActive", pos=(-704, 2960))
+        MoveForwardAxis_LandInterrupt = g.get_var("MoveForwardAxis", pos=(-704, 3088))
+        Abs_MoveForwardAxis_LandInterrupt = g.call("KismetMathLibrary::Abs", pos=(-448, 3088))
+        Abs_MoveForwardAxis_LandInterrupt.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Greater_DoubleDouble_LandInterrupt = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-192, 3088))
+        Greater_DoubleDouble_LandInterrupt.pin("B", 0.1)
+        BooleanAND_LandInterrupt = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(64, 2960))
+        BooleanAND_LandInterrupt.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_InterruptLanding_Tick = g.branch(pos=(320, 2960))
+        Montage_Stop_Landing_Tick = g.call("AnimInstance::Montage_Stop", pos=(576, 2960))
+        Montage_Stop_Landing_Tick.pin("InBlendOutTime", 0.05)
+        Set_LandingRecoveryActive_False_Tick = g.set_var("LandingRecoveryActive", pos=(832, 2960))
+        Set_LandingRecoveryActive_False_Tick.pin("LandingRecoveryActive", False)
 
         EnhancedInputAction_Move.ActionValue_X >> Set_MoveForwardAxis.MoveForwardAxis
         EnhancedInputAction_MouseLook.ActionValue_X >> Aim["X Axis"]
@@ -270,9 +308,13 @@ def register(bp):
         DefaultCharacterMoverComponent_FallLoop.value >> IsFalling_FallLoop.self_
         DefaultCharacterMoverComponent_FallLoop.value >> GetVelocity_FallLoop.self_
         SK_Mannequin.value >> GetAnimInstance.self_
+        LandingRecoveryActive_Move.value >> Branch_InterruptLanding.condition
         GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_Ground.self_
         GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage.self_
         GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_FallLoop.self_
+        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_Land.self_
+        GetAnimInstance.result >> Montage_Stop_Landing.self_
+        GetAnimInstance.result >> Montage_Stop_Landing_Tick.self_
         GetAnimInstance.result >> Montage_Stop_FallLoop.self_
         CanActorJump_Jump.result >> Branch_GroundJump.condition
         AirJumpCount.value >> Less_DoubleDouble_AirJump.A
@@ -291,6 +333,15 @@ def register(bp):
         FallLoopActive.value >> BooleanAND_StopFallLoop.A
         Not_PreBool_IsFalling.result >> BooleanAND_StopFallLoop.B
         BooleanAND_StopFallLoop.result >> Branch_StopFallLoop.condition
+        WasFallingLastTick.value >> BooleanAND_LandedEdge.A
+        Not_PreBool_IsFalling.result >> BooleanAND_LandedEdge.B
+        BooleanAND_LandedEdge.result >> Branch_PlayLand.condition
+        IsFalling_FallLoop.result >> Set_WasFallingLastTick.WasFallingLastTick
+        LandingRecoveryActive_Tick.value >> BooleanAND_LandInterrupt.A
+        MoveForwardAxis_LandInterrupt.value >> Abs_MoveForwardAxis_LandInterrupt.A
+        Abs_MoveForwardAxis_LandInterrupt.result >> Greater_DoubleDouble_LandInterrupt.A
+        Greater_DoubleDouble_LandInterrupt.result >> BooleanAND_LandInterrupt.B
+        BooleanAND_LandInterrupt.result >> Branch_InterruptLanding_Tick.condition
 
         DefaultCharacterMoverComponent_Face.value >> IsFalling_FaceCamera.self_
         IsFalling_FaceCamera.result >> Branch_FaceCameraAir.condition
@@ -348,13 +399,17 @@ def register(bp):
 
         EnhancedInputAction_MouseLook["Triggered"] >> Aim.exec
         EnhancedInputAction_Move["Triggered"] >> Set_MoveForwardAxis.exec
+        Set_MoveForwardAxis.then >> Branch_InterruptLanding.exec
+        Branch_InterruptLanding.true_ >> Montage_Stop_Landing.exec
+        Montage_Stop_Landing.then >> Set_LandingRecoveryActive_False.exec
         EnhancedInputAction_Move["Completed"] >> Set_MoveForwardAxis_Zero.exec
 
         EnhancedInputAction_Jump["Started"] >> Set_FallLoopActive_Reset.exec
-        Set_FallLoopActive_Reset.then >> Branch_GroundJump.exec
-        Branch_GroundJump.true_ >> Set_AirJumpCount_Zero.exec
-        Set_AirJumpCount_Zero.then >> PlaySlotAnimationAsDynamicMontage_Ground.exec
-        PlaySlotAnimationAsDynamicMontage_Ground.then >> Jump_Ground.exec
+        Set_FallLoopActive_Reset.then >> Set_LandingRecoveryActive_Reset.exec
+        Set_LandingRecoveryActive_Reset.then >> Branch_GroundJump.exec
+        Branch_GroundJump.true_ >> PlaySlotAnimationAsDynamicMontage_Ground.exec
+        PlaySlotAnimationAsDynamicMontage_Ground.then >> Set_AirJumpCount_Zero.exec
+        Set_AirJumpCount_Zero.then >> Jump_Ground.exec
         Branch_GroundJump.false_ >> Branch_AirJumpAvailable.exec
         Branch_AirJumpAvailable.true_ >> PlaySlotAnimationAsDynamicMontage.exec
         PlaySlotAnimationAsDynamicMontage.then >> Jump_Air.exec
@@ -387,6 +442,7 @@ def register(bp):
         Sequence_0["then_1"] >> Branch_22.exec
         Sequence_0["then_2"] >> Branch_FacePulseActive.exec
         Sequence_0["then_3"] >> Branch_StartFallLoop.exec
+        Sequence_0["then_4"] >> Sequence_Landed.exec
 
         Branch_18.true_ >> Set_DashBlurElapsed_1.exec
         Branch_18.false_ >> Branch_20.exec
@@ -420,3 +476,10 @@ def register(bp):
         Set_FallLoopActive_True.then >> Branch_StopFallLoop.exec
         Branch_StopFallLoop.true_ >> Montage_Stop_FallLoop.exec
         Montage_Stop_FallLoop.then >> Set_FallLoopActive_False.exec
+        Sequence_Landed["then_0"] >> Branch_PlayLand.exec
+        Sequence_Landed["then_1"] >> Set_WasFallingLastTick.exec
+        Sequence_Landed["then_2"] >> Branch_InterruptLanding_Tick.exec
+        Branch_PlayLand.true_ >> PlaySlotAnimationAsDynamicMontage_Land.exec
+        PlaySlotAnimationAsDynamicMontage_Land.then >> Set_LandingRecoveryActive_True.exec
+        Branch_InterruptLanding_Tick.true_ >> Montage_Stop_Landing_Tick.exec
+        Montage_Stop_Landing_Tick.then >> Set_LandingRecoveryActive_False_Tick.exec

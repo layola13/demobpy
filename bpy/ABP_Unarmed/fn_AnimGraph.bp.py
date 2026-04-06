@@ -22,9 +22,11 @@ def register(bp):
         AnimGraphNode_MotionMatching = g.node(type="AnimGraphNode_MotionMatching", pos=(-992, 64))
         LocomotionDatabase = g.get_var("LocomotionDatabase", pos=(-1216, 32))
         AnimGraphNode_PoseSearchHistoryCollector = g.node(type="AnimGraphNode_PoseSearchHistoryCollector", pos=(-736, 112))
-        AnimGraphNode_PoseSearchHistoryCollector.set_extra_prop("Node", "(bGenerateTrajectory=True)")
+        AnimGraphNode_PoseSearchHistoryCollector.set_extra_prop("Node", "(bGenerateTrajectory=False)")
+        AnimGraphNode_PoseSearchHistoryCollector.set_extra_prop("CustomPinProperties", "((PropertyName=\"TransformTrajectory\",bShowPin=True,bCanToggleVisibility=True,bIsOverrideEnabled=False))")
         AnimGraphNode_Slot = g.node(type="AnimGraphNode_Slot", pos=(-480, 128))
         AnimGraphNode_Slot.set_extra_prop("Node", "(SlotName=\"DefaultSlot\")")
+        TransformTrajectory = g.get_var("TransformTrajectory", pos=(-976, 272))
         IsFalling = g.get_var("IsFalling", pos=(-224, 336))
         Not_PreBool = g.call("KismetMathLibrary::Not_PreBool", pos=(-224, 288))
         Not_PreBool.pin("self", "/Script/Engine.Default__KismetMathLibrary")
@@ -38,6 +40,7 @@ def register(bp):
         # Data flow
         LocomotionDatabase.value >> AnimGraphNode_MotionMatching.Database
         AnimGraphNode_MotionMatching.Pose >> AnimGraphNode_PoseSearchHistoryCollector.Source
+        TransformTrajectory.value >> AnimGraphNode_PoseSearchHistoryCollector.TransformTrajectory
         AnimGraphNode_PoseSearchHistoryCollector.Pose >> AnimGraphNode_Slot.Source
         AnimGraphNode_Slot.Pose >> AnimGraphNode_ControlRig.Source
         IsFalling.value >> Not_PreBool.A
