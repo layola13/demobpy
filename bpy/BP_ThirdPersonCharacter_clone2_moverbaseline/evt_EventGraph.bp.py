@@ -3,7 +3,6 @@ import importlib.util
 import os
 from ue_bp_dsl import *
 
-
 def _load_meta():
     meta_path = os.path.join(os.path.dirname(__file__), "evt_EventGraph_meta.py")
     spec = importlib.util.spec_from_file_location("_exportbpy_meta_evt_EventGraph_meta", meta_path)
@@ -13,473 +12,592 @@ def _load_meta():
     spec.loader.exec_module(module)
     return getattr(module, "META", {})
 
-
 META = _load_meta()
-
 
 def register(bp):
     with bp.event_graph("EventGraph") as g:
-        EnhancedInputAction_Move = g.node(type="EnhancedInputAction", pos=(-1536, -256))
-        EnhancedInputAction_Move.set_extra_prop("InputAction", "/Game/Input/IA_Move_Mover.IA_Move_Mover")
-        EnhancedInputAction_MouseLook = g.node(type="EnhancedInputAction", pos=(-1536, -416))
-        EnhancedInputAction_MouseLook.set_extra_prop("InputAction", "/Game/Input/Actions/IA_MouseLook.IA_MouseLook")
-        EnhancedInputAction_Jump = g.node(type="EnhancedInputAction", pos=(-1536, -576))
-        EnhancedInputAction_Jump.set_extra_prop("InputAction", "/Game/Input/Actions/IA_Jump.IA_Jump")
-        EnhancedInputAction_FaceCamera = g.node(type="EnhancedInputAction", pos=(-1536, -736))
-        EnhancedInputAction_FaceCamera.set_extra_prop("InputAction", "/Game/Input/IA_FaceCamera.IA_FaceCamera")
-        EnhancedInputAction_Sprint = g.node(type="EnhancedInputAction", pos=(-1536, -896))
-        EnhancedInputAction_Sprint.set_extra_prop("InputAction", "/Game/Input/IA_Sprint.IA_Sprint")
-        EnhancedInputAction_Walk = g.node(type="EnhancedInputAction", pos=(-1536, -1056))
-        EnhancedInputAction_Walk.set_extra_prop("InputAction", "/Game/Input/IA_Walk.IA_Walk")
-        EnhancedInputAction_Dash = g.node(type="EnhancedInputAction", pos=(-1536, 80))
-        EnhancedInputAction_Dash.set_extra_prop("InputAction", "/Game/Input/IA_Dash.IA_Dash")
 
-        Set_MoveForwardAxis = g.set_var("MoveForwardAxis", pos=(-1088, -304))
-        Set_MoveForwardAxis_Zero = g.set_var("MoveForwardAxis", pos=(-1088, -160))
-        Set_MoveForwardAxis_Zero.pin("MoveForwardAxis", 0.0)
-        LandingRecoveryActive_Move = g.get_var("LandingRecoveryActive", pos=(-896, -256))
-        Branch_InterruptLanding = g.branch(pos=(-704, -256))
-        Montage_Stop_Landing = g.call("AnimInstance::Montage_Stop", pos=(-480, -256))
-        Montage_Stop_Landing.pin("InBlendOutTime", 0.05)
-        Set_LandingRecoveryActive_False = g.set_var("LandingRecoveryActive", pos=(-224, -256))
-        Set_LandingRecoveryActive_False.pin("LandingRecoveryActive", False)
-        Aim = g.call("Aim", pos=(-1088, -432))
-
-        DefaultCharacterMoverComponent_Jump = g.get_var("DefaultCharacterMoverComponent", pos=(-1184, -576))
-        SK_Mannequin = g.get_var("SK_Mannequin", pos=(-1184, -464))
-        CanActorJump_Jump = g.call("CharacterMoverComponent::CanActorJump", pos=(-928, -576))
-        Branch_GroundJump = g.branch(pos=(-704, -576))
-        AirJumpCount = g.get_var("AirJumpCount", pos=(-928, -704))
-        Less_DoubleDouble_AirJump = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-704, -704))
-        Less_DoubleDouble_AirJump.pin("B", 1.0)
-        Branch_AirJumpAvailable = g.branch(pos=(-480, -704))
-        GetAnimInstance = g.call("SkeletalMeshComponent::GetAnimInstance", pos=(-480, -464))
-        PlaySlotAnimationAsDynamicMontage_Ground = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage", pos=(-224, -656))
-        PlaySlotAnimationAsDynamicMontage_Ground.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Jump.MM_Jump")
-        PlaySlotAnimationAsDynamicMontage_Ground.pin("SlotNodeName", "DefaultSlot")
-        PlaySlotAnimationAsDynamicMontage_Ground.pin("BlendInTime", 0.25)
-        PlaySlotAnimationAsDynamicMontage_Ground.pin("BlendOutTime", 0.25)
-        PlaySlotAnimationAsDynamicMontage_Ground.pin("InPlayRate", 1.0)
-        PlaySlotAnimationAsDynamicMontage_Ground.pin("LoopCount", 1)
-        PlaySlotAnimationAsDynamicMontage_Ground.pin("BlendOutTriggerTime", -1.0)
-        PlaySlotAnimationAsDynamicMontage_Ground.pin("InTimeToStartMontageAt", 0.0)
-        PlaySlotAnimationAsDynamicMontage = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage", pos=(-224, -464))
+        # Nodes
+        EnhancedInputAction = g.node(type="EnhancedInputAction")
+        EnhancedInputAction_1 = g.node(type="EnhancedInputAction")
+        EnhancedInputAction_2 = g.node(type="EnhancedInputAction")
+        EnhancedInputAction_3 = g.node(type="EnhancedInputAction")
+        EnhancedInputAction_4 = g.node(type="EnhancedInputAction")
+        EnhancedInputAction_5 = g.node(type="EnhancedInputAction")
+        EnhancedInputAction_6 = g.node(type="EnhancedInputAction")
+        Set_MoveForwardAxis = g.set_var("MoveForwardAxis")
+        Set_MoveForwardAxis_1 = g.set_var("MoveForwardAxis")
+        Set_MoveForwardAxis_1.pin("MoveForwardAxis", 0)
+        LandingRecoveryActive = g.get_var("LandingRecoveryActive")
+        Branch_0 = g.branch()
+        UseLandingMontageFallback = g.get_var("UseLandingMontageFallback")
+        Branch_1 = g.branch()
+        Montage_Stop = g.call("AnimInstance::Montage_Stop")
+        Montage_Stop.pin("InBlendOutTime", 0.05)
+        Set_LandingRecoveryActive = g.set_var("LandingRecoveryActive")
+        Set_LandingRecoveryActive.pin("LandingRecoveryActive", False)
+        Set_LandingRecoveryRemaining = g.set_var("LandingRecoveryRemaining")
+        Set_LandingRecoveryRemaining.pin("LandingRecoveryRemaining", 0)
+        Aim = g.call("Aim")
+        DefaultCharacterMoverComponent = g.get_var("DefaultCharacterMoverComponent")
+        SK_Mannequin = g.get_var("SK_Mannequin")
+        CanActorJump = g.call("CharacterMoverComponent::CanActorJump")
+        Set_FallLoopActive = g.set_var("FallLoopActive")
+        Set_FallLoopActive.pin("FallLoopActive", False)
+        Set_LandingRecoveryActive_1 = g.set_var("LandingRecoveryActive")
+        Set_LandingRecoveryActive_1.pin("LandingRecoveryActive", False)
+        Set_LandingRecoveryRemaining_1 = g.set_var("LandingRecoveryRemaining")
+        Set_LandingRecoveryRemaining_1.pin("LandingRecoveryRemaining", 0)
+        Set_JumpStartActive = g.set_var("JumpStartActive")
+        Set_JumpStartActive.pin("JumpStartActive", False)
+        Set_AirJumpActive = g.set_var("AirJumpActive")
+        Set_AirJumpActive.pin("AirJumpActive", False)
+        Set_JumpAerialActive = g.set_var("JumpAerialActive")
+        Set_JumpAerialActive.pin("JumpAerialActive", False)
+        Set_JumpStartRemaining = g.set_var("JumpStartRemaining")
+        Set_JumpStartRemaining.pin("JumpStartRemaining", 0)
+        Branch_2 = g.branch()
+        AirJumpCount = g.get_var("AirJumpCount")
+        Less_DoubleDouble = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Less_DoubleDouble.pin("B", 1)
+        Branch_3 = g.branch()
+        UseJumpStartMontageFallback = g.get_var("UseJumpStartMontageFallback")
+        Set_JumpStartActive_1 = g.set_var("JumpStartActive")
+        Set_JumpStartActive_1.pin("JumpStartActive", True)
+        Set_JumpAerialActive_1 = g.set_var("JumpAerialActive")
+        Set_JumpAerialActive_1.pin("JumpAerialActive", False)
+        Set_JumpStartRemaining_1 = g.set_var("JumpStartRemaining")
+        Set_JumpStartRemaining_1.pin("JumpStartRemaining", 0.2)
+        Branch_4 = g.branch()
+        UseAirJumpMontageFallback = g.get_var("UseAirJumpMontageFallback")
+        Set_AirJumpActive_1 = g.set_var("AirJumpActive")
+        Set_AirJumpActive_1.pin("AirJumpActive", True)
+        Set_JumpAerialActive_4 = g.set_var("JumpAerialActive")
+        Set_JumpAerialActive_4.pin("JumpAerialActive", False)
+        Set_JumpStartRemaining_4 = g.set_var("JumpStartRemaining")
+        Set_JumpStartRemaining_4.pin("JumpStartRemaining", 0.2)
+        Branch_5 = g.branch()
+        GetAnimInstance = g.call("SkeletalMeshComponent::GetAnimInstance")
+        PlaySlotAnimationAsDynamicMontage = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage")
         PlaySlotAnimationAsDynamicMontage.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Jump.MM_Jump")
         PlaySlotAnimationAsDynamicMontage.pin("SlotNodeName", "DefaultSlot")
         PlaySlotAnimationAsDynamicMontage.pin("BlendInTime", 0.25)
         PlaySlotAnimationAsDynamicMontage.pin("BlendOutTime", 0.25)
-        PlaySlotAnimationAsDynamicMontage.pin("InPlayRate", 1.0)
+        PlaySlotAnimationAsDynamicMontage.pin("InPlayRate", 1)
         PlaySlotAnimationAsDynamicMontage.pin("LoopCount", 1)
-        PlaySlotAnimationAsDynamicMontage.pin("BlendOutTriggerTime", -1.0)
-        PlaySlotAnimationAsDynamicMontage.pin("InTimeToStartMontageAt", 0.0)
-        Set_AirJumpCount_Zero = g.set_var("AirJumpCount", pos=(-224, -656))
-        Set_AirJumpCount_Zero.pin("AirJumpCount", 0.0)
-        Jump_Ground = g.call("CharacterMoverComponent::Jump", pos=(0, -656))
-        Jump_Air = g.call("CharacterMoverComponent::Jump", pos=(0, -464))
-        Add_DoubleDouble_AirJump = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(224, -464))
-        Add_DoubleDouble_AirJump.pin("B", 1.0)
-        Set_AirJumpCount = g.set_var("AirJumpCount", pos=(480, -464))
-        Set_FallLoopActive_Reset = g.set_var("FallLoopActive", pos=(-928, -520))
-        Set_FallLoopActive_Reset.pin("FallLoopActive", False)
-        Set_LandingRecoveryActive_Reset = g.set_var("LandingRecoveryActive", pos=(-704, -520))
-        Set_LandingRecoveryActive_Reset.pin("LandingRecoveryActive", False)
-
-        MakeVector_ZeroIntent = g.call("KismetMathLibrary::MakeVector", pos=(-1344, -736))
-        MakeVector_ZeroIntent.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        RequestMoveByIntent = g.call("RequestMoveByIntent", pos=(-1088, -736))
-        Set_FaceCameraPulseElapsed_Reset = g.set_var("FaceCameraPulseElapsed", pos=(-832, -736))
-        Set_FaceCameraPulseElapsed_Reset.pin("FaceCameraPulseElapsed", 0.0)
-        Set_FaceCameraPulseActive_True = g.set_var("FaceCameraPulseActive", pos=(-576, -736))
-        Set_FaceCameraPulseActive_True.pin("FaceCameraPulseActive", True)
-        DefaultCharacterMoverComponent_Face = g.get_var("DefaultCharacterMoverComponent", pos=(-832, -880))
-        IsFalling_FaceCamera = g.call("CharacterMoverComponent::IsFalling", pos=(-576, -880))
-        Branch_FaceCameraAir = g.branch(pos=(-352, -880))
-        SetGlobalTimeDilation_Face = g.call("GameplayStatics::SetGlobalTimeDilation", pos=(-96, -944))
-        SetGlobalTimeDilation_Face.pin("self", "/Script/Engine.Default__GameplayStatics")
-        SetGlobalTimeDilation_Face.pin("TimeDilation", 0.05)
-        GetAudioTimeSeconds_Face = g.call("GameplayStatics::GetAudioTimeSeconds", pos=(-96, -816))
-        GetAudioTimeSeconds_Face.pin("self", "/Script/Engine.Default__GameplayStatics")
-        Add_DoubleDouble_Face = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(160, -816))
-        Add_DoubleDouble_Face.pin("B", 0.55)
-        Set_SlowMoEndTime_Face = g.set_var("SlowMoEndTime", pos=(416, -816))
-        Set_SlowMoActive_Face = g.set_var("SlowMoActive", pos=(160, -944))
-        Set_SlowMoActive_Face.pin("SlowMoActive", True)
-
-        Set_SprintHeld = g.set_var("SprintHeld", pos=(-1088, -944))
-        Set_SprintHeld.pin("SprintHeld", True)
-        Set_SprintHeld_1 = g.set_var("SprintHeld", pos=(-1088, -816))
-        Set_SprintHeld_1.pin("SprintHeld", False)
-        Set_WalkHeld = g.set_var("WalkHeld", pos=(-1088, -1104))
-        Set_WalkHeld.pin("WalkHeld", True)
-        Set_WalkHeld_1 = g.set_var("WalkHeld", pos=(-1088, -976))
-        Set_WalkHeld_1.pin("WalkHeld", False)
-
-        MoveForwardAxis = g.get_var("MoveForwardAxis", pos=(-1184, 176))
-        Greater_DoubleDouble = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-864, 176))
-        Greater_DoubleDouble.pin("B", 0.1)
-        Branch_17 = g.branch(pos=(-608, 176))
-        GetActorForwardVector = g.call("GetActorForwardVector", pos=(-864, 16))
-        Multiply_VectorFloat = g.call("KismetMathLibrary::Multiply_VectorFloat", pos=(-608, 16))
-        Multiply_VectorFloat.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        Multiply_VectorFloat.pin("B", 650)
-        K2_GetActorLocation = g.call("K2_GetActorLocation", pos=(-608, 160))
-        Add_VectorVector = g.call("KismetMathLibrary::Add_VectorVector", node_class="K2Node_PromotableOperator", pos=(-352, 96))
-        K2_SetActorLocation = g.call("K2_SetActorLocation", pos=(-96, 80))
-        K2_SetActorLocation.pin("bSweep", False)
-        K2_SetActorLocation.pin("bTeleport", True)
-        Set_DashBlurElapsed = g.set_var("DashBlurElapsed", pos=(160, 16))
-        Set_DashBlurElapsed.pin("DashBlurElapsed", 0.0)
-        Set_DashBlurActive = g.set_var("DashBlurActive", pos=(384, 16))
-        Set_DashBlurActive.pin("DashBlurActive", True)
-        FollowCamera = g.get_var("FollowCamera", pos=(160, 208))
-        Set_PostProcessBlendWeight = g.set_var("PostProcessBlendWeight", pos=(640, 16))
-        Set_PostProcessBlendWeight.pin("PostProcessBlendWeight", 1)
-        Set_PostProcessBlendWeight.set_extra_prop("VariableKind", "Member")
-        Set_PostProcessBlendWeight.set_extra_prop("VariableOwnerClass", "/Script/Engine.CameraComponent")
-        Set_PostProcessBlendWeight.set_extra_prop("VariableScope", "External")
-        Set_PostProcessBlendWeight.set_extra_prop("VariableType", "real/float")
-        GetAudioTimeSeconds = g.call("GameplayStatics::GetAudioTimeSeconds", pos=(896, -48))
-        GetAudioTimeSeconds.pin("self", "/Script/Engine.Default__GameplayStatics")
-        Add_DoubleDouble_3 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(1152, -48))
-        Add_DoubleDouble_3.pin("B", 0.45)
-        SetGlobalTimeDilation = g.call("GameplayStatics::SetGlobalTimeDilation", pos=(896, 144))
+        PlaySlotAnimationAsDynamicMontage.pin("BlendOutTriggerTime", -1)
+        PlaySlotAnimationAsDynamicMontage.pin("InTimeToStartMontageAt", 0)
+        PlaySlotAnimationAsDynamicMontage_1 = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage")
+        PlaySlotAnimationAsDynamicMontage_1.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Jump.MM_Jump")
+        PlaySlotAnimationAsDynamicMontage_1.pin("SlotNodeName", "DefaultSlot")
+        PlaySlotAnimationAsDynamicMontage_1.pin("BlendInTime", 0.25)
+        PlaySlotAnimationAsDynamicMontage_1.pin("BlendOutTime", 0.25)
+        PlaySlotAnimationAsDynamicMontage_1.pin("InPlayRate", 1)
+        PlaySlotAnimationAsDynamicMontage_1.pin("LoopCount", 1)
+        PlaySlotAnimationAsDynamicMontage_1.pin("BlendOutTriggerTime", -1)
+        PlaySlotAnimationAsDynamicMontage_1.pin("InTimeToStartMontageAt", 0)
+        Set_AirJumpCount = g.set_var("AirJumpCount")
+        Set_AirJumpCount.pin("AirJumpCount", 0)
+        Jump = g.call("CharacterMoverComponent::Jump")
+        Jump_1 = g.call("CharacterMoverComponent::Jump")
+        Add_DoubleDouble = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Add_DoubleDouble.pin("B", 1)
+        Set_AirJumpCount_1 = g.set_var("AirJumpCount")
+        MakeVector = g.call("KismetMathLibrary::MakeVector")
+        MakeVector.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        MakeVector.pin("X", 0.0)
+        MakeVector.pin("Y", 0.0)
+        MakeVector.pin("Z", 0.0)
+        RequestMoveByIntent = g.call("RequestMoveByIntent")
+        Set_FaceCameraPulseElapsed = g.set_var("FaceCameraPulseElapsed")
+        Set_FaceCameraPulseElapsed.pin("FaceCameraPulseElapsed", 0)
+        Set_FaceCameraPulseActive = g.set_var("FaceCameraPulseActive")
+        Set_FaceCameraPulseActive.pin("FaceCameraPulseActive", True)
+        DefaultCharacterMoverComponent_1 = g.get_var("DefaultCharacterMoverComponent")
+        IsFalling = g.call("CharacterMoverComponent::IsFalling")
+        Branch_6 = g.branch()
+        SetGlobalTimeDilation = g.call("GameplayStatics::SetGlobalTimeDilation")
         SetGlobalTimeDilation.pin("self", "/Script/Engine.Default__GameplayStatics")
         SetGlobalTimeDilation.pin("TimeDilation", 0.05)
-        Set_SlowMoEndTime = g.set_var("SlowMoEndTime", pos=(1408, -48))
-        Set_SlowMoActive = g.set_var("SlowMoActive", pos=(1152, 144))
+        GetAudioTimeSeconds = g.call("GameplayStatics::GetAudioTimeSeconds")
+        GetAudioTimeSeconds.pin("self", "/Script/Engine.Default__GameplayStatics")
+        Add_DoubleDouble_1 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Add_DoubleDouble_1.pin("B", 0.55)
+        Set_SlowMoEndTime = g.set_var("SlowMoEndTime")
+        Set_SlowMoActive = g.set_var("SlowMoActive")
         Set_SlowMoActive.pin("SlowMoActive", True)
-
-        ReceiveTick = g.event("ReceiveTick", pos=(-1536, 464))
-        Sequence_0 = g.sequence(pos=(-1328, 464))
-        DashBlurActive = g.get_var("DashBlurActive", pos=(-1184, 432))
-        Branch_18 = g.branch(pos=(-928, 432))
-        DashBlurElapsed = g.get_var("DashBlurElapsed", pos=(-896, 576))
-        Add_DoubleDouble_2 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-608, 576))
-        Set_DashBlurElapsed_1 = g.set_var("DashBlurElapsed", pos=(-352, 576))
-        Greater_DoubleDouble_1 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-352, 432))
-        Greater_DoubleDouble_1.pin("B", 0.35)
-        Branch_19 = g.branch(pos=(-96, 432))
-        Set_PostProcessBlendWeight_1 = g.set_var("PostProcessBlendWeight", pos=(160, 384))
-        Set_PostProcessBlendWeight_1.pin("PostProcessBlendWeight", 0.0)
-        Set_PostProcessBlendWeight_1.set_extra_prop("VariableKind", "Member")
-        Set_PostProcessBlendWeight_1.set_extra_prop("VariableOwnerClass", "/Script/Engine.CameraComponent")
-        Set_PostProcessBlendWeight_1.set_extra_prop("VariableScope", "External")
-        Set_PostProcessBlendWeight_1.set_extra_prop("VariableType", "real/float")
-        Set_DashBlurActive_1 = g.set_var("DashBlurActive", pos=(416, 384))
-        Set_DashBlurActive_1.pin("DashBlurActive", False)
-
-        SlowMoActive = g.get_var("SlowMoActive", pos=(-896, 752))
-        Branch_20 = g.branch(pos=(-608, 752))
-        GetAudioTimeSeconds_1 = g.call("GameplayStatics::GetAudioTimeSeconds", pos=(-352, 752))
+        Set_SprintHeld = g.set_var("SprintHeld")
+        Set_SprintHeld.pin("SprintHeld", True)
+        Set_SprintHeld_1 = g.set_var("SprintHeld")
+        Set_SprintHeld_1.pin("SprintHeld", False)
+        Set_WalkHeld = g.set_var("WalkHeld")
+        Set_WalkHeld.pin("WalkHeld", True)
+        Set_WalkHeld_1 = g.set_var("WalkHeld")
+        Set_WalkHeld_1.pin("WalkHeld", False)
+        MoveForwardAxis = g.get_var("MoveForwardAxis")
+        Greater_DoubleDouble = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Greater_DoubleDouble.pin("B", 0.1)
+        Branch_7 = g.branch()
+        GetActorForwardVector = g.call("GetActorForwardVector")
+        Multiply_VectorFloat = g.call("KismetMathLibrary::Multiply_VectorFloat")
+        Multiply_VectorFloat.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Multiply_VectorFloat.pin("B", 650)
+        K2_GetActorLocation = g.call("K2_GetActorLocation")
+        Add_VectorVector = g.call("KismetMathLibrary::Add_VectorVector", node_class="K2Node_PromotableOperator")
+        K2_SetActorLocation = g.call("K2_SetActorLocation")
+        K2_SetActorLocation.pin("bSweep", False)
+        K2_SetActorLocation.pin("bTeleport", True)
+        Set_DashBlurElapsed = g.set_var("DashBlurElapsed")
+        Set_DashBlurElapsed.pin("DashBlurElapsed", 0)
+        Set_DashBlurActive = g.set_var("DashBlurActive")
+        Set_DashBlurActive.pin("DashBlurActive", True)
+        FollowCamera = g.get_var("FollowCamera")
+        Set_PostProcessBlendWeight = g.set_var("PostProcessBlendWeight")
+        Set_PostProcessBlendWeight.pin("PostProcessBlendWeight", 1)
+        GetAudioTimeSeconds_1 = g.call("GameplayStatics::GetAudioTimeSeconds")
         GetAudioTimeSeconds_1.pin("self", "/Script/Engine.Default__GameplayStatics")
-        SlowMoEndTime = g.get_var("SlowMoEndTime", pos=(-96, 848))
-        Greater_DoubleDouble_2 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(160, 752))
-        Branch_21 = g.branch(pos=(416, 752))
-        SetGlobalTimeDilation_1 = g.call("GameplayStatics::SetGlobalTimeDilation", pos=(672, 752))
+        Add_DoubleDouble_2 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Add_DoubleDouble_2.pin("B", 0.45)
+        SetGlobalTimeDilation_1 = g.call("GameplayStatics::SetGlobalTimeDilation")
         SetGlobalTimeDilation_1.pin("self", "/Script/Engine.Default__GameplayStatics")
-        SetGlobalTimeDilation_1.pin("TimeDilation", 1)
-        Set_SlowMoActive_1 = g.set_var("SlowMoActive", pos=(928, 752))
-        Set_SlowMoActive_1.pin("SlowMoActive", False)
-
-        SprintHeld = g.get_var("SprintHeld", pos=(-1184, 1024))
-        WalkHeld = g.get_var("WalkHeld", pos=(-1184, 1184))
-        Greater_DoubleDouble_3 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-912, 1088))
+        SetGlobalTimeDilation_1.pin("TimeDilation", 0.05)
+        Set_SlowMoEndTime_1 = g.set_var("SlowMoEndTime")
+        Set_SlowMoActive_1 = g.set_var("SlowMoActive")
+        Set_SlowMoActive_1.pin("SlowMoActive", True)
+        ReceiveTick = g.event("ReceiveTick")
+        Sequence_0 = g.sequence()
+        DashBlurActive = g.get_var("DashBlurActive")
+        Branch_8 = g.branch()
+        DashBlurElapsed = g.get_var("DashBlurElapsed")
+        Add_DoubleDouble_3 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Set_DashBlurElapsed_1 = g.set_var("DashBlurElapsed")
+        Greater_DoubleDouble_1 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Greater_DoubleDouble_1.pin("B", 0.35)
+        Branch_9 = g.branch()
+        Set_PostProcessBlendWeight_1 = g.set_var("PostProcessBlendWeight")
+        Set_PostProcessBlendWeight_1.pin("PostProcessBlendWeight", 0)
+        Set_DashBlurActive_1 = g.set_var("DashBlurActive")
+        Set_DashBlurActive_1.pin("DashBlurActive", False)
+        SlowMoActive = g.get_var("SlowMoActive")
+        Branch_10 = g.branch()
+        GetAudioTimeSeconds_2 = g.call("GameplayStatics::GetAudioTimeSeconds")
+        GetAudioTimeSeconds_2.pin("self", "/Script/Engine.Default__GameplayStatics")
+        SlowMoEndTime = g.get_var("SlowMoEndTime")
+        Greater_DoubleDouble_2 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Branch_11 = g.branch()
+        SetGlobalTimeDilation_2 = g.call("GameplayStatics::SetGlobalTimeDilation")
+        SetGlobalTimeDilation_2.pin("self", "/Script/Engine.Default__GameplayStatics")
+        SetGlobalTimeDilation_2.pin("TimeDilation", 1)
+        Set_SlowMoActive_2 = g.set_var("SlowMoActive")
+        Set_SlowMoActive_2.pin("SlowMoActive", False)
+        SprintHeld = g.get_var("SprintHeld")
+        WalkHeld = g.get_var("WalkHeld")
+        Greater_DoubleDouble_3 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
         Greater_DoubleDouble_3.pin("B", 0.1)
-        Less_DoubleDouble_1 = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-912, 1248))
+        Less_DoubleDouble_1 = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
         Less_DoubleDouble_1.pin("B", -0.1)
-        Branch_22 = g.branch(pos=(-656, 1024))
-        Branch_23 = g.branch(pos=(-416, 1024))
-        Branch_24 = g.branch(pos=(-416, 1184))
-        Branch_25 = g.branch(pos=(-176, 1184))
-        Branch_26 = g.branch(pos=(64, 1248))
-        DefaultCharacterMoverComponent_Speed = g.get_var("DefaultCharacterMoverComponent", pos=(-1200, 1424))
-        FindSharedSettings_Mutable_BP = g.call("MoverComponent::FindSharedSettings_Mutable_BP", pos=(-944, 1424))
+        Branch_12 = g.branch()
+        Branch_13 = g.branch()
+        Branch_14 = g.branch()
+        Branch_15 = g.branch()
+        Branch_16 = g.branch()
+        DefaultCharacterMoverComponent_2 = g.get_var("DefaultCharacterMoverComponent")
+        FindSharedSettings_Mutable_BP = g.call("MoverComponent::FindSharedSettings_Mutable_BP")
         FindSharedSettings_Mutable_BP.pin("SharedSetting", "/Script/Mover.CommonLegacyMovementSettings")
-        Set_MaxSpeed = g.set_var("MaxSpeed", pos=(-672, 1328))
-        Set_MaxSpeed.pin("MaxSpeed", 800.0)
-        Set_MaxSpeed.set_extra_prop("VariableKind", "Member")
-        Set_MaxSpeed.set_extra_prop("VariableOwnerClass", "/Script/Mover.CommonLegacyMovementSettings")
-        Set_MaxSpeed.set_extra_prop("VariableScope", "External")
-        Set_MaxSpeed.set_extra_prop("VariableType", "real/float")
-        Set_MaxSpeed_1 = g.set_var("MaxSpeed", pos=(-672, 1408))
-        Set_MaxSpeed_1.pin("MaxSpeed", 250.0)
-        Set_MaxSpeed_1.set_extra_prop("VariableKind", "Member")
-        Set_MaxSpeed_1.set_extra_prop("VariableOwnerClass", "/Script/Mover.CommonLegacyMovementSettings")
-        Set_MaxSpeed_1.set_extra_prop("VariableScope", "External")
-        Set_MaxSpeed_1.set_extra_prop("VariableType", "real/float")
-        Set_MaxSpeed_2 = g.set_var("MaxSpeed", pos=(-672, 1488))
-        Set_MaxSpeed_2.pin("MaxSpeed", 500.0)
-        Set_MaxSpeed_2.set_extra_prop("VariableKind", "Member")
-        Set_MaxSpeed_2.set_extra_prop("VariableOwnerClass", "/Script/Mover.CommonLegacyMovementSettings")
-        Set_MaxSpeed_2.set_extra_prop("VariableScope", "External")
-        Set_MaxSpeed_2.set_extra_prop("VariableType", "real/float")
-
-        FaceCameraPulseActive = g.get_var("FaceCameraPulseActive", pos=(-1184, 1712))
-        FaceCameraPulseElapsed = g.get_var("FaceCameraPulseElapsed", pos=(-1184, 1840))
-        Branch_FacePulseActive = g.branch(pos=(-928, 1712))
-        Add_DoubleDouble_FacePulse = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-672, 1840))
-        Less_DoubleDouble_FacePulse = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-416, 1712))
-        Less_DoubleDouble_FacePulse.pin("B", 0.4)
-        Branch_FacePulseContinue = g.branch(pos=(-160, 1712))
-        Set_FaceCameraPulseElapsed = g.set_var("FaceCameraPulseElapsed", pos=(-416, 1840))
-        GetController = g.call("GetController", pos=(96, 1712))
-        GetControlRotation = g.call("GetControlRotation", pos=(96, 1840))
-        Multiply_DoubleDouble_FaceYaw = g.call("KismetMathLibrary::Multiply_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(352, 1968))
-        Multiply_DoubleDouble_FaceYaw.pin("B", 450.0)
-        Add_DoubleDouble_FaceYaw = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(352, 1840))
-        SetControlRotation = g.call("Controller::SetControlRotation", pos=(608, 1840))
+        Set_MaxSpeed = g.set_var("MaxSpeed")
+        Set_MaxSpeed.pin("MaxSpeed", 800)
+        Set_MaxSpeed_1 = g.set_var("MaxSpeed")
+        Set_MaxSpeed_1.pin("MaxSpeed", 250)
+        Set_MaxSpeed_2 = g.set_var("MaxSpeed")
+        Set_MaxSpeed_2.pin("MaxSpeed", 500)
+        FaceCameraPulseActive = g.get_var("FaceCameraPulseActive")
+        FaceCameraPulseElapsed = g.get_var("FaceCameraPulseElapsed")
+        Branch_17 = g.branch()
+        Add_DoubleDouble_4 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Less_DoubleDouble_2 = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Less_DoubleDouble_2.pin("B", 0.4)
+        Set_FaceCameraPulseElapsed_1 = g.set_var("FaceCameraPulseElapsed")
+        Branch_18 = g.branch()
+        GetController = g.call("GetController")
+        GetControlRotation = g.call("GetControlRotation")
+        Multiply_DoubleDouble = g.call("KismetMathLibrary::Multiply_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Multiply_DoubleDouble.pin("B", 450)
+        Add_DoubleDouble_5 = g.call("KismetMathLibrary::Add_DoubleDouble", node_class="K2Node_PromotableOperator")
+        SetControlRotation = g.call("Controller::SetControlRotation")
         SetControlRotation.pin("NewRotation", "0, 0, 0")
-        Set_FaceCameraPulseActive_False = g.set_var("FaceCameraPulseActive", pos=(352, 1712))
-        Set_FaceCameraPulseActive_False.pin("FaceCameraPulseActive", False)
+        Set_FaceCameraPulseActive_1 = g.set_var("FaceCameraPulseActive")
+        Set_FaceCameraPulseActive_1.pin("FaceCameraPulseActive", False)
+        DefaultCharacterMoverComponent_3 = g.get_var("DefaultCharacterMoverComponent")
+        IsFalling_1 = g.call("CharacterMoverComponent::IsFalling")
+        GetVelocity = g.call("MoverComponent::GetVelocity")
+        BreakVector = g.call("KismetMathLibrary::BreakVector")
+        BreakVector.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Less_DoubleDouble_3 = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Less_DoubleDouble_3.pin("B", 0)
+        BooleanAND = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator")
+        BooleanAND.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        FallLoopActive = g.get_var("FallLoopActive")
+        Not_PreBool = g.call("KismetMathLibrary::Not_PreBool")
+        Not_PreBool.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        BooleanAND_1 = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator")
+        BooleanAND_1.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_19 = g.branch()
+        UseFallLoopMontageFallback = g.get_var("UseFallLoopMontageFallback")
+        Branch_20 = g.branch()
+        PlaySlotAnimationAsDynamicMontage_2 = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage")
+        PlaySlotAnimationAsDynamicMontage_2.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Fall_Loop.MM_Fall_Loop")
+        PlaySlotAnimationAsDynamicMontage_2.pin("SlotNodeName", "DefaultSlot")
+        PlaySlotAnimationAsDynamicMontage_2.pin("BlendInTime", 0.1)
+        PlaySlotAnimationAsDynamicMontage_2.pin("BlendOutTime", 0.1)
+        PlaySlotAnimationAsDynamicMontage_2.pin("InPlayRate", 1)
+        PlaySlotAnimationAsDynamicMontage_2.pin("LoopCount", 9999)
+        PlaySlotAnimationAsDynamicMontage_2.pin("BlendOutTriggerTime", -1)
+        PlaySlotAnimationAsDynamicMontage_2.pin("InTimeToStartMontageAt", 0)
+        Set_FallLoopActive_1 = g.set_var("FallLoopActive")
+        Set_FallLoopActive_1.pin("FallLoopActive", True)
+        Set_JumpStartActive_2 = g.set_var("JumpStartActive")
+        Set_JumpStartActive_2.pin("JumpStartActive", False)
+        Set_AirJumpActive_2 = g.set_var("AirJumpActive")
+        Set_AirJumpActive_2.pin("AirJumpActive", False)
+        Set_JumpAerialActive_2 = g.set_var("JumpAerialActive")
+        Set_JumpAerialActive_2.pin("JumpAerialActive", False)
+        Set_JumpStartRemaining_2 = g.set_var("JumpStartRemaining")
+        Set_JumpStartRemaining_2.pin("JumpStartRemaining", 0)
+        Not_PreBool_1 = g.call("KismetMathLibrary::Not_PreBool")
+        Not_PreBool_1.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        BooleanAND_2 = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator")
+        BooleanAND_2.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_21 = g.branch()
+        Branch_22 = g.branch()
+        Montage_Stop_1 = g.call("AnimInstance::Montage_Stop")
+        Montage_Stop_1.pin("InBlendOutTime", 0.1)
+        Set_FallLoopActive_2 = g.set_var("FallLoopActive")
+        Set_FallLoopActive_2.pin("FallLoopActive", False)
+        Sequence_1 = g.sequence()
+        WasFallingLastTick = g.get_var("WasFallingLastTick")
+        BooleanAND_3 = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator")
+        BooleanAND_3.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_23 = g.branch()
+        Branch_24 = g.branch()
+        PlaySlotAnimationAsDynamicMontage_3 = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage")
+        PlaySlotAnimationAsDynamicMontage_3.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Land.MM_Land")
+        PlaySlotAnimationAsDynamicMontage_3.pin("SlotNodeName", "DefaultSlot")
+        PlaySlotAnimationAsDynamicMontage_3.pin("BlendInTime", 0.1)
+        PlaySlotAnimationAsDynamicMontage_3.pin("BlendOutTime", 0.15)
+        PlaySlotAnimationAsDynamicMontage_3.pin("InPlayRate", 1)
+        PlaySlotAnimationAsDynamicMontage_3.pin("LoopCount", 1)
+        PlaySlotAnimationAsDynamicMontage_3.pin("BlendOutTriggerTime", -1)
+        PlaySlotAnimationAsDynamicMontage_3.pin("InTimeToStartMontageAt", 0)
+        Set_JumpStartActive_3 = g.set_var("JumpStartActive")
+        Set_JumpStartActive_3.pin("JumpStartActive", False)
+        Set_AirJumpActive_3 = g.set_var("AirJumpActive")
+        Set_AirJumpActive_3.pin("AirJumpActive", False)
+        Set_JumpAerialActive_3 = g.set_var("JumpAerialActive")
+        Set_JumpAerialActive_3.pin("JumpAerialActive", False)
+        Set_JumpStartRemaining_3 = g.set_var("JumpStartRemaining")
+        Set_JumpStartRemaining_3.pin("JumpStartRemaining", 0)
+        Set_LandingRecoveryActive_2 = g.set_var("LandingRecoveryActive")
+        Set_LandingRecoveryActive_2.pin("LandingRecoveryActive", True)
+        Set_LandingRecoveryRemaining_2 = g.set_var("LandingRecoveryRemaining")
+        Set_LandingRecoveryRemaining_2.pin("LandingRecoveryRemaining", 0.22)
+        Set_WasFallingLastTick = g.set_var("WasFallingLastTick")
+        JumpStartActive_1 = g.get_var("JumpStartActive")
+        AirJumpActive_4 = g.get_var("AirJumpActive")
+        BooleanOR = g.call("KismetMathLibrary::BooleanOR", node_class="K2Node_CommutativeAssociativeBinaryOperator")
+        BooleanOR.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_24_1 = g.branch()
+        JumpStartRemaining_4 = g.get_var("JumpStartRemaining")
+        Subtract_DoubleDouble_1 = g.call("KismetMathLibrary::Subtract_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Set_JumpStartRemaining_5 = g.set_var("JumpStartRemaining")
+        Less_DoubleDouble_6 = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Less_DoubleDouble_6.pin("B", 0.01)
+        Branch_24_2 = g.branch()
+        Set_JumpStartRemaining_6 = g.set_var("JumpStartRemaining")
+        Set_JumpStartRemaining_6.pin("JumpStartRemaining", 0)
+        Set_JumpStartActive_4 = g.set_var("JumpStartActive")
+        Set_JumpStartActive_4.pin("JumpStartActive", False)
+        Set_AirJumpActive_4 = g.set_var("AirJumpActive")
+        Set_AirJumpActive_4.pin("AirJumpActive", False)
+        Set_JumpAerialActive_5 = g.set_var("JumpAerialActive")
+        Set_JumpAerialActive_5.pin("JumpAerialActive", True)
+        LandingRecoveryActive_1 = g.get_var("LandingRecoveryActive")
+        MoveForwardAxis_1 = g.get_var("MoveForwardAxis")
+        LandingRecoveryRemaining = g.get_var("LandingRecoveryRemaining")
+        Abs = g.call("KismetMathLibrary::Abs")
+        Abs.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Greater_DoubleDouble_4 = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Greater_DoubleDouble_4.pin("B", 0.1)
+        BooleanAND_4 = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator")
+        BooleanAND_4.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Less_DoubleDouble_4 = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Less_DoubleDouble_4.pin("B", 0.17)
+        BooleanAND_5 = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator")
+        BooleanAND_5.pin("self", "/Script/Engine.Default__KismetMathLibrary")
+        Branch_25 = g.branch()
+        Branch_26 = g.branch()
+        Montage_Stop_2 = g.call("AnimInstance::Montage_Stop")
+        Montage_Stop_2.pin("InBlendOutTime", 0.05)
+        Set_LandingRecoveryActive_3 = g.set_var("LandingRecoveryActive")
+        Set_LandingRecoveryActive_3.pin("LandingRecoveryActive", False)
+        Set_LandingRecoveryRemaining_3 = g.set_var("LandingRecoveryRemaining")
+        Set_LandingRecoveryRemaining_3.pin("LandingRecoveryRemaining", 0)
+        LandingRecoveryActive_2 = g.get_var("LandingRecoveryActive")
+        Branch_27 = g.branch()
+        LandingRecoveryRemaining_1 = g.get_var("LandingRecoveryRemaining")
+        Subtract_DoubleDouble = g.call("KismetMathLibrary::Subtract_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Set_LandingRecoveryRemaining_4 = g.set_var("LandingRecoveryRemaining")
+        Less_DoubleDouble_5 = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator")
+        Less_DoubleDouble_5.pin("B", 0.01)
+        Branch_28 = g.branch()
+        Set_LandingRecoveryRemaining_5 = g.set_var("LandingRecoveryRemaining")
+        Set_LandingRecoveryRemaining_5.pin("LandingRecoveryRemaining", 0)
+        Set_LandingRecoveryActive_4 = g.set_var("LandingRecoveryActive")
+        Set_LandingRecoveryActive_4.pin("LandingRecoveryActive", False)
 
-        DefaultCharacterMoverComponent_FallLoop = g.get_var("DefaultCharacterMoverComponent", pos=(-1184, 2112))
-        IsFalling_FallLoop = g.call("CharacterMoverComponent::IsFalling", pos=(-928, 2064))
-        GetVelocity_FallLoop = g.call("MoverComponent::GetVelocity", pos=(-928, 2192))
-        BreakVector_FallLoop = g.call("KismetMathLibrary::BreakVector", pos=(-704, 2192))
-        BreakVector_FallLoop.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        Less_DoubleDouble_FallLoop = g.call("KismetMathLibrary::Less_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-480, 2192))
-        Less_DoubleDouble_FallLoop.pin("B", 0.0)
-        BooleanAND_FallDescending = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(-256, 2128))
-        BooleanAND_FallDescending.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        FallLoopActive = g.get_var("FallLoopActive", pos=(-704, 2320))
-        Not_PreBool_FallLoopInactive = g.call("KismetMathLibrary::Not_PreBool", pos=(-480, 2320))
-        Not_PreBool_FallLoopInactive.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        BooleanAND_StartFallLoop = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(-32, 2192))
-        BooleanAND_StartFallLoop.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        Branch_StartFallLoop = g.branch(pos=(192, 2192))
-        PlaySlotAnimationAsDynamicMontage_FallLoop = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage", pos=(448, 2192))
-        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Fall_Loop.MM_Fall_Loop")
-        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("SlotNodeName", "DefaultSlot")
-        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("BlendInTime", 0.10)
-        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("BlendOutTime", 0.10)
-        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("InPlayRate", 1.0)
-        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("LoopCount", 9999)
-        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("BlendOutTriggerTime", -1.0)
-        PlaySlotAnimationAsDynamicMontage_FallLoop.pin("InTimeToStartMontageAt", 0.0)
-        Set_FallLoopActive_True = g.set_var("FallLoopActive", pos=(704, 2192))
-        Set_FallLoopActive_True.pin("FallLoopActive", True)
-        Not_PreBool_IsFalling = g.call("KismetMathLibrary::Not_PreBool", pos=(-480, 2448))
-        Not_PreBool_IsFalling.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        BooleanAND_StopFallLoop = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(-32, 2448))
-        BooleanAND_StopFallLoop.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        Branch_StopFallLoop = g.branch(pos=(192, 2448))
-        Montage_Stop_FallLoop = g.call("AnimInstance::Montage_Stop", pos=(448, 2448))
-        Montage_Stop_FallLoop.pin("InBlendOutTime", 0.10)
-        Set_FallLoopActive_False = g.set_var("FallLoopActive", pos=(704, 2448))
-        Set_FallLoopActive_False.pin("FallLoopActive", False)
-        Sequence_Landed = g.sequence(pos=(-32, 2704))
-        WasFallingLastTick = g.get_var("WasFallingLastTick", pos=(-704, 2704))
-        BooleanAND_LandedEdge = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(-288, 2704))
-        BooleanAND_LandedEdge.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        Branch_PlayLand = g.branch(pos=(192, 2704))
-        PlaySlotAnimationAsDynamicMontage_Land = g.call("AnimInstance::PlaySlotAnimationAsDynamicMontage", pos=(448, 2704))
-        PlaySlotAnimationAsDynamicMontage_Land.pin("Asset", "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Land.MM_Land")
-        PlaySlotAnimationAsDynamicMontage_Land.pin("SlotNodeName", "DefaultSlot")
-        PlaySlotAnimationAsDynamicMontage_Land.pin("BlendInTime", 0.10)
-        PlaySlotAnimationAsDynamicMontage_Land.pin("BlendOutTime", 0.15)
-        PlaySlotAnimationAsDynamicMontage_Land.pin("InPlayRate", 1.0)
-        PlaySlotAnimationAsDynamicMontage_Land.pin("LoopCount", 1)
-        PlaySlotAnimationAsDynamicMontage_Land.pin("BlendOutTriggerTime", -1.0)
-        PlaySlotAnimationAsDynamicMontage_Land.pin("InTimeToStartMontageAt", 0.0)
-        Set_LandingRecoveryActive_True = g.set_var("LandingRecoveryActive", pos=(704, 2704))
-        Set_LandingRecoveryActive_True.pin("LandingRecoveryActive", True)
-        Set_WasFallingLastTick = g.set_var("WasFallingLastTick", pos=(448, 2832))
-        LandingRecoveryActive_Tick = g.get_var("LandingRecoveryActive", pos=(-704, 2960))
-        MoveForwardAxis_LandInterrupt = g.get_var("MoveForwardAxis", pos=(-704, 3088))
-        Abs_MoveForwardAxis_LandInterrupt = g.call("KismetMathLibrary::Abs", pos=(-448, 3088))
-        Abs_MoveForwardAxis_LandInterrupt.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        Greater_DoubleDouble_LandInterrupt = g.call("KismetMathLibrary::Greater_DoubleDouble", node_class="K2Node_PromotableOperator", pos=(-192, 3088))
-        Greater_DoubleDouble_LandInterrupt.pin("B", 0.1)
-        BooleanAND_LandInterrupt = g.call("KismetMathLibrary::BooleanAND", node_class="K2Node_CommutativeAssociativeBinaryOperator", pos=(64, 2960))
-        BooleanAND_LandInterrupt.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        Branch_InterruptLanding_Tick = g.branch(pos=(320, 2960))
-        Montage_Stop_Landing_Tick = g.call("AnimInstance::Montage_Stop", pos=(576, 2960))
-        Montage_Stop_Landing_Tick.pin("InBlendOutTime", 0.05)
-        Set_LandingRecoveryActive_False_Tick = g.set_var("LandingRecoveryActive", pos=(832, 2960))
-        Set_LandingRecoveryActive_False_Tick.pin("LandingRecoveryActive", False)
-
-        EnhancedInputAction_Move.ActionValue_X >> Set_MoveForwardAxis.MoveForwardAxis
-        EnhancedInputAction_MouseLook.ActionValue_X >> Aim["X Axis"]
-        EnhancedInputAction_MouseLook.ActionValue_Y >> Aim["Y Axis"]
-
-        DefaultCharacterMoverComponent_Jump.value >> CanActorJump_Jump.self_
-        DefaultCharacterMoverComponent_Jump.value >> Jump_Ground.self_
-        DefaultCharacterMoverComponent_Jump.value >> Jump_Air.self_
-        DefaultCharacterMoverComponent_FallLoop.value >> IsFalling_FallLoop.self_
-        DefaultCharacterMoverComponent_FallLoop.value >> GetVelocity_FallLoop.self_
+        # Data flow
+        EnhancedInputAction.ActionValue_X >> Set_MoveForwardAxis.MoveForwardAxis
+        EnhancedInputAction_1.ActionValue_X >> Aim["X Axis"]
+        EnhancedInputAction_1.ActionValue_Y >> Aim["Y Axis"]
+        LandingRecoveryActive.value >> Branch_0.condition
+        UseLandingMontageFallback.value >> Branch_1.condition
+        UseLandingMontageFallback.value >> Branch_24.condition
+        UseLandingMontageFallback.value >> Branch_26.condition
+        DefaultCharacterMoverComponent.value >> CanActorJump.self_
+        DefaultCharacterMoverComponent.value >> Jump.self_
+        DefaultCharacterMoverComponent.value >> Jump_1.self_
         SK_Mannequin.value >> GetAnimInstance.self_
-        LandingRecoveryActive_Move.value >> Branch_InterruptLanding.condition
-        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_Ground.self_
+        CanActorJump.result >> Branch_2.condition
+        AirJumpCount.value >> Less_DoubleDouble.A
+        AirJumpCount.value >> Add_DoubleDouble.A
+        Less_DoubleDouble.result >> Branch_3.condition
+        UseJumpStartMontageFallback.value >> Branch_4.condition
+        UseAirJumpMontageFallback.value >> Branch_5.condition
+        JumpStartActive_1.value >> BooleanOR.A
+        AirJumpActive_4.value >> BooleanOR.B
+        BooleanOR.result >> Branch_24_1.condition
         GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage.self_
-        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_FallLoop.self_
-        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_Land.self_
-        GetAnimInstance.result >> Montage_Stop_Landing.self_
-        GetAnimInstance.result >> Montage_Stop_Landing_Tick.self_
-        GetAnimInstance.result >> Montage_Stop_FallLoop.self_
-        CanActorJump_Jump.result >> Branch_GroundJump.condition
-        AirJumpCount.value >> Less_DoubleDouble_AirJump.A
-        Less_DoubleDouble_AirJump.result >> Branch_AirJumpAvailable.condition
-        AirJumpCount.value >> Add_DoubleDouble_AirJump.A
-        Add_DoubleDouble_AirJump.result >> Set_AirJumpCount.AirJumpCount
-        GetVelocity_FallLoop.result >> BreakVector_FallLoop.InVec
-        BreakVector_FallLoop.Z >> Less_DoubleDouble_FallLoop.A
-        IsFalling_FallLoop.result >> BooleanAND_FallDescending.A
-        Less_DoubleDouble_FallLoop.result >> BooleanAND_FallDescending.B
-        FallLoopActive.value >> Not_PreBool_FallLoopInactive.A
-        BooleanAND_FallDescending.result >> BooleanAND_StartFallLoop.A
-        Not_PreBool_FallLoopInactive.result >> BooleanAND_StartFallLoop.B
-        BooleanAND_StartFallLoop.result >> Branch_StartFallLoop.condition
-        IsFalling_FallLoop.result >> Not_PreBool_IsFalling.A
-        FallLoopActive.value >> BooleanAND_StopFallLoop.A
-        Not_PreBool_IsFalling.result >> BooleanAND_StopFallLoop.B
-        BooleanAND_StopFallLoop.result >> Branch_StopFallLoop.condition
-        WasFallingLastTick.value >> BooleanAND_LandedEdge.A
-        Not_PreBool_IsFalling.result >> BooleanAND_LandedEdge.B
-        BooleanAND_LandedEdge.result >> Branch_PlayLand.condition
-        IsFalling_FallLoop.result >> Set_WasFallingLastTick.WasFallingLastTick
-        LandingRecoveryActive_Tick.value >> BooleanAND_LandInterrupt.A
-        MoveForwardAxis_LandInterrupt.value >> Abs_MoveForwardAxis_LandInterrupt.A
-        Abs_MoveForwardAxis_LandInterrupt.result >> Greater_DoubleDouble_LandInterrupt.A
-        Greater_DoubleDouble_LandInterrupt.result >> BooleanAND_LandInterrupt.B
-        BooleanAND_LandInterrupt.result >> Branch_InterruptLanding_Tick.condition
-
-        DefaultCharacterMoverComponent_Face.value >> IsFalling_FaceCamera.self_
-        IsFalling_FaceCamera.result >> Branch_FaceCameraAir.condition
-        GetAudioTimeSeconds_Face.result >> Add_DoubleDouble_Face.A
-        Add_DoubleDouble_Face.result >> Set_SlowMoEndTime_Face.SlowMoEndTime
-        MakeVector_ZeroIntent.result >> RequestMoveByIntent.DesiredIntent
-
+        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_1.self_
+        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_2.self_
+        GetAnimInstance.result >> PlaySlotAnimationAsDynamicMontage_3.self_
+        GetAnimInstance.result >> Montage_Stop.self_
+        GetAnimInstance.result >> Montage_Stop_2.self_
+        GetAnimInstance.result >> Montage_Stop_1.self_
+        Add_DoubleDouble.result >> Set_AirJumpCount_1.AirJumpCount
+        MakeVector.result >> RequestMoveByIntent.DesiredIntent
+        DefaultCharacterMoverComponent_1.value >> IsFalling.self_
+        IsFalling.result >> Branch_6.condition
+        GetAudioTimeSeconds.result >> Add_DoubleDouble_1.A
+        Add_DoubleDouble_1.result >> Set_SlowMoEndTime.SlowMoEndTime
         MoveForwardAxis.value >> Greater_DoubleDouble.A
-        Greater_DoubleDouble.result >> Branch_17.condition
+        MoveForwardAxis.value >> Greater_DoubleDouble_3.A
+        MoveForwardAxis.value >> Less_DoubleDouble_1.A
+        Greater_DoubleDouble.result >> Branch_7.condition
         GetActorForwardVector.result >> Multiply_VectorFloat.A
         Multiply_VectorFloat.result >> Add_VectorVector.B
         K2_GetActorLocation.result >> Add_VectorVector.A
         Add_VectorVector.result >> K2_SetActorLocation.NewLocation
         FollowCamera.value >> Set_PostProcessBlendWeight.self_
         FollowCamera.value >> Set_PostProcessBlendWeight_1.self_
-        GetAudioTimeSeconds.result >> Add_DoubleDouble_3.A
-        Add_DoubleDouble_3.result >> Set_SlowMoEndTime.SlowMoEndTime
-
-        DashBlurActive.value >> Branch_18.condition
-        DashBlurElapsed.value >> Add_DoubleDouble_2.A
-        ReceiveTick.DeltaSeconds >> Add_DoubleDouble_2.B
-        Add_DoubleDouble_2.result >> Set_DashBlurElapsed_1.DashBlurElapsed
-        Add_DoubleDouble_2.result >> Greater_DoubleDouble_1.A
-        Greater_DoubleDouble_1.result >> Branch_19.condition
-        SlowMoActive.value >> Branch_20.condition
-        GetAudioTimeSeconds_1.result >> Greater_DoubleDouble_2.A
+        GetAudioTimeSeconds_1.result >> Add_DoubleDouble_2.A
+        Add_DoubleDouble_2.result >> Set_SlowMoEndTime_1.SlowMoEndTime
+        ReceiveTick.DeltaSeconds >> Subtract_DoubleDouble.B
+        ReceiveTick.DeltaSeconds >> Add_DoubleDouble_3.B
+        ReceiveTick.DeltaSeconds >> Add_DoubleDouble_4.B
+        ReceiveTick.DeltaSeconds >> Multiply_DoubleDouble.A
+        DashBlurActive.value >> Branch_8.condition
+        DashBlurElapsed.value >> Add_DoubleDouble_3.A
+        Add_DoubleDouble_3.result >> Set_DashBlurElapsed_1.DashBlurElapsed
+        Add_DoubleDouble_3.result >> Greater_DoubleDouble_1.A
+        Greater_DoubleDouble_1.result >> Branch_9.condition
+        SlowMoActive.value >> Branch_10.condition
+        GetAudioTimeSeconds_2.result >> Greater_DoubleDouble_2.A
         SlowMoEndTime.value >> Greater_DoubleDouble_2.B
-        Greater_DoubleDouble_2.result >> Branch_21.condition
-
-        SprintHeld.value >> Branch_22.condition
-        WalkHeld.value >> Branch_24.condition
-        MoveForwardAxis.value >> Greater_DoubleDouble_3.A
-        Greater_DoubleDouble_3.result >> Branch_23.condition
-        Greater_DoubleDouble_3.result >> Branch_25.condition
-        MoveForwardAxis.value >> Less_DoubleDouble_1.A
-        Less_DoubleDouble_1.result >> Branch_26.condition
-        DefaultCharacterMoverComponent_Speed.value >> FindSharedSettings_Mutable_BP.self_
+        Greater_DoubleDouble_2.result >> Branch_11.condition
+        SprintHeld.value >> Branch_12.condition
+        WalkHeld.value >> Branch_14.condition
+        Greater_DoubleDouble_3.result >> Branch_13.condition
+        Greater_DoubleDouble_3.result >> Branch_15.condition
+        Less_DoubleDouble_1.result >> Branch_16.condition
+        DefaultCharacterMoverComponent_2.value >> FindSharedSettings_Mutable_BP.self_
         FindSharedSettings_Mutable_BP.result >> Set_MaxSpeed.self_
         FindSharedSettings_Mutable_BP.result >> Set_MaxSpeed_1.self_
         FindSharedSettings_Mutable_BP.result >> Set_MaxSpeed_2.self_
-
-        FaceCameraPulseActive.value >> Branch_FacePulseActive.condition
-        FaceCameraPulseElapsed.value >> Add_DoubleDouble_FacePulse.A
-        ReceiveTick.DeltaSeconds >> Add_DoubleDouble_FacePulse.B
-        Add_DoubleDouble_FacePulse.result >> Set_FaceCameraPulseElapsed.FaceCameraPulseElapsed
-        Add_DoubleDouble_FacePulse.result >> Less_DoubleDouble_FacePulse.A
-        Less_DoubleDouble_FacePulse.result >> Branch_FacePulseContinue.condition
+        FaceCameraPulseActive.value >> Branch_17.condition
+        FaceCameraPulseElapsed.value >> Add_DoubleDouble_4.A
+        Add_DoubleDouble_4.result >> Set_FaceCameraPulseElapsed_1.FaceCameraPulseElapsed
+        Add_DoubleDouble_4.result >> Less_DoubleDouble_2.A
+        Less_DoubleDouble_2.result >> Branch_18.condition
         GetController.result >> SetControlRotation.self_
         GetControlRotation.ReturnValue_Roll >> SetControlRotation.NewRotation_Roll
         GetControlRotation.ReturnValue_Pitch >> SetControlRotation.NewRotation_Pitch
-        GetControlRotation.ReturnValue_Yaw >> Add_DoubleDouble_FaceYaw.A
-        ReceiveTick.DeltaSeconds >> Multiply_DoubleDouble_FaceYaw.A
-        Multiply_DoubleDouble_FaceYaw.result >> Add_DoubleDouble_FaceYaw.B
-        Add_DoubleDouble_FaceYaw.result >> SetControlRotation.NewRotation_Yaw
+        GetControlRotation.ReturnValue_Yaw >> Add_DoubleDouble_5.A
+        Multiply_DoubleDouble.result >> Add_DoubleDouble_5.B
+        Add_DoubleDouble_5.result >> SetControlRotation.NewRotation_Yaw
+        DefaultCharacterMoverComponent_3.value >> IsFalling_1.self_
+        DefaultCharacterMoverComponent_3.value >> GetVelocity.self_
+        IsFalling_1.result >> BooleanAND.A
+        IsFalling_1.result >> Not_PreBool_1.A
+        IsFalling_1.result >> Set_WasFallingLastTick.WasFallingLastTick
+        GetVelocity.result >> BreakVector.InVec
+        BreakVector.Z >> Less_DoubleDouble_3.A
+        Less_DoubleDouble_3.result >> BooleanAND.B
+        BooleanAND.result >> BooleanAND_1.A
+        FallLoopActive.value >> Not_PreBool.A
+        FallLoopActive.value >> BooleanAND_2.A
+        Not_PreBool.result >> BooleanAND_1.B
+        BooleanAND_1.result >> Branch_19.condition
+        UseFallLoopMontageFallback.value >> Branch_20.condition
+        UseFallLoopMontageFallback.value >> Branch_22.condition
+        Not_PreBool_1.result >> BooleanAND_2.B
+        Not_PreBool_1.result >> BooleanAND_3.B
+        BooleanAND_2.result >> Branch_21.condition
+        WasFallingLastTick.value >> BooleanAND_3.A
+        BooleanAND_3.result >> Branch_23.condition
+        JumpStartRemaining_4.value >> Subtract_DoubleDouble_1.A
+        ReceiveTick.DeltaSeconds >> Subtract_DoubleDouble_1.B
+        Subtract_DoubleDouble_1.result >> Set_JumpStartRemaining_5.JumpStartRemaining
+        Subtract_DoubleDouble_1.result >> Less_DoubleDouble_6.A
+        Less_DoubleDouble_6.result >> Branch_24_2.condition
+        LandingRecoveryActive_1.value >> BooleanAND_4.A
+        MoveForwardAxis_1.value >> Abs.A
+        LandingRecoveryRemaining.value >> Less_DoubleDouble_4.A
+        Abs.result >> Greater_DoubleDouble_4.A
+        Greater_DoubleDouble_4.result >> BooleanAND_4.B
+        BooleanAND_4.result >> BooleanAND_5.A
+        Less_DoubleDouble_4.result >> BooleanAND_5.B
+        BooleanAND_5.result >> Branch_25.condition
+        LandingRecoveryActive_2.value >> Branch_27.condition
+        LandingRecoveryRemaining_1.value >> Subtract_DoubleDouble.A
+        Subtract_DoubleDouble.result >> Set_LandingRecoveryRemaining_4.LandingRecoveryRemaining
+        Subtract_DoubleDouble.result >> Less_DoubleDouble_5.A
+        Less_DoubleDouble_5.result >> Branch_28.condition
 
-        EnhancedInputAction_MouseLook["Triggered"] >> Aim.exec
-        EnhancedInputAction_Move["Triggered"] >> Set_MoveForwardAxis.exec
-        Set_MoveForwardAxis.then >> Branch_InterruptLanding.exec
-        Branch_InterruptLanding.true_ >> Montage_Stop_Landing.exec
-        Montage_Stop_Landing.then >> Set_LandingRecoveryActive_False.exec
-        EnhancedInputAction_Move["Completed"] >> Set_MoveForwardAxis_Zero.exec
-
-        EnhancedInputAction_Jump["Started"] >> Set_FallLoopActive_Reset.exec
-        Set_FallLoopActive_Reset.then >> Set_LandingRecoveryActive_Reset.exec
-        Set_LandingRecoveryActive_Reset.then >> Branch_GroundJump.exec
-        Branch_GroundJump.true_ >> PlaySlotAnimationAsDynamicMontage_Ground.exec
-        PlaySlotAnimationAsDynamicMontage_Ground.then >> Set_AirJumpCount_Zero.exec
-        Set_AirJumpCount_Zero.then >> Jump_Ground.exec
-        Branch_GroundJump.false_ >> Branch_AirJumpAvailable.exec
-        Branch_AirJumpAvailable.true_ >> PlaySlotAnimationAsDynamicMontage.exec
-        PlaySlotAnimationAsDynamicMontage.then >> Jump_Air.exec
-        Jump_Air.then >> Set_AirJumpCount.exec
-
-        EnhancedInputAction_FaceCamera["Started"] >> RequestMoveByIntent.exec
-        RequestMoveByIntent.then >> Set_FaceCameraPulseElapsed_Reset.exec
-        Set_FaceCameraPulseElapsed_Reset.then >> Set_FaceCameraPulseActive_True.exec
-        Set_FaceCameraPulseActive_True.then >> Branch_FaceCameraAir.exec
-        Branch_FaceCameraAir.true_ >> SetGlobalTimeDilation_Face.exec
-        SetGlobalTimeDilation_Face.then >> Set_SlowMoEndTime_Face.exec
-        Set_SlowMoEndTime_Face.then >> Set_SlowMoActive_Face.exec
-
-        EnhancedInputAction_Sprint["Triggered"] >> Set_SprintHeld.exec
-        EnhancedInputAction_Sprint["Completed"] >> Set_SprintHeld_1.exec
-        EnhancedInputAction_Walk["Triggered"] >> Set_WalkHeld.exec
-        EnhancedInputAction_Walk["Completed"] >> Set_WalkHeld_1.exec
-
-        EnhancedInputAction_Dash["Triggered"] >> Branch_17.exec
-        Branch_17.true_ >> K2_SetActorLocation.exec
+        # Exec flow
+        EnhancedInputAction["Triggered"] >> Set_MoveForwardAxis.exec
+        EnhancedInputAction["Completed"] >> Set_MoveForwardAxis_1.exec
+        EnhancedInputAction_1["Triggered"] >> Aim.exec
+        EnhancedInputAction_2["Started"] >> Set_FallLoopActive.exec
+        EnhancedInputAction_3["Started"] >> RequestMoveByIntent.exec
+        EnhancedInputAction_4["Triggered"] >> Set_SprintHeld.exec
+        EnhancedInputAction_4["Completed"] >> Set_SprintHeld_1.exec
+        EnhancedInputAction_5["Triggered"] >> Set_WalkHeld.exec
+        EnhancedInputAction_5["Completed"] >> Set_WalkHeld_1.exec
+        EnhancedInputAction_6["Triggered"] >> Branch_7.exec
+        Set_MoveForwardAxis.then >> Branch_0.exec
+        Branch_0.true_ >> Branch_1.exec
+        Branch_1.true_ >> Montage_Stop.exec
+        Branch_1.false_ >> Set_LandingRecoveryActive.exec
+        Montage_Stop.then >> Set_LandingRecoveryActive.exec
+        Set_LandingRecoveryActive.then >> Set_LandingRecoveryRemaining.exec
+        Set_FallLoopActive.then >> Set_LandingRecoveryActive_1.exec
+        Set_LandingRecoveryActive_1.then >> Set_LandingRecoveryRemaining_1.exec
+        Set_LandingRecoveryRemaining_1.then >> Set_JumpStartActive.exec
+        Set_JumpStartActive.then >> Set_AirJumpActive.exec
+        Set_AirJumpActive.then >> Set_JumpAerialActive.exec
+        Set_JumpAerialActive.then >> Set_JumpStartRemaining.exec
+        Set_JumpStartRemaining.then >> Branch_2.exec
+        Branch_2.true_ >> Set_JumpStartActive_1.exec
+        Branch_2.false_ >> Branch_3.exec
+        Branch_3.true_ >> Set_AirJumpActive_1.exec
+        Set_JumpStartActive_1.then >> Set_JumpAerialActive_1.exec
+        Set_JumpAerialActive_1.then >> Set_JumpStartRemaining_1.exec
+        Set_JumpStartRemaining_1.then >> Branch_4.exec
+        Branch_4.true_ >> PlaySlotAnimationAsDynamicMontage.exec
+        Branch_4.false_ >> Set_AirJumpCount.exec
+        Set_AirJumpActive_1.then >> Set_JumpAerialActive_4.exec
+        Set_JumpAerialActive_4.then >> Set_JumpStartRemaining_4.exec
+        Set_JumpStartRemaining_4.then >> Branch_5.exec
+        Branch_5.true_ >> PlaySlotAnimationAsDynamicMontage_1.exec
+        Branch_5.false_ >> Jump_1.exec
+        PlaySlotAnimationAsDynamicMontage.then >> Set_AirJumpCount.exec
+        PlaySlotAnimationAsDynamicMontage_1.then >> Jump_1.exec
+        Set_AirJumpCount.then >> Jump.exec
+        Jump_1.then >> Set_AirJumpCount_1.exec
+        RequestMoveByIntent.then >> Set_FaceCameraPulseElapsed.exec
+        Set_FaceCameraPulseElapsed.then >> Set_FaceCameraPulseActive.exec
+        Set_FaceCameraPulseActive.then >> Branch_6.exec
+        Branch_6.true_ >> SetGlobalTimeDilation.exec
+        SetGlobalTimeDilation.then >> Set_SlowMoEndTime.exec
+        Set_SlowMoEndTime.then >> Set_SlowMoActive.exec
+        Branch_7.true_ >> K2_SetActorLocation.exec
         K2_SetActorLocation.then >> Set_DashBlurElapsed.exec
         Set_DashBlurElapsed.then >> Set_DashBlurActive.exec
         Set_DashBlurActive.then >> Set_PostProcessBlendWeight.exec
-        Set_PostProcessBlendWeight.then >> SetGlobalTimeDilation.exec
-        SetGlobalTimeDilation.then >> Set_SlowMoEndTime.exec
-        Set_SlowMoEndTime.then >> Set_SlowMoActive.exec
-
+        Set_PostProcessBlendWeight.then >> SetGlobalTimeDilation_1.exec
+        SetGlobalTimeDilation_1.then >> Set_SlowMoEndTime_1.exec
+        Set_SlowMoEndTime_1.then >> Set_SlowMoActive_1.exec
         ReceiveTick.then >> Sequence_0.exec
-        Sequence_0["then_0"] >> Branch_18.exec
-        Sequence_0["then_1"] >> Branch_22.exec
-        Sequence_0["then_2"] >> Branch_FacePulseActive.exec
-        Sequence_0["then_3"] >> Branch_StartFallLoop.exec
-        Sequence_0["then_4"] >> Sequence_Landed.exec
-
-        Branch_18.true_ >> Set_DashBlurElapsed_1.exec
-        Branch_18.false_ >> Branch_20.exec
-        Set_DashBlurElapsed_1.then >> Branch_19.exec
-        Branch_19.true_ >> Set_PostProcessBlendWeight_1.exec
-        Branch_19.false_ >> Branch_20.exec
+        Sequence_0["then_0"] >> Branch_8.exec
+        Sequence_0["then_1"] >> Branch_12.exec
+        Sequence_0["then_2"] >> Branch_17.exec
+        Sequence_0["then_3"] >> Branch_19.exec
+        Sequence_0["then_4"] >> Sequence_1.exec
+        Branch_8.true_ >> Set_DashBlurElapsed_1.exec
+        Branch_8.false_ >> Branch_10.exec
+        Set_DashBlurElapsed_1.then >> Branch_9.exec
+        Branch_9.true_ >> Set_PostProcessBlendWeight_1.exec
+        Branch_9.false_ >> Branch_10.exec
         Set_PostProcessBlendWeight_1.then >> Set_DashBlurActive_1.exec
-        Set_DashBlurActive_1.then >> Branch_20.exec
-        Branch_20.true_ >> Branch_21.exec
-        Branch_21.true_ >> SetGlobalTimeDilation_1.exec
-        SetGlobalTimeDilation_1.then >> Set_SlowMoActive_1.exec
-
-        Branch_22.true_ >> Branch_23.exec
-        Branch_22.false_ >> Branch_24.exec
-        Branch_23.true_ >> Set_MaxSpeed.exec
-        Branch_23.false_ >> Branch_24.exec
-        Branch_24.true_ >> Branch_25.exec
-        Branch_24.false_ >> Set_MaxSpeed_2.exec
-        Branch_25.true_ >> Set_MaxSpeed_1.exec
-        Branch_25.false_ >> Branch_26.exec
-        Branch_26.true_ >> Set_MaxSpeed_1.exec
-        Branch_26.false_ >> Set_MaxSpeed_2.exec
-
-        Branch_FacePulseActive.true_ >> Set_FaceCameraPulseElapsed.exec
-        Set_FaceCameraPulseElapsed.then >> Branch_FacePulseContinue.exec
-        Branch_FacePulseContinue.true_ >> SetControlRotation.exec
-        Branch_FacePulseContinue.false_ >> Set_FaceCameraPulseActive_False.exec
-        Branch_StartFallLoop.true_ >> PlaySlotAnimationAsDynamicMontage_FallLoop.exec
-        Branch_StartFallLoop.false_ >> Branch_StopFallLoop.exec
-        PlaySlotAnimationAsDynamicMontage_FallLoop.then >> Set_FallLoopActive_True.exec
-        Set_FallLoopActive_True.then >> Branch_StopFallLoop.exec
-        Branch_StopFallLoop.true_ >> Montage_Stop_FallLoop.exec
-        Montage_Stop_FallLoop.then >> Set_FallLoopActive_False.exec
-        Sequence_Landed["then_0"] >> Branch_PlayLand.exec
-        Sequence_Landed["then_1"] >> Set_WasFallingLastTick.exec
-        Sequence_Landed["then_2"] >> Branch_InterruptLanding_Tick.exec
-        Branch_PlayLand.true_ >> PlaySlotAnimationAsDynamicMontage_Land.exec
-        PlaySlotAnimationAsDynamicMontage_Land.then >> Set_LandingRecoveryActive_True.exec
-        Branch_InterruptLanding_Tick.true_ >> Montage_Stop_Landing_Tick.exec
-        Montage_Stop_Landing_Tick.then >> Set_LandingRecoveryActive_False_Tick.exec
+        Set_DashBlurActive_1.then >> Branch_10.exec
+        Branch_10.true_ >> Branch_11.exec
+        Branch_11.true_ >> SetGlobalTimeDilation_2.exec
+        SetGlobalTimeDilation_2.then >> Set_SlowMoActive_2.exec
+        Branch_12.true_ >> Branch_13.exec
+        Branch_12.false_ >> Branch_14.exec
+        Branch_13.true_ >> Set_MaxSpeed.exec
+        Branch_13.false_ >> Branch_14.exec
+        Branch_14.true_ >> Branch_15.exec
+        Branch_14.false_ >> Set_MaxSpeed_2.exec
+        Branch_15.true_ >> Set_MaxSpeed_1.exec
+        Branch_15.false_ >> Branch_16.exec
+        Branch_16.true_ >> Set_MaxSpeed_1.exec
+        Branch_16.false_ >> Set_MaxSpeed_2.exec
+        Branch_17.true_ >> Set_FaceCameraPulseElapsed_1.exec
+        Set_FaceCameraPulseElapsed_1.then >> Branch_18.exec
+        Branch_18.true_ >> SetControlRotation.exec
+        Branch_18.false_ >> Set_FaceCameraPulseActive_1.exec
+        Branch_19.true_ >> Branch_20.exec
+        Branch_19.false_ >> Branch_21.exec
+        Branch_20.true_ >> PlaySlotAnimationAsDynamicMontage_2.exec
+        Branch_20.false_ >> Set_FallLoopActive_1.exec
+        PlaySlotAnimationAsDynamicMontage_2.then >> Set_FallLoopActive_1.exec
+        Set_FallLoopActive_1.then >> Set_JumpStartActive_2.exec
+        Set_JumpStartActive_2.then >> Set_AirJumpActive_2.exec
+        Set_AirJumpActive_2.then >> Set_JumpAerialActive_2.exec
+        Set_JumpAerialActive_2.then >> Set_JumpStartRemaining_2.exec
+        Set_JumpStartRemaining_2.then >> Branch_21.exec
+        Branch_21.true_ >> Branch_22.exec
+        Branch_22.true_ >> Montage_Stop_1.exec
+        Branch_22.false_ >> Set_FallLoopActive_2.exec
+        Montage_Stop_1.then >> Set_FallLoopActive_2.exec
+        Sequence_1["then_0"] >> Branch_23.exec
+        Sequence_1["then_1"] >> Set_WasFallingLastTick.exec
+        Sequence_1["then_3"] >> Branch_27.exec
+        Branch_23.true_ >> Branch_24.exec
+        Branch_24.true_ >> PlaySlotAnimationAsDynamicMontage_3.exec
+        Branch_24.false_ >> Set_JumpStartActive_3.exec
+        PlaySlotAnimationAsDynamicMontage_3.then >> Set_JumpStartActive_3.exec
+        Set_JumpStartActive_3.then >> Set_AirJumpActive_3.exec
+        Set_AirJumpActive_3.then >> Set_JumpAerialActive_3.exec
+        Set_JumpAerialActive_3.then >> Set_JumpStartRemaining_3.exec
+        Set_JumpStartRemaining_3.then >> Set_LandingRecoveryActive_2.exec
+        Set_LandingRecoveryActive_2.then >> Set_LandingRecoveryRemaining_2.exec
+        Set_WasFallingLastTick.then >> Branch_24_1.exec
+        Branch_24_1.true_ >> Set_JumpStartRemaining_5.exec
+        Branch_24_1.false_ >> Branch_25.exec
+        Set_JumpStartRemaining_5.then >> Branch_24_2.exec
+        Branch_24_2.true_ >> Set_JumpStartRemaining_6.exec
+        Branch_24_2.false_ >> Branch_25.exec
+        Set_JumpStartRemaining_6.then >> Set_JumpStartActive_4.exec
+        Set_JumpStartActive_4.then >> Set_AirJumpActive_4.exec
+        Set_AirJumpActive_4.then >> Set_JumpAerialActive_5.exec
+        Set_JumpAerialActive_5.then >> Branch_25.exec
+        Branch_25.true_ >> Branch_26.exec
+        Branch_26.true_ >> Montage_Stop_2.exec
+        Branch_26.false_ >> Set_LandingRecoveryActive_3.exec
+        Montage_Stop_2.then >> Set_LandingRecoveryActive_3.exec
+        Set_LandingRecoveryActive_3.then >> Set_LandingRecoveryRemaining_3.exec
+        Branch_27.true_ >> Set_LandingRecoveryRemaining_4.exec
+        Set_LandingRecoveryRemaining_4.then >> Branch_28.exec
+        Branch_28.true_ >> Set_LandingRecoveryRemaining_5.exec
+        Set_LandingRecoveryRemaining_5.then >> Set_LandingRecoveryActive_4.exec

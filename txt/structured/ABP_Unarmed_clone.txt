@@ -92,7 +92,7 @@ blueprint_reflected_properties:
     owner: "/Script/Engine.AnimBlueprint"
     property_flags: "AssetRegistrySearchable, raw=0x4C010800200000"
     array_dim: 1
-    value: "None"
+    value: "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple"
   -
     name: "PreviewAnimationBlueprint"
     cpp_type: "TSoftObjectPtr<UAnimBlueprint>"
@@ -246,7 +246,7 @@ blueprint_reflected_properties:
     owner: "/Script/Engine.Blueprint"
     property_flags: "Transient, raw=0x18001840002200"
     array_dim: 1
-    value: "BS_Dirty"
+    value: "BS_UpToDate"
   -
     name: "BlueprintDisplayName"
     cpp_type: "FString"
@@ -302,7 +302,7 @@ blueprint_reflected_properties:
     owner: "/Script/Engine.Blueprint"
     property_flags: "Transient, raw=0x114000800202200"
     array_dim: 1
-    value: "(\"/Script/Engine.EdGraph'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:BlueprintInitializeAnimation'\",\"/Script/Engine.EdGraph'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:BlueprintUpdateAnimation'\",\"/Script/Engine.EdGraph'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Unarmed_clone_AnimGraphNode_TransitionResult_2A03ED6D4C44AD49AE2FBD81AF9012FF_0'\",\"/Script/Engine.EdGraph'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Unarmed_clone_AnimGraphNode_TransitionResult_2A03ED6D4C44AD49AE2FBD81AF9012FF'\")"
+    value: "(\"/Script/Engine.EdGraph'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:BlueprintInitializeAnimation'\",\"/Script/Engine.EdGraph'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:BlueprintUpdateAnimation'\")"
   -
     name: "PRIVATE_CachedMacroInfo"
     cpp_type: "TMap"
@@ -393,7 +393,7 @@ blueprint_reflected_properties:
     owner: "/Script/Engine.Blueprint"
     property_flags: "None, raw=0x114000800000200"
     array_dim: 1
-    value: "(\"/Script/AnimGraph.AnimBlueprintExtension_Base'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimBlueprintExtension_Base_0'\",\"/Script/AnimGraph.AnimBlueprintExtension_Attributes'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimBlueprintExtension_Attributes_0'\",\"/Script/AnimGraph.AnimBlueprintExtension_PropertyAccess'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimBlueprintExtension_PropertyAccess_0'\",\"/Script/AnimGraph.AnimBlueprintExtension_StateMachine'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimBlueprintExtension_StateMachine_1'\",\"/Script/AnimGraph.AnimBlueprintExtension_CachedPose'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimBlueprintExtension_CachedPose_1'\")"
+    value: "(\"/Script/AnimGraph.AnimBlueprintExtension_Base'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimBlueprintExtension_Base_0'\",\"/Script/AnimGraph.AnimBlueprintExtension_Attributes'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimBlueprintExtension_Attributes_0'\",\"/Script/AnimGraph.AnimBlueprintExtension_PropertyAccess'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimBlueprintExtension_PropertyAccess_0'\")"
   -
     name: "ThumbnailInfo"
     cpp_type: "TObjectPtr<UThumbnailInfo>"
@@ -407,28 +407,28 @@ blueprint_reflected_properties:
     owner: "/Script/Engine.Blueprint"
     property_flags: "Transient, raw=0x18001840202200"
     array_dim: 1
-    value: "3533330818"
+    value: "4061890985"
   -
     name: "CrcLastCompiledSignature"
     cpp_type: "uint32"
     owner: "/Script/Engine.Blueprint"
     property_flags: "Transient, raw=0x18001840202200"
     array_dim: 1
-    value: "2695544228"
+    value: "3786695481"
   -
     name: "bCachedDependenciesUpToDate"
     cpp_type: "bool"
     owner: "/Script/Engine.Blueprint"
     property_flags: "Transient, raw=0x18001840202200"
     array_dim: 1
-    value: "False"
+    value: "True"
   -
     name: "CachedDependencies"
     cpp_type: "TSet"
     owner: "/Script/Engine.Blueprint"
     property_flags: "Transient, raw=0x14000800202200"
     array_dim: 1
-    value: "(\"/Script/ControlRigDeveloper.ControlRigBlueprint'/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK'\")"
+    value: "(\"/Script/ControlRigDeveloper.ControlRigBlueprint'/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK'\",\"/Script/Engine.Blueprint'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros'\")"
   -
     name: "CachedDependents"
     cpp_type: "TSet"
@@ -463,14 +463,14 @@ blueprint_reflected_properties:
     owner: "/Script/Engine.BlueprintCore"
     property_flags: "None, raw=0x48001040000200"
     array_dim: 1
-    value: "A36C808142770DDB412693A2BBEA99D5"
+    value: "474C04BA44A667D26C98989E3396EA61"
 anim_blueprint:
   target_skeleton: "/Game/Characters/Mannequins/Meshes/SK_Mannequin.SK_Mannequin"
   is_template: false
   use_multithreaded_animation_update: true
   warn_about_blueprint_usage: false
   enable_linked_anim_layer_instance_sharing: false
-  preview_skeletal_mesh: "None"
+  preview_skeletal_mesh: "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple"
   preview_animation_blueprint: "None"
   preview_animation_blueprint_application_method: "LinkedLayers"
   preview_animation_blueprint_tag: "None"
@@ -492,43 +492,43 @@ implemented_interfaces:
 member_variables:
   -
     name: "Character"
-    guid: "0BA3A518-49AF-A2F5-E147-D78F0CF10E37"
+    guid: "79F7A2B6-4B94-FC4D-36BF-69A7762E8168"
     friendly_name: "Character"
-    category: "Default"
-    pin_type: "category=object, subcategory_object=/Script/Engine.Character, container=None"
+    category: ""
+    pin_type: "category=object, subcategory_object=/Script/MoverExamples.MoverExamplesCharacter, container=None"
     declared_default: ""
     generated_default: "None"
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, DisableEditOnTemplate, raw=0x10805"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, DisableEditOnTemplate, raw=0x10804"
     rep_notify_func: "None"
     replication_condition: "COND_None"
-    generated_property_cpp_type: "ACharacter*"
+    generated_property_cpp_type: "AMoverExamplesCharacter*"
     generated_property_name: "Character"
     metadata:
       []
   -
     name: "MovementComponent"
-    guid: "71CD7E70-4B4E-4353-CB36-7BA3EADBB55E"
+    guid: "CA4D08E6-4810-7F7E-046C-4A9FA887DA02"
     friendly_name: "Movement Component"
-    category: "Default"
-    pin_type: "category=object, subcategory_object=/Script/Engine.CharacterMovementComponent, container=None, uobject_wrapper"
+    category: ""
+    pin_type: "category=object, subcategory_object=/Script/Mover.CharacterMoverComponent, container=None"
     declared_default: ""
     generated_default: "None"
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x10004"
     rep_notify_func: "None"
     replication_condition: "COND_None"
-    generated_property_cpp_type: "UCharacterMovementComponent*"
+    generated_property_cpp_type: "UCharacterMoverComponent*"
     generated_property_name: "MovementComponent"
     metadata:
       []
   -
     name: "Velocity"
-    guid: "59DB1EB8-4D78-EE32-263B-48A9A55744B6"
+    guid: "3A945713-4B85-6734-E6A6-6C83A26ABFD5"
     friendly_name: "Velocity"
-    category: "Default"
+    category: ""
     pin_type: "category=struct, subcategory_object=/Script/CoreUObject.Vector, container=None"
     declared_default: ""
     generated_default: "(X=0.000000,Y=0.000000,Z=0.000000)"
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x10004"
     rep_notify_func: "None"
     replication_condition: "COND_None"
     generated_property_cpp_type: "FVector"
@@ -537,13 +537,13 @@ member_variables:
       []
   -
     name: "GroundSpeed"
-    guid: "E0EA55F0-4075-B6E5-560F-968FA8A50313"
+    guid: "8B28E820-40E2-A57F-98B0-FF98A50972D8"
     friendly_name: "Ground Speed"
-    category: "Default"
+    category: ""
     pin_type: "category=real, subcategory=double, container=None"
     declared_default: ""
     generated_default: "0.000000"
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x10004"
     rep_notify_func: "None"
     replication_condition: "COND_None"
     generated_property_cpp_type: "double"
@@ -552,13 +552,13 @@ member_variables:
       []
   -
     name: "Direction"
-    guid: "E67FFB48-4693-C31E-B2E7-22A1EEBAFF71"
+    guid: "A1C02988-4740-1E23-EFE0-8A9BC5AA1303"
     friendly_name: "Direction"
-    category: "Default"
+    category: ""
     pin_type: "category=real, subcategory=double, container=None"
     declared_default: ""
     generated_default: "0.000000"
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x10004"
     rep_notify_func: "None"
     replication_condition: "COND_None"
     generated_property_cpp_type: "double"
@@ -567,13 +567,13 @@ member_variables:
       []
   -
     name: "ShouldMove"
-    guid: "93E2B191-49C4-8865-5C4A-C681EEDF0B26"
+    guid: "1972CC4C-49DD-89F5-3F03-2BBD0F79FA2A"
     friendly_name: "Should Move"
-    category: "Default"
+    category: ""
     pin_type: "category=bool, container=None"
     declared_default: ""
     generated_default: "False"
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x10004"
     rep_notify_func: "None"
     replication_condition: "COND_None"
     generated_property_cpp_type: "bool"
@@ -582,17 +582,47 @@ member_variables:
       []
   -
     name: "IsFalling"
-    guid: "3E53A638-416C-F196-553D-01B98ECBBB9C"
+    guid: "DBBA7249-4441-EAA2-E631-899B650BE14C"
     friendly_name: "Is Falling"
-    category: "Default"
+    category: ""
     pin_type: "category=bool, container=None"
     declared_default: ""
     generated_default: "False"
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x10005"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x10004"
     rep_notify_func: "None"
     replication_condition: "COND_None"
     generated_property_cpp_type: "bool"
     generated_property_name: "IsFalling"
+    metadata:
+      []
+  -
+    name: "LocomotionDatabase"
+    guid: "6D3929CB-480D-D08F-32BD-94837149491C"
+    friendly_name: "Locomotion Database"
+    category: ""
+    pin_type: "category=object, subcategory_object=/Script/PoseSearch.PoseSearchDatabase, container=None"
+    declared_default: ""
+    generated_default: "/Script/PoseSearch.PoseSearchDatabase'/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded'"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x10004"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "UPoseSearchDatabase*"
+    generated_property_name: "LocomotionDatabase"
+    metadata:
+      []
+  -
+    name: "LocomotionChooser"
+    guid: "44618994-4970-655D-0844-8980F0BA161C"
+    friendly_name: "Locomotion Chooser"
+    category: ""
+    pin_type: "category=object, subcategory_object=/Script/Chooser.ChooserTable, container=None"
+    declared_default: ""
+    generated_default: "/Script/Chooser.ChooserTable'/Game/Characters/Mannequins/Animations/CT_Locomotion.CT_Locomotion'"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x10004"
+    rep_notify_func: "None"
+    replication_condition: "COND_None"
+    generated_property_cpp_type: "UChooserTable*"
+    generated_property_name: "LocomotionChooser"
     metadata:
       []
 generated_class_properties:
@@ -634,23 +664,7 @@ generated_class_properties:
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: false
     property_flags: "None, raw=0x0"
-    default_value: "(Result=(LinkID=28,SourceLinkID=0),Name=\"AnimGraph\",LayerGroup=\"DefaultSharedGroup\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_10"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_9"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
+    default_value: "(Result=(LinkID=3,SourceLinkID=0),Name=\"AnimGraph\",LayerGroup=\"DefaultSharedGroup\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
     name: "AnimGraphNode_BlendSpacePlayer"
@@ -661,196 +675,12 @@ generated_class_properties:
     default_value: "(GroupName=\"Locomotion\",GroupRole=CanBeLeader,bOverridePositionWhenJoiningSyncGroupAsLeader=False,Method=SyncGroup,bIgnoreForRelevancyTest=False,X=0.000000,Y=0.000000,PlayRate=1.000000,bLoop=True,bResetPlayTimeWhenBlendSpaceChanges=True,StartPosition=0.000000,BlendSpace=\"/Script/Engine.BlendSpace'/Game/Characters/Mannequins/Anims/Unarmed/BS_Idle_Walk_Run.BS_Idle_Walk_Run'\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
-    name: "AnimGraphNode_StateResult_5"
-    cpp_type: "FAnimNode_StateResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(StateIndex=1,StateEntryFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedInFunction=(ClassName=\"\",FunctionName=\"\"),StateExitFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedOutFunction=(ClassName=\"\",FunctionName=\"\"),Result=(LinkID=3,SourceLinkID=4),Name=\"Walk / Run\",LayerGroup=\"DefaultSharedGroup\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_SequencePlayer_3"
-    cpp_type: "FAnimNode_SequencePlayer"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(GroupName=\"\",GroupRole=CanBeLeader,bOverridePositionWhenJoiningSyncGroupAsLeader=False,Method=DoNotSync,bIgnoreForRelevancyTest=False,Sequence=\"/Script/Engine.AnimSequence'/Game/Characters/Mannequins/Anims/Unarmed/MM_Idle.MM_Idle'\",PlayRateBasis=1.000000,PlayRate=1.000000,PlayRateScaleBiasClampConstants=(bMapRange=False,bClampResult=False,bInterpResult=False,InRange=(Min=0.000000,Max=1.000000),OutRange=(Min=0.000000,Max=1.000000),Scale=1.000000,Bias=0.000000,ClampMin=0.000000,ClampMax=1.000000,InterpSpeedIncreasing=10.000000,InterpSpeedDecreasing=10.000000),StartPosition=0.000000,bLoopAnimation=True,bStartFromMatchingPose=False,PlayRateScaleBiasClampState=(),InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_StateResult_4"
-    cpp_type: "FAnimNode_StateResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(StateIndex=0,StateEntryFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedInFunction=(ClassName=\"\",FunctionName=\"\"),StateExitFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedOutFunction=(ClassName=\"\",FunctionName=\"\"),Result=(LinkID=5,SourceLinkID=6),Name=\"Idle\",LayerGroup=\"DefaultSharedGroup\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_StateMachine_1"
-    cpp_type: "FAnimNode_StateMachine"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(StateMachineIndexInClass=1,MaxTransitionsPerFrame=3,MaxTransitionsRequests=32,bSkipFirstUpdateTransition=True,bReinitializeOnBecomingRelevant=True,bCreateNotifyMetaData=True,bAllowConduitEntryStates=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_SaveCachedPose"
-    cpp_type: "FAnimNode_SaveCachedPose"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(Pose=(LinkID=7,SourceLinkID=8),CachePoseName=\"Locomotion\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_8"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_7"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_6"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_5"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_4"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_3"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_2"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult_1"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_TransitionResult"
-    cpp_type: "FAnimNode_TransitionResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(bCanEnterTransition=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_SequencePlayer_2"
-    cpp_type: "FAnimNode_SequencePlayer"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(GroupName=\"\",GroupRole=CanBeLeader,bOverridePositionWhenJoiningSyncGroupAsLeader=False,Method=DoNotSync,bIgnoreForRelevancyTest=False,Sequence=\"/Script/Engine.AnimSequence'/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Land.MM_Land'\",PlayRateBasis=1.000000,PlayRate=1.000000,PlayRateScaleBiasClampConstants=(bMapRange=False,bClampResult=False,bInterpResult=False,InRange=(Min=0.000000,Max=1.000000),OutRange=(Min=0.000000,Max=1.000000),Scale=1.000000,Bias=0.000000,ClampMin=0.000000,ClampMax=1.000000,InterpSpeedIncreasing=10.000000,InterpSpeedDecreasing=10.000000),StartPosition=0.000000,bLoopAnimation=False,bStartFromMatchingPose=False,PlayRateScaleBiasClampState=(),InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_StateResult_3"
-    cpp_type: "FAnimNode_StateResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(StateIndex=3,StateEntryFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedInFunction=(ClassName=\"\",FunctionName=\"\"),StateExitFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedOutFunction=(ClassName=\"\",FunctionName=\"\"),Result=(LinkID=18,SourceLinkID=19),Name=\"Land\",LayerGroup=\"DefaultSharedGroup\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_SequencePlayer_1"
-    cpp_type: "FAnimNode_SequencePlayer"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(GroupName=\"\",GroupRole=CanBeLeader,bOverridePositionWhenJoiningSyncGroupAsLeader=False,Method=DoNotSync,bIgnoreForRelevancyTest=False,Sequence=\"/Script/Engine.AnimSequence'/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Fall_Loop.MM_Fall_Loop'\",PlayRateBasis=1.000000,PlayRate=1.000000,PlayRateScaleBiasClampConstants=(bMapRange=False,bClampResult=False,bInterpResult=False,InRange=(Min=0.000000,Max=1.000000),OutRange=(Min=0.000000,Max=1.000000),Scale=1.000000,Bias=0.000000,ClampMin=0.000000,ClampMax=1.000000,InterpSpeedIncreasing=10.000000,InterpSpeedDecreasing=10.000000),StartPosition=0.000000,bLoopAnimation=True,bStartFromMatchingPose=False,PlayRateScaleBiasClampState=(),InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_StateResult_2"
-    cpp_type: "FAnimNode_StateResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(StateIndex=2,StateEntryFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedInFunction=(ClassName=\"\",FunctionName=\"\"),StateExitFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedOutFunction=(ClassName=\"\",FunctionName=\"\"),Result=(LinkID=20,SourceLinkID=21),Name=\"Fall Loop\",LayerGroup=\"DefaultSharedGroup\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_SequencePlayer"
-    cpp_type: "FAnimNode_SequencePlayer"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(GroupName=\"\",GroupRole=CanBeLeader,bOverridePositionWhenJoiningSyncGroupAsLeader=False,Method=DoNotSync,bIgnoreForRelevancyTest=False,Sequence=\"/Script/Engine.AnimSequence'/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Jump.MM_Jump'\",PlayRateBasis=1.000000,PlayRate=1.000000,PlayRateScaleBiasClampConstants=(bMapRange=False,bClampResult=False,bInterpResult=False,InRange=(Min=0.000000,Max=1.000000),OutRange=(Min=0.000000,Max=1.000000),Scale=1.000000,Bias=0.000000,ClampMin=0.000000,ClampMax=1.000000,InterpSpeedIncreasing=10.000000,InterpSpeedDecreasing=10.000000),StartPosition=0.080000,bLoopAnimation=False,bStartFromMatchingPose=False,PlayRateScaleBiasClampState=(),InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_StateResult_1"
-    cpp_type: "FAnimNode_StateResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(StateIndex=1,StateEntryFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedInFunction=(ClassName=\"\",FunctionName=\"\"),StateExitFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedOutFunction=(ClassName=\"\",FunctionName=\"\"),Result=(LinkID=22,SourceLinkID=23),Name=\"Jump\",LayerGroup=\"DefaultSharedGroup\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_UseCachedPose"
-    cpp_type: "FAnimNode_UseCachedPose"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(LinkToCachingNode=(LinkID=8,SourceLinkID=24),CachePoseName=\"Locomotion\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_StateResult"
-    cpp_type: "FAnimNode_StateResult"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(StateIndex=0,StateEntryFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedInFunction=(ClassName=\"\",FunctionName=\"\"),StateExitFunction=(ClassName=\"\",FunctionName=\"\"),StateFullyBlendedOutFunction=(ClassName=\"\",FunctionName=\"\"),Result=(LinkID=24,SourceLinkID=25),Name=\"Locomotion\",LayerGroup=\"DefaultSharedGroup\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
-    name: "AnimGraphNode_StateMachine"
-    cpp_type: "FAnimNode_StateMachine"
-    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    declared_member_variable: false
-    property_flags: "None, raw=0x0"
-    default_value: "(StateMachineIndexInClass=0,MaxTransitionsPerFrame=3,MaxTransitionsRequests=32,bSkipFirstUpdateTransition=True,bReinitializeOnBecomingRelevant=True,bCreateNotifyMetaData=True,bAllowConduitEntryStates=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-  -
     name: "AnimGraphNode_Slot"
     cpp_type: "FAnimNode_Slot"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: false
     property_flags: "None, raw=0x0"
-    default_value: "(Source=(LinkID=26,SourceLinkID=27),SlotName=\"DefaultSlot\",bAlwaysUpdateSourcePose=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
+    default_value: "(Source=(LinkID=1,SourceLinkID=2),SlotName=\"DefaultSlot\",bAlwaysUpdateSourcePose=False,InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
     name: "AnimGraphNode_ControlRig"
@@ -858,10 +688,10 @@ generated_class_properties:
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: false
     property_flags: "ContainsInstancedReference, raw=0x8000000000"
-    default_value: "(ControlRigClass=\"/Script/ControlRig.ControlRigBlueprintGeneratedClass'/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C'\",DefaultControlRigClass=None,Alpha=1.000000,AlphaInputType=Float,bAlphaBoolEnabled=True,bSetRefPoseFromSkeleton=False,AlphaScaleBias=(Scale=1.000000,Bias=0.000000),AlphaBoolBlend=(BlendInTime=0.000000,BlendOutTime=0.000000,BlendOption=Linear,CustomCurve=None),AlphaCurveName=\"\",AlphaScaleBiasClamp=(bMapRange=False,bClampResult=False,bInterpResult=False,InRange=(Min=0.000000,Max=1.000000),OutRange=(Min=0.000000,Max=1.000000),Scale=1.000000,Bias=0.000000,ClampMin=0.000000,ClampMax=1.000000,InterpSpeedIncreasing=10.000000,InterpSpeedDecreasing=10.000000),InputMapping=(),OutputMapping=(),LODThreshold=-1,Source=(LinkID=27,SourceLinkID=28),bResetInputPoseToInitial=True,bTransferInputPose=True,bTransferInputCurves=True,bTransferPoseInGlobalSpace=False,InputBonesToTransfer=,OutputBonesToTransfer=,AssetUserData=,EventQueue=,SourcePropertyNames=(\"__CustomProperty_ShouldDoIKTrace_C14C5D7843BC44FA19CCDEB71432AF03\"),DestPropertyNames=(\"ShouldDoIKTrace\"),InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
+    default_value: "(ControlRigClass=\"/Script/ControlRig.ControlRigBlueprintGeneratedClass'/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C'\",DefaultControlRigClass=None,Alpha=1.000000,AlphaInputType=Float,bAlphaBoolEnabled=True,bSetRefPoseFromSkeleton=False,AlphaScaleBias=(Scale=1.000000,Bias=0.000000),AlphaBoolBlend=(BlendInTime=0.000000,BlendOutTime=0.000000,BlendOption=HermiteCubic,CustomCurve=None),AlphaCurveName=\"\",AlphaScaleBiasClamp=(bMapRange=False,bClampResult=False,bInterpResult=False,InRange=(Min=0.000000,Max=1.000000),OutRange=(Min=0.000000,Max=1.000000),Scale=1.000000,Bias=0.000000,ClampMin=0.000000,ClampMax=1.000000,InterpSpeedIncreasing=10.000000,InterpSpeedDecreasing=10.000000),InputMapping=(),OutputMapping=(),LODThreshold=-1,Source=(LinkID=2,SourceLinkID=3),bResetInputPoseToInitial=True,bTransferInputPose=True,bTransferInputCurves=True,bTransferPoseInGlobalSpace=False,InputBonesToTransfer=,OutputBonesToTransfer=,AssetUserData=,EventQueue=,SourcePropertyNames=(\"__CustomProperty_ShouldDoIKTrace_DAF0B5E7DF115D829A888F61F53DDECB\"),DestPropertyNames=(\"ShouldDoIKTrace\"),InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
-    name: "__CustomProperty_ShouldDoIKTrace_C14C5D7843BC44FA19CCDEB71432AF03"
+    name: "__CustomProperty_ShouldDoIKTrace_DAF0B5E7DF115D829A888F61F53DDECB"
     cpp_type: "bool"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: false
@@ -870,18 +700,18 @@ generated_class_properties:
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
     name: "Character"
-    cpp_type: "ACharacter*"
+    cpp_type: "AMoverExamplesCharacter*"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: true
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, DisableEditOnTemplate, raw=0x8001000010A05"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, DisableEditOnTemplate, raw=0x8001000010A04"
     default_value: "None"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
     name: "MovementComponent"
-    cpp_type: "UCharacterMovementComponent*"
+    cpp_type: "UCharacterMoverComponent*"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: true
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, InstancedReference, raw=0xC001000090205"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, InstancedReference, raw=0x8001000090204"
     default_value: "None"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
@@ -889,7 +719,7 @@ generated_class_properties:
     cpp_type: "FVector"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: true
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x8001040010204"
     default_value: "(X=0.000000,Y=0.000000,Z=0.000000)"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
@@ -897,7 +727,7 @@ generated_class_properties:
     cpp_type: "double"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: true
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x8001040010204"
     default_value: "0.000000"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
@@ -905,7 +735,7 @@ generated_class_properties:
     cpp_type: "double"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: true
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x8001040010204"
     default_value: "0.000000"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
@@ -913,7 +743,7 @@ generated_class_properties:
     cpp_type: "bool"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: true
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x8001040010204"
     default_value: "False"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
   -
@@ -921,8 +751,24 @@ generated_class_properties:
     cpp_type: "bool"
     owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     declared_member_variable: true
-    property_flags: "Edit, BlueprintVisible, DisableEditOnInstance, raw=0x8001040010205"
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x8001040010204"
     default_value: "False"
+    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
+  -
+    name: "LocomotionDatabase"
+    cpp_type: "UPoseSearchDatabase*"
+    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
+    declared_member_variable: true
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x8001000010204"
+    default_value: "/Script/PoseSearch.PoseSearchDatabase'/Game/Characters/Mannequins/Animations/PSD_Locomotion_Grounded.PSD_Locomotion_Grounded'"
+    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
+  -
+    name: "LocomotionChooser"
+    cpp_type: "UChooserTable*"
+    owner: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
+    declared_member_variable: true
+    property_flags: "BlueprintVisible, DisableEditOnInstance, raw=0x8001000010204"
+    default_value: "/Script/Chooser.ChooserTable'/Game/Characters/Mannequins/Animations/CT_Locomotion.CT_Locomotion'"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
 inherited_blueprint_generated_properties:
   []
@@ -936,11 +782,11 @@ timelines:
   []
 functions:
   -
-    name: "AnimGraph"
-    graph: "AnimGraph"
+    name: "MM_TestThreadSafe"
+    graph: "MM_TestThreadSafe"
     kind: "Function"
-    generated_function: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C:AnimGraph"
-    function_flags: "BlueprintCallable, BlueprintEvent, raw=0xC400000"
+    generated_function: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C:MM_TestThreadSafe"
+    function_flags: "BlueprintCallable, BlueprintEvent, raw=0xC800000"
     extra_flags: "None, raw=0x0"
     tool_tip: ""
     category: ""
@@ -949,11 +795,24 @@ functions:
     deprecation_message: ""
     deprecated: false
     call_in_editor: false
-    thread_safe: false
+    thread_safe: true
     unsafe_during_actor_construction: false
     enforce_const_correctness: true
     parameters:
-      []
+      -
+        name: "Context"
+        direction: "Output"
+        type: "category=struct, subcategory_object=/Script/Engine.AnimUpdateContext, container=None"
+        default_value: ""
+        default_object: "None"
+        default_text_value: ""
+      -
+        name: "Node"
+        direction: "Output"
+        type: "category=struct, subcategory_object=/Script/Engine.AnimNodeReference, container=None"
+        default_value: ""
+        default_object: "None"
+        default_text_value: ""
     return_values:
       []
     local_variables:
@@ -977,27 +836,22 @@ generated_functions_by_class_hierarchy:
     return_values:
       []
   -
-    name: "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Unarmed_clone_AnimGraphNode_TransitionResult_2A03ED6D4C44AD49AE2FBD81AF9012FF"
+    name: "MM_TestThreadSafe"
     owner_class: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
     owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
     declared_in_this_blueprint: true
-    function_flags: "BlueprintEvent, raw=0x8000000"
-    num_parms: 0
-    parm_size: 0
+    function_flags: "BlueprintCallable, BlueprintEvent, raw=0xC800000"
+    num_parms: 2
+    parm_size: 32
     parameters:
-      []
-    return_values:
-      []
-  -
-    name: "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Unarmed_clone_AnimGraphNode_TransitionResult_2A03ED6D4C44AD49AE2FBD81AF9012FF_0"
-    owner_class: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone_C"
-    owner_blueprint: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone"
-    declared_in_this_blueprint: true
-    function_flags: "BlueprintEvent, raw=0x8000000"
-    num_parms: 0
-    parm_size: 0
-    parameters:
-      []
+      -
+        name: "Context"
+        cpp_type: "FAnimUpdateContext"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x94"
+      -
+        name: "Node"
+        cpp_type: "FAnimNodeReference"
+        property_flags: "BlueprintVisible, BlueprintReadOnly, raw=0x1000000094"
     return_values:
       []
   -
@@ -1049,40 +903,29 @@ graphs:
     class: "/Script/AnimGraph.AnimationGraph"
     kind: "Function"
     schema: "/Script/AnimGraph.Default__AnimationGraphSchema"
-    node_count: 9
+    node_count: 8
     raw_file: "ABP_Unarmed_clone/Function_AnimGraph.txt"
     structured_file: "ABP_Unarmed_clone/Function_AnimGraph.txt"
     dot_file: "ABP_Unarmed_clone/Function_AnimGraph.dot"
     mmid_file: "ABP_Unarmed_clone/Function_AnimGraph.mmid"
   -
-    name: "New State Machine"
-    path: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimGraph.AnimGraphNode_StateMachine_2.New State Machine"
-    class: "/Script/AnimGraph.AnimationStateMachineGraph"
-    kind: "AnimStateMachine"
-    schema: "/Script/AnimGraph.Default__AnimationStateMachineSchema"
-    node_count: 1
-    raw_file: "ABP_Unarmed_clone/AnimStateMachine_New State Machine.txt"
-    structured_file: "ABP_Unarmed_clone/AnimStateMachine_New State Machine.txt"
-    dot_file: "ABP_Unarmed_clone/AnimStateMachine_New State Machine.dot"
-    mmid_file: "ABP_Unarmed_clone/AnimStateMachine_New State Machine.mmid"
-  -
-    name: "New State Machine_1"
-    path: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:AnimGraph.AnimGraphNode_StateMachine_3.New State Machine_1"
-    class: "/Script/AnimGraph.AnimationStateMachineGraph"
-    kind: "AnimStateMachine"
-    schema: "/Script/AnimGraph.Default__AnimationStateMachineSchema"
-    node_count: 1
-    raw_file: "ABP_Unarmed_clone/AnimStateMachine_New State Machine_1.txt"
-    structured_file: "ABP_Unarmed_clone/AnimStateMachine_New State Machine_1.txt"
-    dot_file: "ABP_Unarmed_clone/AnimStateMachine_New State Machine_1.dot"
-    mmid_file: "ABP_Unarmed_clone/AnimStateMachine_New State Machine_1.mmid"
+    name: "MM_TestThreadSafe"
+    path: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:MM_TestThreadSafe"
+    class: "/Script/Engine.EdGraph"
+    kind: "Function"
+    schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
+    node_count: 4
+    raw_file: "ABP_Unarmed_clone/Function_MM_TestThreadSafe.txt"
+    structured_file: "ABP_Unarmed_clone/Function_MM_TestThreadSafe.txt"
+    dot_file: "ABP_Unarmed_clone/Function_MM_TestThreadSafe.dot"
+    mmid_file: "ABP_Unarmed_clone/Function_MM_TestThreadSafe.mmid"
   -
     name: "EventGraph"
     path: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone.ABP_Unarmed_clone:EventGraph"
     class: "/Script/Engine.EdGraph"
     kind: "Ubergraph"
     schema: "/Script/BlueprintGraph.Default__EdGraphSchema_K2"
-    node_count: 42
+    node_count: 39
     raw_file: "ABP_Unarmed_clone/Ubergraph_EventGraph.txt"
     structured_file: "ABP_Unarmed_clone/Ubergraph_EventGraph.txt"
     dot_file: "ABP_Unarmed_clone/Ubergraph_EventGraph.dot"

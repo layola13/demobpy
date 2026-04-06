@@ -78,6 +78,7 @@ META = {
         },
         "Material": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Parameter",
             "VariableScope": "Local",
             "VariableScopeName": "Set Mesh",
@@ -85,6 +86,7 @@ META = {
         },
         "NewMesh": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Parameter",
             "VariableScope": "Local",
             "VariableScopeName": "Set Mesh",
@@ -92,6 +94,7 @@ META = {
         },
         "NewMobility": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Parameter",
             "VariableScope": "Local",
             "VariableScopeName": "Set Mesh",

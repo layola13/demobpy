@@ -27,7 +27,7 @@ bp = Blueprint(
 
 # ── Class Defaults ──────────────────────────────────────
 bp.default("PlayerControllerClass", "/Game/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.BP_ThirdPersonPlayerController_C")
-bp.default("DefaultPawnClass", "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2.BP_ThirdPersonCharacter_clone2_C")
+bp.default("DefaultPawnClass", "/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_clone2_moverbaseline.BP_ThirdPersonCharacter_clone2_moverbaseline_C")
 
 # ── Inherited Component Defaults ────────────────────────
 

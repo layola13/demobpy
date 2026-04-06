@@ -60,3 +60,4 @@ bp.interface("/Game/Input/Touch/BPI_TouchInterface.BPI_TouchInterface_C")
 bp.build()
 for _graph_module in _GRAPH_MODULES:
     _graph_module.register(bp)
+

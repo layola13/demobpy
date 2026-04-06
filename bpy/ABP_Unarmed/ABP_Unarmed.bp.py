@@ -14,6 +14,7 @@ def _load_graph_module(stem):
 
 _GRAPH_MODULES = [
     _load_graph_module("fn_AnimGraph"),
+    _load_graph_module("fn_MM_OnMotionMatchingStateUpdated"),
     _load_graph_module("evt_EventGraph"),
 ]
 

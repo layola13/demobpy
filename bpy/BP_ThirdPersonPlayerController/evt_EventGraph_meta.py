@@ -168,6 +168,7 @@ META = {
         },
         "Touch_Controls_Widget_Class": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "C6F6EEFD4AB2273543BD08839DB9AFFB",
             "VariableKind": "Member",
             "VariableScope": "Self",

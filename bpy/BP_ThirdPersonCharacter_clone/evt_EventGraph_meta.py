@@ -184,6 +184,7 @@ META = {
     "node_props": {
         "CharacterMovement": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/CharacterMovementComponent",
@@ -208,6 +209,7 @@ META = {
         },
         "Mesh": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/SkeletalMeshComponent",

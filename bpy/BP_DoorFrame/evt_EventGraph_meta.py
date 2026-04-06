@@ -162,7 +162,7 @@ META = {
         "Door_Size.Z": "0339C7564E4D1FCD4C70A19A739E63A6",
         "EqualEqual_IntInt.A": "7974D9DD451BB14336DE6B8220C8FFDF",
         "EqualEqual_IntInt.B": "75D48219498BC9681ECBF1B6A9E58229",
-        "EqualEqual_IntInt.ErrorTolerance": "E6BDB8B4458D77514EB9FFB3DA5DDF46",
+        "EqualEqual_IntInt.ErrorTolerance": "5216DB474F24E1FF810A0CBAE3B7B3DC",
         "EqualEqual_IntInt.ReturnValue": "62A566BC48FF5E27673A65AE13FCB523",
         "GetOverlappingActors.ClassFilter": "DE354E6F48B62CF280DE5899AEE30DD6",
         "GetOverlappingActors.OverlappingActors": "6B63A13E4DB300A88652C78532ACF0CD",
@@ -275,6 +275,7 @@ META = {
         },
         "Box": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/BoxComponent",
@@ -286,6 +287,7 @@ META = {
         },
         "Closed_Position": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "5B87FB27409D156129E2CA8ECC75042C",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -293,6 +295,7 @@ META = {
         },
         "Closed_Position_0": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "4EC947C940CB497CDED48790E99A5D32",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -300,6 +303,7 @@ META = {
         },
         "Closed_Position_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "5B87FB27409D156129E2CA8ECC75042C",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -307,6 +311,7 @@ META = {
         },
         "Door": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "AC3DDC974971FF692DE3DFBAFFF561B5",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -314,6 +319,7 @@ META = {
         },
         "Door2": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "false",
             "VariableGuid": "AA2355324452C0D7FE8329AA2D9D0FC8",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -321,6 +327,7 @@ META = {
         },
         "Door2_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "false",
             "VariableGuid": "AA2355324452C0D7FE8329AA2D9D0FC8",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -328,6 +335,7 @@ META = {
         },
         "Door_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "false",
             "VariableGuid": "AC3DDC974971FF692DE3DFBAFFF561B5",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -335,6 +343,7 @@ META = {
         },
         "Door_Size": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "443A41BF4ED832E03CA562BC278E43EC",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -377,6 +386,7 @@ META = {
         },
         "RelativeLocation": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableOwnerClass": "/Script/Engine.SceneComponent",
             "VariableScope": "External",
@@ -384,6 +394,7 @@ META = {
         },
         "RelativeLocation_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableOwnerClass": "/Script/Engine.SceneComponent",
             "VariableScope": "External",
@@ -411,6 +422,7 @@ META = {
         },
         "Split_Door": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "2B6E277D499BFDE80C8441A5927D1CE0",
             "VariableKind": "Member",
             "VariableScope": "Self",

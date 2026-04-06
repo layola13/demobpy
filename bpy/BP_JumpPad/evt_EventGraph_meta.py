@@ -62,6 +62,7 @@ META = {
         },
         "Exclusion_Tag": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "2C1DAB47408855DB6A38169C595C4220",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -72,6 +73,7 @@ META = {
         },
         "Velocity": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "6F5E8DA04FEDEA041AA4E28F2DC026B1",
             "VariableKind": "Member",
             "VariableScope": "Self",

@@ -18,28 +18,25 @@ def register(bp):
     with bp.function("AnimGraph") as g:
 
         # Nodes
-        AnimGraphNode_Root = g.node(type="AnimGraphNode_Root", pos=(32, 80))
-        AnimGraphNode_BlendSpacePlayer = g.node(type="AnimGraphNode_BlendSpacePlayer", pos=(-992, 96))
-        AnimGraphNode_BlendSpacePlayer.set_extra_prop("Node", "(GroupName=\"Locomotion\",GroupRole=CanBeLeader,bOverridePositionWhenJoiningSyncGroupAsLeader=False,Method=SyncGroup,bIgnoreForRelevancyTest=False,X=0.000000,Y=0.000000,PlayRate=1.000000,bLoop=True,bResetPlayTimeWhenBlendSpaceChanges=True,StartPosition=0.000000,BlendSpace=\"/Script/Engine.BlendSpace'/Game/Characters/Mannequins/Anims/Unarmed/BS_Idle_Walk_Run.BS_Idle_Walk_Run'\",InitialUpdateFunction=(ClassName=\"\",FunctionName=\"\"),BecomeRelevantFunction=(ClassName=\"\",FunctionName=\"\"),UpdateFunction=(ClassName=\"\",FunctionName=\"\"))")
-        GroundSpeed = g.get_var("GroundSpeed", pos=(-1248, 160))
-        Direction = g.get_var("Direction", pos=(-1248, 48))
-        AnimGraphNode_Slot = g.node(type="AnimGraphNode_Slot", pos=(-480, 128))
-        AnimGraphNode_Slot.set_extra_prop("Node", "(SlotName=\"DefaultSlot\")")
-        IsFalling = g.get_var("IsFalling", pos=(-224, 336))
-        Not_PreBool = g.call("KismetMathLibrary::Not_PreBool", pos=(-224, 288))
+        AnimGraphNode_Root = g.node(type="AnimGraphNode_Root")
+        AnimGraphNode_BlendSpacePlayer = g.node(type="AnimGraphNode_BlendSpacePlayer")
+        GroundSpeed = g.get_var("GroundSpeed")
+        Direction = g.get_var("Direction")
+        AnimGraphNode_Slot = g.node(type="AnimGraphNode_Slot")
+        IsFalling = g.get_var("IsFalling")
+        Not_PreBool = g.call("KismetMathLibrary::Not_PreBool")
         Not_PreBool.pin("self", "/Script/Engine.Default__KismetMathLibrary")
-        AnimGraphNode_ControlRig = g.node(type="AnimGraphNode_ControlRig", pos=(-224, 144))
+        AnimGraphNode_ControlRig = g.node(type="AnimGraphNode_ControlRig")
         AnimGraphNode_ControlRig.pin("Alpha", 1.000000)
         AnimGraphNode_ControlRig.pin("bAlphaBoolEnabled", True)
         AnimGraphNode_ControlRig.pin("AlphaCurveName", "None")
-        AnimGraphNode_ControlRig.set_extra_prop("Node", "(ControlRigClass=\"/Script/ControlRig.ControlRigBlueprintGeneratedClass'/Game/Characters/Mannequins/Rigs/CR_Mannequin_FootIK.CR_Mannequin_FootIK_C'\")")
-        AnimGraphNode_ControlRig.set_extra_prop("CustomPinProperties", "((PropertyName=\"ShouldDoIKTrace\",bShowPin=True,bCanToggleVisibility=True,bIsOverrideEnabled=False))")
 
         # Data flow
+        AnimGraphNode_BlendSpacePlayer.Pose >> AnimGraphNode_Slot.Source
         GroundSpeed.value >> AnimGraphNode_BlendSpacePlayer.Y
         Direction.value >> AnimGraphNode_BlendSpacePlayer.X
-        AnimGraphNode_BlendSpacePlayer.Pose >> AnimGraphNode_Slot.Source
         AnimGraphNode_Slot.Pose >> AnimGraphNode_ControlRig.Source
         IsFalling.value >> Not_PreBool.A
         Not_PreBool.result >> AnimGraphNode_ControlRig.ShouldDoIKTrace
         AnimGraphNode_ControlRig.Pose >> AnimGraphNode_Root.Result
+

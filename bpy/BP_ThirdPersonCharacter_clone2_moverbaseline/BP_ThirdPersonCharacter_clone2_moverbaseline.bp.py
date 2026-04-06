@@ -14,6 +14,7 @@ def _load_graph_module(stem):
 
 _GRAPH_MODULES = [
     _load_graph_module("fn_UserConstructionScript"),
+    _load_graph_module("fn_Aim"),
     _load_graph_module("evt_EventGraph"),
 ]
 
@@ -25,9 +26,29 @@ bp = Blueprint(
 
 # ── Variables ───────────────────────────────────────────
 bp.var("InputMappingContextsApplied", "object/InputMappingContext", container="array", default="(\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_Default.IMC_Default'\",\"/Script/EnhancedInput.InputMappingContext'/Game/Input/IMC_MouseLook.IMC_MouseLook'\")")
+bp.var("MoveForwardAxis", "real/double", container="single", default="0.000000")
+bp.var("DashBlurActive", "bool", container="single", default="False")
+bp.var("DashBlurElapsed", "real/double", container="single", default="0.000000")
+bp.var("SlowMoActive", "bool", container="single", default="False")
+bp.var("SlowMoEndTime", "real/double", container="single", default="0.000000")
+bp.var("SprintHeld", "bool", container="single", default="False")
+bp.var("WalkHeld", "bool", container="single", default="False")
+bp.var("FaceCameraPulseActive", "bool", container="single", default="False")
+bp.var("FaceCameraPulseElapsed", "real/double", container="single", default="0.000000")
+bp.var("AirJumpCount", "real/double", container="single", default="0.000000")
+bp.var("FallLoopActive", "bool", container="single", default="False")
+bp.var("WasFallingLastTick", "bool", container="single", default="False")
+bp.var("LandingRecoveryActive", "bool", container="single", default="False")
+bp.var("LandingRecoveryRemaining", "real/double", container="single", default="0.000000")
+bp.var("JumpStartActive", "bool", container="single", default="False")
+bp.var("AirJumpActive", "bool", container="single", default="False")
+bp.var("UseFallLoopMontageFallback", "bool", container="single", default="False")
+bp.var("UseLandingMontageFallback", "bool", container="single", default="False")
+bp.var("UseJumpStartMontageFallback", "bool", container="single", default="False")
+bp.var("UseAirJumpMontageFallback", "bool", container="single", default="False")
 
 # ── Class Defaults ──────────────────────────────────────
-bp.default("MoveInputAction", "/Game/Input/Actions/IA_Move.IA_Move")
+bp.default("MoveInputAction", "/Game/Input/IA_Move_Mover.IA_Move_Mover")
 bp.default("LookInputAction", "/Game/Input/Actions/IA_Look.IA_Look")
 bp.default("JumpInputAction", "/Game/Input/Actions/IA_Jump.IA_Jump")
 
@@ -35,10 +56,10 @@ bp.default("JumpInputAction", "/Game/Input/Actions/IA_Jump.IA_Jump")
 
 # ── Components ──────────────────────────────────────────
 bp.component("Capsule", class_name="CapsuleComponent", parent="", properties={"CapsuleHalfHeight": 90.0, "CapsuleRadius": 35.0, "bUseSystemDefaultObstacleAreaClass": False, "AreaClassOverride": "/Script/NavigationSystem.NavArea_Obstacle", "BodyInstance": "(ObjectType=ECC_Pawn,CollisionEnabled=QueryAndPhysics,CollisionProfileName=\"Pawn\",CollisionResponses=(ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore))))", "bVisible": False, "bHiddenInGame": False})
-bp.component("SK_Mannequin", class_name="SkeletalMeshComponent", parent="Capsule", properties={"AnimClass": "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed_clone_mmverify6.ABP_Unarmed_clone_mmverify6_C", "SkeletalMesh": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "SkinnedAsset": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "BodyInstance": "(MassInKgOverride=85.812500)", "RelativeLocation": "(X=0.000000,Y=0.000000,Z=-97.000000)", "RelativeRotation": "(Pitch=0.000000,Yaw=-92.000000,Roll=0.000000)"})
+bp.component("SK_Mannequin", class_name="SkeletalMeshComponent", parent="Capsule", properties={"AnimClass": "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed_C", "SkeletalMesh": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "SkinnedAsset": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple", "BodyInstance": "(MassInKgOverride=85.812500)", "RelativeLocation": "(X=0.000000,Y=0.000000,Z=-97.000000)", "RelativeRotation": "(Pitch=0.000000,Yaw=-92.000000,Roll=0.000000)"})
 bp.component("CameraBoom", class_name="SpringArmComponent", parent="Capsule", properties={"TargetArmLength": 400.0, "bUsePawnControlRotation": True})
-bp.component("FollowCamera", class_name="CameraComponent", parent="CameraBoom", attach_to_name="SpringEndpoint", properties={"OrthoWidth": 512.0, "bAutoCalculateOrthoPlanes": False, "OrthoNearClipPlane": 0.0, "PostProcessBlendWeight": 0.0})
-bp.component("DefaultCharacterMoverComponent", class_name="DefaultCharacterMoverComponent_C", parent="")
+bp.component("FollowCamera", class_name="CameraComponent", parent="CameraBoom", attach_to_name="SpringEndpoint", properties={"OrthoWidth": 512.0, "bAutoCalculateOrthoPlanes": False, "OrthoNearClipPlane": 0.0, "PostProcessBlendWeight": 0.0, "PostProcessSettings": "(bOverride_MotionBlurAmount=True,bOverride_MotionBlurMax=True,bOverride_MotionBlurTargetFPS=True,MotionBlurAmount=1.000000,MotionBlurMax=32.000000,MotionBlurTargetFPS=15)"})
+bp.component("DefaultCharacterMoverComponent", class_name="DefaultCharacterMoverComponent_C", parent="", properties={"bHandleJump": False})
 
 # ── Interfaces ──────────────────────────────────────────
 

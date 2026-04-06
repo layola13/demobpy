@@ -15,7 +15,7 @@ def _load_meta():
 META = _load_meta()
 
 def register(bp):
-    with bp.function("Set Mesh", inputs=[("NewMesh", "object/StaticMesh"), ("RelativeTransform", "struct/Transform"), ("Material", "object/MaterialInterface"), ("NewMobility", "byte/EComponentMobility")]) as g:
+    with bp.function("Set Mesh", inputs=[("NewMesh", "object/StaticMesh"), ("RelativeTransform", "struct/Transform|const"), ("Material", "object/MaterialInterface"), ("NewMobility", "byte/EComponentMobility")]) as g:
 
         # Nodes
         Entry = g.entry()

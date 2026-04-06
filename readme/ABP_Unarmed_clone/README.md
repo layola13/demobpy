@@ -18,8 +18,7 @@ This README is generated for AI-assisted Blueprint to C++ conversion.
 ## Graph Files
 - `AnimGraph`: raw=`ABP_Unarmed_clone/Function_AnimGraph.txt`, structured=`ABP_Unarmed_clone/Function_AnimGraph.txt`, dot=`ABP_Unarmed_clone/Function_AnimGraph.dot`, mmid=`ABP_Unarmed_clone/Function_AnimGraph.mmid`
 - `EventGraph`: raw=`ABP_Unarmed_clone/Ubergraph_EventGraph.txt`, structured=`ABP_Unarmed_clone/Ubergraph_EventGraph.txt`, dot=`ABP_Unarmed_clone/Ubergraph_EventGraph.dot`, mmid=`ABP_Unarmed_clone/Ubergraph_EventGraph.mmid`
-- `New State Machine`: raw=`ABP_Unarmed_clone/AnimStateMachine_New State Machine.txt`, structured=`ABP_Unarmed_clone/AnimStateMachine_New State Machine.txt`, dot=`ABP_Unarmed_clone/AnimStateMachine_New State Machine.dot`, mmid=`ABP_Unarmed_clone/AnimStateMachine_New State Machine.mmid`
-- `New State Machine_1`: raw=`ABP_Unarmed_clone/AnimStateMachine_New State Machine_1.txt`, structured=`ABP_Unarmed_clone/AnimStateMachine_New State Machine_1.txt`, dot=`ABP_Unarmed_clone/AnimStateMachine_New State Machine_1.dot`, mmid=`ABP_Unarmed_clone/AnimStateMachine_New State Machine_1.mmid`
+- `MM_TestThreadSafe`: raw=`ABP_Unarmed_clone/Function_MM_TestThreadSafe.txt`, structured=`ABP_Unarmed_clone/Function_MM_TestThreadSafe.txt`, dot=`ABP_Unarmed_clone/Function_MM_TestThreadSafe.dot`, mmid=`ABP_Unarmed_clone/Function_MM_TestThreadSafe.mmid`
 
 ## AI Conversion Notes
 - Prefer `cpp_hint` on nodes when present.

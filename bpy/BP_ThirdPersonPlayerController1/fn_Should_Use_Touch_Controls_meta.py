@@ -42,6 +42,7 @@ META = {
     "node_props": {
         "Force_Touch_Controls": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "2B20AD34491CC2DD683B47BCB21E911A",
             "VariableKind": "Member",
             "VariableScope": "Self",

@@ -83,6 +83,7 @@ META = {
         },
         "Color_Target": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "1A09BC084B33F4232A6D9E9324F6DB08",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -90,6 +91,7 @@ META = {
         },
         "Cylinder1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/StaticMeshComponent",
@@ -99,12 +101,14 @@ META = {
         },
         "NS_JumpDemo": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/NiagaraComponent",
         },
         "PointLight": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/PointLightComponent",

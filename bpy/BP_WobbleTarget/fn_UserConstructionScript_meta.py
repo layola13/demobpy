@@ -41,18 +41,21 @@ META = {
     "node_props": {
         "BasePlate": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/StaticMeshComponent",
         },
         "Dummy": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/StaticMeshComponent",
         },
         "PhysicsConstraint": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/PhysicsConstraintComponent",

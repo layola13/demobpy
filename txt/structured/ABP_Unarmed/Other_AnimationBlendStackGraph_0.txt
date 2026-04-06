@@ -1,8 +1,8 @@
 ﻿graph:
   name: "AnimationBlendStackGraph_0"
-  path: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0"
+  path: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:AnimGraph.AnimGraphNode_MotionMatching_1.AnimationBlendStackGraph_0"
   class: "/Script/BlendStackEditor.AnimationBlendStackGraph"
-  outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0"
+  outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:AnimGraph.AnimGraphNode_MotionMatching_1"
   kind: "Other"
   schema: "/Script/BlendStackEditor.Default__AnimationBlendStackGraphSchema"
   node_count: 2
@@ -13,7 +13,7 @@ graph_reflected_properties:
     owner: "/Script/BlendStackEditor.AnimationBlendStackGraph"
     property_flags: "None, raw=0x11C001000000200"
     array_dim: 1
-    value: "/Script/BlendStackEditor.AnimGraphNode_BlendStackResult'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0.AnimGraphNode_BlendStackResult_0'"
+    value: "/Script/BlendStackEditor.AnimGraphNode_BlendStackResult'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:AnimGraph.AnimGraphNode_MotionMatching_1.AnimationBlendStackGraph_0.AnimGraphNode_BlendStackResult_0'"
   -
     name: "BlendOptions"
     cpp_type: "FAnimGraphBlendOptions"
@@ -55,7 +55,7 @@ graph_reflected_properties:
     owner: "/Script/Engine.EdGraph"
     property_flags: "None, raw=0x18001840000200"
     array_dim: 1
-    value: "25CE74D7454AC86720C01E8B3071BDF3"
+    value: "51909A3F4CD1D02AC1873A90F95791AC"
   -
     name: "InterfaceGuid"
     cpp_type: "FGuid"
@@ -65,14 +65,14 @@ graph_reflected_properties:
     value: "00000000000000000000000000000000"
 nodes:
   -
-    id: "node_7E6D28354E01FBD406CE89B332D70163"
-    node_guid: "7E6D2835-4E01-FBD4-06CE-89B332D70163"
+    id: "node_310A3A8945AE9D92032A9E8A4B343F59"
+    node_guid: "310A3A89-45AE-9D92-032A-9E8A4B343F59"
     name: "AnimGraphNode_BlendStackResult_0"
     class: "/Script/BlendStackEditor.AnimGraphNode_BlendStackResult"
     semantic_type: "AnimGraphNode_BlendStackResult"
     title: "Output Pose"
     comment: ""
-    outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0"
+    outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:AnimGraph.AnimGraphNode_MotionMatching_1.AnimationBlendStackGraph_0"
     enabled_state: "Enabled"
     advanced_pin_display: 0
     node_pos_x: 0
@@ -129,7 +129,7 @@ nodes:
     pins:
       -
         name: "Result"
-        pin_id: "E4EC99FA-4C7E-BBAF-0832-CFB58618F7E9"
+        pin_id: "241A5712-445E-26E6-4FC6-E89913DF8F8D"
         direction: "Input"
         type: "category=struct, subcategory_object=/Script/Engine.PoseLink, container=None"
         tool_tip: "Result\nPose Link Structure"
@@ -212,7 +212,7 @@ nodes:
         owner: "/Script/AnimGraph.AnimGraphNode_Base"
         property_flags: "Edit, InstancedReference, raw=0x14E001000080209"
         array_dim: 1
-        value: "/Script/AnimGraph.AnimGraphNodeBinding_Base'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0.AnimGraphNode_BlendStackResult_0.AnimGraphNodeBinding_Base_0'"
+        value: "/Script/AnimGraph.AnimGraphNodeBinding_Base'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:AnimGraph.AnimGraphNode_MotionMatching_1.AnimationBlendStackGraph_0.AnimGraphNode_BlendStackResult_0.AnimGraphNodeBinding_Base_0'"
       -
         name: "Tag"
         cpp_type: "FName"
@@ -310,16 +310,16 @@ nodes:
         owner: "/Script/Engine.EdGraphNode"
         property_flags: "None, raw=0x18001040000200"
         array_dim: 1
-        value: "7E6D28354E01FBD406CE89B332D70163"
+        value: "310A3A8945AE9D92032A9E8A4B343F59"
   -
-    id: "node_16D8218F48396F72DE40E3AA32733EC9"
-    node_guid: "16D8218F-4839-6F72-DE40-E3AA32733EC9"
+    id: "node_2E7BB3E64444BE3046214C9D6E23E6A7"
+    node_guid: "2E7BB3E6-4444-BE30-4621-4C9D6E23E6A7"
     name: "AnimGraphNode_BlendStackInput_0"
     class: "/Script/BlendStackEditor.AnimGraphNode_BlendStackInput"
     semantic_type: "AnimGraphNode_BlendStackInput"
     title: "Blend Stack Input"
     comment: ""
-    outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0"
+    outer: "/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:AnimGraph.AnimGraphNode_MotionMatching_1.AnimationBlendStackGraph_0"
     enabled_state: "Enabled"
     advanced_pin_display: 0
     node_pos_x: -200
@@ -389,7 +389,7 @@ nodes:
     pins:
       -
         name: "Pose"
-        pin_id: "CB298030-4732-B0CE-D23F-1DADA8BB518F"
+        pin_id: "9C5786AE-4FFC-AA5C-8B99-B0874D6E0E22"
         direction: "Output"
         type: "category=struct, subcategory_object=/Script/Engine.PoseLink, container=None"
         tool_tip: ""
@@ -472,7 +472,7 @@ nodes:
         owner: "/Script/AnimGraph.AnimGraphNode_Base"
         property_flags: "Edit, InstancedReference, raw=0x14E001000080209"
         array_dim: 1
-        value: "/Script/AnimGraph.AnimGraphNodeBinding_Base'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:EventGraph.AnimGraphNode_MotionMatching_0.AnimationBlendStackGraph_0.AnimGraphNode_BlendStackInput_0.AnimGraphNodeBinding_Base_0'"
+        value: "/Script/AnimGraph.AnimGraphNodeBinding_Base'/Game/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.ABP_Unarmed:AnimGraph.AnimGraphNode_MotionMatching_1.AnimationBlendStackGraph_0.AnimGraphNode_BlendStackInput_0.AnimGraphNodeBinding_Base_0'"
       -
         name: "Tag"
         cpp_type: "FName"
@@ -570,13 +570,13 @@ nodes:
         owner: "/Script/Engine.EdGraphNode"
         property_flags: "None, raw=0x18001040000200"
         array_dim: 1
-        value: "16D8218F48396F72DE40E3AA32733EC9"
+        value: "2E7BB3E64444BE3046214C9D6E23E6A7"
 links:
   -
-    source_node: "node_16D8218F48396F72DE40E3AA32733EC9"
+    source_node: "node_2E7BB3E64444BE3046214C9D6E23E6A7"
     source_pin: "Pose"
-    source_pin_id: "CB298030-4732-B0CE-D23F-1DADA8BB518F"
-    target_node: "node_7E6D28354E01FBD406CE89B332D70163"
+    source_pin_id: "9C5786AE-4FFC-AA5C-8B99-B0874D6E0E22"
+    target_node: "node_310A3A8945AE9D92032A9E8A4B343F59"
     target_pin: "Result"
-    target_pin_id: "E4EC99FA-4C7E-BBAF-0832-CFB58618F7E9"
+    target_pin_id: "241A5712-445E-26E6-4FC6-E89913DF8F8D"
     kind: "data"

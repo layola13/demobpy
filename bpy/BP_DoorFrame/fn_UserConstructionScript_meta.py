@@ -602,6 +602,7 @@ META = {
         },
         "Add_Door": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "EEF7D32240E3C1DBD481F09772C69ECB",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -612,12 +613,14 @@ META = {
         },
         "Box": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/BoxComponent",
         },
         "Box_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableKind": "Member",
             "VariableScope": "Self",
             "VariableType": "object/BoxComponent",
@@ -690,6 +693,7 @@ META = {
         },
         "Door_Detection_Adjust": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "FB8CB1B743CA35D1446D8AA79D7F1180",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -697,6 +701,7 @@ META = {
         },
         "Door_Frame": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "C7747C6F49B76639A6D111B7DBCCB418",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -704,6 +709,7 @@ META = {
         },
         "Door_Frame_Overide_Material": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "F590F1A24233696BB0402B943588DF8F",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -711,6 +717,7 @@ META = {
         },
         "Door_Frame_Overide_Material_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "F590F1A24233696BB0402B943588DF8F",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -718,6 +725,7 @@ META = {
         },
         "Door_Frame_Scale": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "A1E14F9147DA16DF8A1E3EBABFDF5B9D",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -725,6 +733,7 @@ META = {
         },
         "Door_Frame_Scale_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "A1E14F9147DA16DF8A1E3EBABFDF5B9D",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -732,6 +741,7 @@ META = {
         },
         "Door_Frame_Scale_2": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "A1E14F9147DA16DF8A1E3EBABFDF5B9D",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -739,6 +749,7 @@ META = {
         },
         "Door_Frame_Scale_3": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "A1E14F9147DA16DF8A1E3EBABFDF5B9D",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -746,6 +757,7 @@ META = {
         },
         "Door_Frame_Scale_4": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "A1E14F9147DA16DF8A1E3EBABFDF5B9D",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -753,6 +765,7 @@ META = {
         },
         "Door_Frame_Scale_5": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "A1E14F9147DA16DF8A1E3EBABFDF5B9D",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -760,6 +773,7 @@ META = {
         },
         "Door_Frame_Scale_6": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "A1E14F9147DA16DF8A1E3EBABFDF5B9D",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -767,6 +781,7 @@ META = {
         },
         "Door_Size": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "443A41BF4ED832E03CA562BC278E43EC",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -774,6 +789,7 @@ META = {
         },
         "Door_Size_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "443A41BF4ED832E03CA562BC278E43EC",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -781,6 +797,7 @@ META = {
         },
         "Door_Size_2": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "443A41BF4ED832E03CA562BC278E43EC",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -788,6 +805,7 @@ META = {
         },
         "Door_Size_3": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "443A41BF4ED832E03CA562BC278E43EC",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -795,6 +813,7 @@ META = {
         },
         "Door_Size_4": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "443A41BF4ED832E03CA562BC278E43EC",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -802,6 +821,7 @@ META = {
         },
         "Door_Size_5": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "443A41BF4ED832E03CA562BC278E43EC",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -809,6 +829,7 @@ META = {
         },
         "Door_Size_6": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "443A41BF4ED832E03CA562BC278E43EC",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -816,6 +837,7 @@ META = {
         },
         "Door_Thickness": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "4D21C37E4CEF8ED225208CB406533A84",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -823,6 +845,7 @@ META = {
         },
         "Door_Thickness_1": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "4D21C37E4CEF8ED225208CB406533A84",
             "VariableKind": "Member",
             "VariableScope": "Self",
@@ -908,6 +931,7 @@ META = {
         },
         "Split_Door": {
             "VariableContainer": "single",
+            "VariableGetIsPure": "true",
             "VariableGuid": "2B6E277D499BFDE80C8441A5927D1CE0",
             "VariableKind": "Member",
             "VariableScope": "Self",
